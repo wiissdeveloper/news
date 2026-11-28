@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "systems": {
     "3do": [
       {
@@ -212,8 +212,8 @@
       {
         "rank": 10,
         "name": "Out of Control",
-        "price_usd": 600.03,
-        "price_eur": 552.03,
+        "price_usd": 600.01,
+        "price_eur": 552.01,
         "isHistory": false
       },
       {
@@ -367,14 +367,14 @@
       },
       {
         "rank": 12,
-        "name": "Serpentine [Homebrew]",
+        "name": "Moon Cresta [Homebrew]",
         "price_usd": 140,
         "price_eur": 128.8,
         "isHistory": false
       },
       {
         "rank": 13,
-        "name": "Moon Cresta [Homebrew]",
+        "name": "Serpentine [Homebrew]",
         "price_usd": 140,
         "price_eur": 128.8,
         "isHistory": false
@@ -489,8 +489,8 @@
       {
         "rank": 9,
         "name": "Atari 410 Program Recorder",
-        "price_usd": 143.03,
-        "price_eur": 131.59,
+        "price_usd": 143.02,
+        "price_eur": 131.58,
         "isHistory": false
       },
       {
@@ -538,8 +538,8 @@
       {
         "rank": 16,
         "name": "Super Zaxxon",
-        "price_usd": 100.96,
-        "price_eur": 92.88,
+        "price_usd": 98.65,
+        "price_eur": 90.76,
         "isHistory": false
       },
       {
@@ -673,8 +673,8 @@
       {
         "rank": 15,
         "name": "Battlezone 2000",
-        "price_usd": 75.63,
-        "price_eur": 69.58,
+        "price_usd": 75.65,
+        "price_eur": 69.6,
         "isHistory": false
       },
       {
@@ -1058,8 +1058,8 @@
       {
         "rank": 9,
         "name": "Omoikkiri Tanteidan Haado Gumi",
-        "price_usd": 57.51,
-        "price_eur": 52.91,
+        "price_usd": 57.35,
+        "price_eur": 52.76,
         "isHistory": false
       },
       {
@@ -1120,16 +1120,16 @@
       },
       {
         "rank": 18,
-        "name": "BurgerTime",
-        "price_usd": 40.01,
-        "price_eur": 36.81,
+        "name": "Akumajou Dracula",
+        "price_usd": 40,
+        "price_eur": 36.8,
         "isHistory": false
       },
       {
         "rank": 19,
-        "name": "Akumajou Dracula",
-        "price_usd": 40,
-        "price_eur": 36.8,
+        "name": "BurgerTime",
+        "price_usd": 39.98,
+        "price_eur": 36.78,
         "isHistory": false
       },
       {
@@ -1533,8 +1533,8 @@
       {
         "rank": 16,
         "name": "Car Battler Joe",
-        "price_usd": 315.07,
-        "price_eur": 289.86,
+        "price_usd": 314.83,
+        "price_eur": 289.64,
         "isHistory": false
       },
       {
@@ -1619,15 +1619,15 @@
       {
         "rank": 8,
         "name": "Pine Creek [Collector's Edition]",
-        "price_usd": 319.31,
-        "price_eur": 293.77,
+        "price_usd": 319.36,
+        "price_eur": 293.81,
         "isHistory": false
       },
       {
         "rank": 9,
         "name": "Resident Evil Gaiden",
-        "price_usd": 278.22,
-        "price_eur": 255.96,
+        "price_usd": 277,
+        "price_eur": 254.84,
         "isHistory": false
       },
       {
@@ -1998,8 +1998,8 @@
       {
         "rank": 1,
         "name": "James Buster Douglas Knockout Boxing",
-        "price_usd": 312.47,
-        "price_eur": 287.47,
+        "price_usd": 313.55,
+        "price_eur": 288.47,
         "isHistory": false
       },
       {
@@ -2303,8 +2303,8 @@
       {
         "rank": 4,
         "name": "Nintendo 64 007 Goldeneye Value Pack",
-        "price_usd": 718.81,
-        "price_eur": 661.31,
+        "price_usd": 715,
+        "price_eur": 657.8,
         "isHistory": false
       },
       {
@@ -2366,8 +2366,8 @@
       {
         "rank": 13,
         "name": "Nintendo 64 Fire Orange",
-        "price_usd": 224.23,
-        "price_eur": 206.29,
+        "price_usd": 223.91,
+        "price_eur": 206,
         "isHistory": false
       },
       {
@@ -2516,8 +2516,8 @@
       {
         "rank": 14,
         "name": "Pokemon [Not for Resale Secret Egg]",
-        "price_usd": 831.78,
-        "price_eur": 765.24,
+        "price_usd": 833.87,
+        "price_eur": 767.16,
         "isHistory": false
       },
       {
@@ -2629,14 +2629,14 @@
       },
       {
         "rank": 10,
-        "name": "Metal Slug 3",
+        "name": "Sengoku 3",
         "price_usd": 1800,
         "price_eur": 1656,
         "isHistory": false
       },
       {
         "rank": 11,
-        "name": "Sengoku 3",
+        "name": "Metal Slug 3",
         "price_usd": 1800,
         "price_eur": 1656,
         "isHistory": false
@@ -2644,8 +2644,8 @@
       {
         "rank": 12,
         "name": "Metal Slug 4",
-        "price_usd": 1750.97,
-        "price_eur": 1610.89,
+        "price_usd": 1749.79,
+        "price_eur": 1609.81,
         "isHistory": false
       },
       {
@@ -2765,8 +2765,8 @@
       {
         "rank": 9,
         "name": "Little Samson",
-        "price_usd": 2500,
-        "price_eur": 2300,
+        "price_usd": 2397.5,
+        "price_eur": 2205.7,
         "isHistory": false
       },
       {
@@ -3341,16 +3341,16 @@
       },
       {
         "rank": 10,
-        "name": "The Misadventures of Tron Bonne",
-        "price_usd": 235,
-        "price_eur": 216.2,
+        "name": "Clock Tower 2",
+        "price_usd": 234.2,
+        "price_eur": 215.46,
         "isHistory": false
       },
       {
         "rank": 11,
-        "name": "Clock Tower 2",
-        "price_usd": 234.2,
-        "price_eur": 215.46,
+        "name": "The Misadventures of Tron Bonne",
+        "price_usd": 232.91,
+        "price_eur": 214.28,
         "isHistory": false
       },
       {
@@ -3477,8 +3477,8 @@
       {
         "rank": 9,
         "name": "Kuon",
-        "price_usd": 814.29,
-        "price_eur": 749.15,
+        "price_usd": 813.96,
+        "price_eur": 748.84,
         "isHistory": false
       },
       {
@@ -3526,8 +3526,8 @@
       {
         "rank": 16,
         "name": "Obscure",
-        "price_usd": 352.5,
-        "price_eur": 324.3,
+        "price_usd": 337.68,
+        "price_eur": 310.67,
         "isHistory": false
       },
       {
@@ -3654,8 +3654,8 @@
       {
         "rank": 14,
         "name": "Shin Megami Tensei: Persona 2: Innocent Sin [Limited Edition]",
-        "price_usd": 162.87,
-        "price_eur": 149.84,
+        "price_usd": 163.08,
+        "price_eur": 150.03,
         "isHistory": false
       },
       {
@@ -3830,16 +3830,16 @@
       },
       {
         "rank": 19,
-        "name": "Toughman Contest",
-        "price_usd": 48.1,
-        "price_eur": 44.25,
+        "name": "FIFA Soccer 96",
+        "price_usd": 48.09,
+        "price_eur": 44.24,
         "isHistory": false
       },
       {
         "rank": 20,
-        "name": "FIFA Soccer 96",
-        "price_usd": 48.09,
-        "price_eur": 44.24,
+        "name": "Toughman Contest",
+        "price_usd": 47.87,
+        "price_eur": 44.04,
         "isHistory": false
       }
     ],
@@ -4123,8 +4123,8 @@
       {
         "rank": 20,
         "name": "Aero the Acro-Bat 2",
-        "price_usd": 196.28,
-        "price_eur": 180.58,
+        "price_usd": 196.16,
+        "price_eur": 180.47,
         "isHistory": false
       }
     ],
@@ -4408,8 +4408,8 @@
       {
         "rank": 20,
         "name": "Nester's Funky Bowling",
-        "price_usd": 87.37,
-        "price_eur": 80.38,
+        "price_usd": 87.4,
+        "price_eur": 80.41,
         "isHistory": false
       }
     ],
@@ -4650,8 +4650,8 @@
       {
         "rank": 14,
         "name": "WonderSwan Color Crystal Orange",
-        "price_usd": 93.82,
-        "price_eur": 86.31,
+        "price_usd": 92.86,
+        "price_eur": 85.43,
         "isHistory": false
       },
       {
@@ -4685,8 +4685,8 @@
       {
         "rank": 19,
         "name": "Gunpey Ex",
-        "price_usd": 73.22,
-        "price_eur": 67.36,
+        "price_usd": 73.21,
+        "price_eur": 67.35,
         "isHistory": false
       },
       {
