@@ -1,6 +1,22 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "notices": [
+    {
+      "guid": "https://www.gamesource.it/?post_type=anteprime&p=1150745",
+      "title": "At Fate’s end – Provato",
+      "link": "https://www.gamesource.it/anteprime/at-fates-end-provato/",
+      "pubDate": "Sun, 29 Nov 2026 01:36:26 +0000",
+      "contentSnippet": "At fate's end è l'ultimo lavoro di Thunder Lotus Games, studio indipendente fondato nel 2014 a Montréal, in Canada che ha costruito la propria identità sulla ricerca di un forte impatto visivo e narrativo, accompagnato da una costante volontà di sperimentare con generi e strutture di gioco differenti. Fin dagli esordi, con Jotun nel 2015…\nContinua a leggere su GameSource",
+      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/11/at-fates-end-cover-1024x576.webp"
+    },
+    {
+      "guid": "https://www.gamesource.it/?post_type=recensioni&p=1146302",
+      "title": "Ghost of Yotei Complete Edition – Recensione PS5",
+      "link": "https://www.gamesource.it/recensioni/ghost-of-yotei-complete-edition-recensione-ps5/",
+      "pubDate": "Sun, 29 Nov 2026 01:35:51 +0000",
+      "contentSnippet": "Nota dell'autore: questa recensione riguarda esclusivamente il DLC Echi di Sekigahara e la modalità Most Wanted. Per l'analisi più approfondita del gioco base, puoi consultare qui la nostra recensione di Ghost of Yotei. A un anno dal lancio della versione vanilla, Ghost of Yotei si rinnova con la Complete Edition, disponibile in esclusiva su PlayStation…\nContinua a leggere su GameSource",
+      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/11/Ghost-of-Yotei-Complete-Edition-Recensione-1024x576.webp"
+    },
     {
       "guid": "https://it.ign.com/ign-retro/229437/ign-retro-comix-zone",
       "title": "IGN Retro: Comix Zone",
@@ -80,22 +96,6 @@
       "pubDate": "Fri, 27 Nov 2026 16:27:17 +0000",
       "contentSnippet": "GTA 6 è appena arrivato sulle nostre console e ancora ci sono un sacco di segreti e posti da vedere nell'enorme mappa di Leonida, pensata dagli sviluppatori di Rockstar Games. Infatti, in questo articolo vi parlerò di dove poter rubare tre auto che non potete assolutamente mancare sparse per lo Stato fittizio di GTA 6…\nContinua a leggere su GameSource",
       "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/11/La-Grotti-Dolce-Vita-RSX-in-GTA-6-1024x576.webp"
-    },
-    {
-      "guid": "https://it.ign.com/grand-theft-auto-vi/229430/gta-vi-si-stimano-53-milioni-di-copie-vendute-in-una-settimana-per-il-gioco-di-rockstar-games",
-      "title": "GTA VI: si stimano 53 milioni di copie vendute in una settimana per il gioco di Rockstar Games",
-      "link": "https://it.ign.com/grand-theft-auto-vi/229430/gta-vi-si-stimano-53-milioni-di-copie-vendute-in-una-settimana-per-il-gioco-di-rockstar-games",
-      "pubDate": "Fri, 27 Nov 2026 15:53:21 +0000",
-      "contentSnippet": "Sarebbero 4,7 miliardi di dollari incassati.\nSecondo le ultime stime di Alinea Analytics, oltre tre quarti delle vendite di GTA VI arrivano da PS5, e fino ad oggi il gioco avrebbe registrato introiti per 4,7 miliardi di dollari.",
-      "thumbnail": "https://sm.ign.com/ign_it/screenshot/default/gtavi-4_wfcy.jpg"
-    },
-    {
-      "guid": "https://it.ign.com/hollow-knight-silksong/229427/hollow-knight-silksong-ricevera-la-sua-prima-espansione-gratuita-l11-dicembre-nuovo-trailer",
-      "title": "Hollow Knight: Silksong riceverà la sua prima espansione gratuita l'11 dicembre, nuovo trailer",
-      "link": "https://it.ign.com/hollow-knight-silksong/229427/hollow-knight-silksong-ricevera-la-sua-prima-espansione-gratuita-l11-dicembre-nuovo-trailer",
-      "pubDate": "Fri, 27 Nov 2026 15:24:14 +0000",
-      "contentSnippet": "Sea of Sorrow ha una data di lancio.\nSea of Sorrow, la prima espansione gratuita di Hollow Knight: Silksong, sarà disponibile da venerdì 11 dicembre.",
-      "thumbnail": "https://sm.ign.com/ign_it/screenshot/default/sd_jcuu.jpg"
     }
   ]
 }
