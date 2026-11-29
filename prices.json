@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "systems": {
     "3do": [
       {
@@ -291,8 +291,8 @@
       {
         "rank": 1,
         "name": "Scramble [Homebrew]",
-        "price_usd": 445.44,
-        "price_eur": 409.8,
+        "price_usd": 444.21,
+        "price_eur": 408.67,
         "isHistory": false
       },
       {
@@ -354,8 +354,8 @@
       {
         "rank": 10,
         "name": "K.C. Munchkin [Homebrew]",
-        "price_usd": 168.27,
-        "price_eur": 154.81,
+        "price_usd": 168.37,
+        "price_eur": 154.9,
         "isHistory": false
       },
       {
@@ -509,16 +509,16 @@
       },
       {
         "rank": 12,
-        "name": "Crystal Castles",
-        "price_usd": 132.85,
-        "price_eur": 122.22,
+        "name": "Flip Flop",
+        "price_usd": 131.38,
+        "price_eur": 120.87,
         "isHistory": false
       },
       {
         "rank": 13,
-        "name": "Flip Flop",
-        "price_usd": 131.38,
-        "price_eur": 120.87,
+        "name": "Crystal Castles",
+        "price_usd": 130.73,
+        "price_eur": 120.27,
         "isHistory": false
       },
       {
@@ -717,8 +717,8 @@
       {
         "rank": 1,
         "name": "Atari Jaguar System",
-        "price_usd": 481.12,
-        "price_eur": 442.63,
+        "price_usd": 493.99,
+        "price_eur": 454.47,
         "isHistory": false
       },
       {
@@ -829,8 +829,8 @@
       {
         "rank": 17,
         "name": "Jag Zombies",
-        "price_usd": 142.84,
-        "price_eur": 131.41,
+        "price_usd": 143.09,
+        "price_eur": 131.64,
         "isHistory": false
       },
       {
@@ -843,8 +843,8 @@
       {
         "rank": 19,
         "name": "Worms",
-        "price_usd": 122.15,
-        "price_eur": 112.38,
+        "price_usd": 132,
+        "price_eur": 121.44,
         "isHistory": false
       },
       {
@@ -951,36 +951,36 @@
       {
         "rank": 14,
         "name": "Giga Wing 2",
-        "price_usd": 134.4,
-        "price_eur": 123.65,
+        "price_usd": 134.25,
+        "price_eur": 123.51,
         "isHistory": false
       },
       {
         "rank": 15,
-        "name": "NEO XYX",
-        "price_usd": 127,
-        "price_eur": 116.84,
-        "isHistory": false
-      },
-      {
-        "rank": 16,
         "name": "JoJo's Bizarre Adventure",
         "price_usd": 119.99,
         "price_eur": 110.39,
         "isHistory": false
       },
       {
-        "rank": 17,
+        "rank": 16,
         "name": "Code Breaker",
         "price_usd": 119.99,
         "price_eur": 110.39,
         "isHistory": false
       },
       {
-        "rank": 18,
+        "rank": 17,
         "name": "Resident Evil 2",
         "price_usd": 119.95,
         "price_eur": 110.35,
+        "isHistory": false
+      },
+      {
+        "rank": 18,
+        "name": "NEO XYX",
+        "price_usd": 103.51,
+        "price_eur": 95.23,
         "isHistory": false
       },
       {
@@ -1065,8 +1065,8 @@
       {
         "rank": 10,
         "name": "Metroid",
-        "price_usd": 51.25,
-        "price_eur": 47.15,
+        "price_usd": 52.49,
+        "price_eur": 48.29,
         "isHistory": false
       },
       {
@@ -1134,9 +1134,9 @@
       },
       {
         "rank": 20,
-        "name": "Legend of Zelda",
-        "price_usd": 39.72,
-        "price_eur": 36.54,
+        "name": "Electrician",
+        "price_usd": 37.08,
+        "price_eur": 34.11,
         "isHistory": false
       }
     ],
@@ -1269,16 +1269,16 @@
       },
       {
         "rank": 19,
-        "name": "Bio Miracle Bokutte Upa",
-        "price_usd": 198.44,
-        "price_eur": 182.56,
+        "name": "Metal Slader Glory",
+        "price_usd": 197.49,
+        "price_eur": 181.69,
         "isHistory": false
       },
       {
         "rank": 20,
-        "name": "Metal Slader Glory",
-        "price_usd": 197.49,
-        "price_eur": 181.69,
+        "name": "Bio Miracle Bokutte Upa",
+        "price_usd": 195.99,
+        "price_eur": 180.31,
         "isHistory": false
       }
     ],
@@ -1349,8 +1349,8 @@
       {
         "rank": 10,
         "name": "Analogue Pocket [Indigo Anodized]",
-        "price_usd": 698.01,
-        "price_eur": 642.17,
+        "price_usd": 698.51,
+        "price_eur": 642.63,
         "isHistory": false
       },
       {
@@ -1404,14 +1404,14 @@
       },
       {
         "rank": 18,
-        "name": "Analogue Pocket [Red]",
+        "name": "Analogue Pocket [Berry]",
         "price_usd": 500,
         "price_eur": 460,
         "isHistory": false
       },
       {
         "rank": 19,
-        "name": "Analogue Pocket [Berry]",
+        "name": "Analogue Pocket [Red]",
         "price_usd": 500,
         "price_eur": 460,
         "isHistory": false
@@ -1782,8 +1782,8 @@
       {
         "rank": 11,
         "name": "Cosmic Spacehead",
-        "price_usd": 75.41,
-        "price_eur": 69.38,
+        "price_usd": 75.21,
+        "price_eur": 69.19,
         "isHistory": false
       },
       {
@@ -1917,8 +1917,8 @@
       {
         "rank": 10,
         "name": "Crusader of Centy",
-        "price_usd": 472.81,
-        "price_eur": 434.99,
+        "price_usd": 452.29,
+        "price_eur": 416.11,
         "isHistory": false
       },
       {
@@ -2316,16 +2316,16 @@
       },
       {
         "rank": 6,
-        "name": "Starcraft 64",
-        "price_usd": 361.42,
-        "price_eur": 332.51,
+        "name": "Nintendo 64 Smoke Black",
+        "price_usd": 360.81,
+        "price_eur": 331.95,
         "isHistory": false
       },
       {
         "rank": 7,
-        "name": "Nintendo 64 Smoke Black",
-        "price_usd": 360.81,
-        "price_eur": 331.95,
+        "name": "Starcraft 64",
+        "price_usd": 358.54,
+        "price_eur": 329.86,
         "isHistory": false
       },
       {
@@ -2522,30 +2522,30 @@
       },
       {
         "rank": 15,
+        "name": "Pokemon Legendary Distribution",
+        "price_usd": 690.22,
+        "price_eur": 635,
+        "isHistory": false
+      },
+      {
+        "rank": 16,
         "name": "Pokemon [Legendary Not For Resale Y90E]",
         "price_usd": 674.18,
         "price_eur": 620.25,
         "isHistory": false
       },
       {
-        "rank": 16,
+        "rank": 17,
         "name": "Nintendo DSi Development Kit [Panda]",
         "price_usd": 649.99,
         "price_eur": 597.99,
         "isHistory": false
       },
       {
-        "rank": 17,
-        "name": "Pokemon Legendary Distribution",
-        "price_usd": 608.03,
-        "price_eur": 559.39,
-        "isHistory": false
-      },
-      {
         "rank": 18,
         "name": "Seattle Mariners Nintendo DS Lite",
-        "price_usd": 603.12,
-        "price_eur": 554.87,
+        "price_usd": 601.56,
+        "price_eur": 553.44,
         "isHistory": false
       },
       {
@@ -2692,7 +2692,7 @@
       },
       {
         "rank": 19,
-        "name": "NEO SD PRO [Vengeance Hunters Edition",
+        "name": "NeoSD PRO AES [Vengeance Hunters Special Edition]",
         "price_usd": 999.99,
         "price_eur": 919.99,
         "isHistory": false
@@ -3285,135 +3285,135 @@
       },
       {
         "rank": 2,
-        "name": "Elemental Gearbolt Assassin Case",
-        "price_usd": 9282.42,
-        "price_eur": 8539.83,
-        "isHistory": false
-      },
-      {
-        "rank": 3,
         "name": "Syphon Filter 3 [911 Edition]",
         "price_usd": 599.99,
         "price_eur": 551.99,
         "isHistory": false
       },
       {
-        "rank": 4,
+        "rank": 3,
         "name": "Persona 2 Eternal Punishment",
-        "price_usd": 330,
-        "price_eur": 303.6,
+        "price_usd": 318.44,
+        "price_eur": 292.96,
         "isHistory": false
       },
       {
-        "rank": 5,
+        "rank": 4,
         "name": "Tail Concerto",
         "price_usd": 281.85,
         "price_eur": 259.3,
         "isHistory": false
       },
       {
-        "rank": 6,
+        "rank": 5,
         "name": "Shadow Tower",
-        "price_usd": 274.99,
-        "price_eur": 252.99,
+        "price_usd": 276.97,
+        "price_eur": 254.81,
         "isHistory": false
       },
       {
-        "rank": 7,
+        "rank": 6,
         "name": "PSOne Slim Console with LCD Screen Combo",
         "price_usd": 251.97,
         "price_eur": 231.81,
         "isHistory": false
       },
       {
-        "rank": 8,
+        "rank": 7,
         "name": "Koudelka",
         "price_usd": 249.5,
         "price_eur": 229.54,
         "isHistory": false
       },
       {
-        "rank": 9,
+        "rank": 8,
         "name": "Persona Revelations Series",
         "price_usd": 245.99,
         "price_eur": 226.31,
         "isHistory": false
       },
       {
-        "rank": 10,
+        "rank": 9,
         "name": "Clock Tower 2",
         "price_usd": 234.2,
         "price_eur": 215.46,
         "isHistory": false
       },
       {
-        "rank": 11,
+        "rank": 10,
         "name": "The Misadventures of Tron Bonne",
         "price_usd": 232.91,
         "price_eur": 214.28,
         "isHistory": false
       },
       {
-        "rank": 12,
+        "rank": 11,
         "name": "Valkyrie Profile",
         "price_usd": 198.97,
         "price_eur": 183.05,
         "isHistory": false
       },
       {
-        "rank": 13,
+        "rank": 12,
         "name": "Silent Hill",
         "price_usd": 187.5,
         "price_eur": 172.5,
         "isHistory": false
       },
       {
-        "rank": 14,
+        "rank": 13,
         "name": "PSOne LCD Screen",
         "price_usd": 180.37,
         "price_eur": 165.94,
         "isHistory": false
       },
       {
-        "rank": 15,
+        "rank": 14,
         "name": "Pink Panther Pinkadelic Pursuit",
         "price_usd": 170,
         "price_eur": 156.4,
         "isHistory": false
       },
       {
-        "rank": 16,
+        "rank": 15,
         "name": "REDANT 5 LCD Monitor",
         "price_usd": 162.37,
         "price_eur": 149.38,
         "isHistory": false
       },
       {
-        "rank": 17,
+        "rank": 16,
         "name": "Silent Hill [Greatest Hits]",
         "price_usd": 154.93,
         "price_eur": 142.54,
         "isHistory": false
       },
       {
-        "rank": 18,
+        "rank": 17,
         "name": "Elemental Gearbolt",
         "price_usd": 150.07,
         "price_eur": 138.06,
         "isHistory": false
       },
       {
-        "rank": 19,
+        "rank": 18,
         "name": "Lunar 2 Eternal Blue Complete [Collector's Edition]",
         "price_usd": 150,
         "price_eur": 138,
         "isHistory": false
       },
       {
-        "rank": 20,
+        "rank": 19,
         "name": "Xenogears [Greatest Hits]",
         "price_usd": 147.24,
         "price_eur": 135.46,
+        "isHistory": false
+      },
+      {
+        "rank": 20,
+        "name": "Klonoa Door to Phantomile",
+        "price_usd": 144.64,
+        "price_eur": 133.07,
         "isHistory": false
       }
     ],
@@ -4074,8 +4074,8 @@
       {
         "rank": 13,
         "name": "The Firemen",
-        "price_usd": 242.81,
-        "price_eur": 223.39,
+        "price_usd": 238.76,
+        "price_eur": 219.66,
         "isHistory": false
       },
       {
@@ -4309,16 +4309,16 @@
       },
       {
         "rank": 6,
-        "name": "Red Alarm [Not for Resale]",
-        "price_usd": 299.9,
-        "price_eur": 275.91,
+        "name": "Fishbone [Homebrew]",
+        "price_usd": 337.35,
+        "price_eur": 310.36,
         "isHistory": false
       },
       {
         "rank": 7,
-        "name": "Fishbone [Homebrew]",
-        "price_usd": 250,
-        "price_eur": 230,
+        "name": "Red Alarm [Not for Resale]",
+        "price_usd": 299.9,
+        "price_eur": 275.91,
         "isHistory": false
       },
       {
