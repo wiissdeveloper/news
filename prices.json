@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "systems": {
     "3do": [
       {
@@ -417,8 +417,8 @@
       {
         "rank": 19,
         "name": "Commando",
-        "price_usd": 117.5,
-        "price_eur": 108.1,
+        "price_usd": 114.4,
+        "price_eur": 105.25,
         "isHistory": false
       },
       {
@@ -765,21 +765,21 @@
       },
       {
         "rank": 8,
-        "name": "R-Type",
-        "price_usd": 189,
-        "price_eur": 173.88,
-        "isHistory": false
-      },
-      {
-        "rank": 9,
         "name": "Jaguar GameDrive",
         "price_usd": 176.63,
         "price_eur": 162.5,
         "isHistory": false
       },
       {
-        "rank": 10,
+        "rank": 9,
         "name": "JagZombies II",
+        "price_usd": 175,
+        "price_eur": 161,
+        "isHistory": false
+      },
+      {
+        "rank": 10,
+        "name": "R-Type",
         "price_usd": 175,
         "price_eur": 161,
         "isHistory": false
@@ -873,23 +873,23 @@
       },
       {
         "rank": 3,
-        "name": "Cannon Spike",
-        "price_usd": 234.93,
-        "price_eur": 216.14,
-        "isHistory": false
-      },
-      {
-        "rank": 4,
         "name": "Yellow Sega Dreamcast Controller",
         "price_usd": 233.97,
         "price_eur": 215.25,
         "isHistory": false
       },
       {
-        "rank": 5,
+        "rank": 4,
         "name": "AirForce Delta [Not For Resale]",
         "price_usd": 230,
         "price_eur": 211.6,
+        "isHistory": false
+      },
+      {
+        "rank": 5,
+        "name": "Cannon Spike",
+        "price_usd": 222.5,
+        "price_eur": 204.7,
         "isHistory": false
       },
       {
@@ -1134,9 +1134,9 @@
       },
       {
         "rank": 20,
-        "name": "Electrician",
-        "price_usd": 37.08,
-        "price_eur": 34.11,
+        "name": "Fire Rock",
+        "price_usd": 37.16,
+        "price_eur": 34.19,
         "isHistory": false
       }
     ],
@@ -1526,8 +1526,8 @@
       {
         "rank": 15,
         "name": "Gameboy Advance Console & E-Reader Bundle",
-        "price_usd": 391.51,
-        "price_eur": 360.19,
+        "price_usd": 391.65,
+        "price_eur": 360.32,
         "isHistory": false
       },
       {
@@ -1688,23 +1688,23 @@
       },
       {
         "rank": 18,
+        "name": "Pokemon Special Edition Gameboy Color System",
+        "price_usd": 152.46,
+        "price_eur": 140.26,
+        "isHistory": false
+      },
+      {
+        "rank": 19,
         "name": "Gameshark [Special Edition for Pokemon Crystal]",
         "price_usd": 150,
         "price_eur": 138,
         "isHistory": false
       },
       {
-        "rank": 19,
-        "name": "Pokemon Crystal",
-        "price_usd": 149.49,
-        "price_eur": 137.53,
-        "isHistory": false
-      },
-      {
         "rank": 20,
-        "name": "Pokemon Special Edition Gameboy Color System",
-        "price_usd": 145.63,
-        "price_eur": 133.98,
+        "name": "Pokemon Crystal",
+        "price_usd": 144.4,
+        "price_eur": 132.85,
         "isHistory": false
       }
     ],
@@ -1719,8 +1719,8 @@
       {
         "rank": 2,
         "name": "Mega Man",
-        "price_usd": 241.8,
-        "price_eur": 222.46,
+        "price_usd": 235,
+        "price_eur": 216.2,
         "isHistory": false
       },
       {
@@ -1795,16 +1795,16 @@
       },
       {
         "rank": 13,
-        "name": "Sega Game Gear Handheld",
-        "price_usd": 59.99,
-        "price_eur": 55.19,
+        "name": "Defenders of Oasis",
+        "price_usd": 63.89,
+        "price_eur": 58.78,
         "isHistory": false
       },
       {
         "rank": 14,
-        "name": "Defenders of Oasis",
-        "price_usd": 59.06,
-        "price_eur": 54.34,
+        "name": "Sega Game Gear Handheld",
+        "price_usd": 59.99,
+        "price_eur": 55.19,
         "isHistory": false
       },
       {
@@ -1944,14 +1944,14 @@
       },
       {
         "rank": 14,
-        "name": "Sega Genesis Speakers",
-        "price_usd": 300,
-        "price_eur": 276,
+        "name": "Sega Nomad",
+        "price_usd": 300.5,
+        "price_eur": 276.46,
         "isHistory": false
       },
       {
         "rank": 15,
-        "name": "Sega Nomad",
+        "name": "Sega Genesis Speakers",
         "price_usd": 300,
         "price_eur": 276,
         "isHistory": false
@@ -2282,8 +2282,8 @@
       {
         "rank": 1,
         "name": "Zelda Majora's Mask [Adventure Set]",
-        "price_usd": 1741.96,
-        "price_eur": 1602.6,
+        "price_usd": 1741.91,
+        "price_eur": 1602.56,
         "isHistory": false
       },
       {
@@ -2530,8 +2530,8 @@
       {
         "rank": 16,
         "name": "Pokemon [Legendary Not For Resale Y90E]",
-        "price_usd": 674.18,
-        "price_eur": 620.25,
+        "price_usd": 672.4,
+        "price_eur": 618.61,
         "isHistory": false
       },
       {
@@ -2799,16 +2799,16 @@
       },
       {
         "rank": 14,
-        "name": "Power Pad Test Cartridge",
-        "price_usd": 1295.96,
-        "price_eur": 1192.28,
+        "name": "Flintstones Surprise at Dinosaur Peak",
+        "price_usd": 1340.21,
+        "price_eur": 1232.99,
         "isHistory": false
       },
       {
         "rank": 15,
-        "name": "Flintstones Surprise at Dinosaur Peak",
-        "price_usd": 1247.31,
-        "price_eur": 1147.53,
+        "name": "Power Pad Test Cartridge",
+        "price_usd": 1295.96,
+        "price_eur": 1192.28,
         "isHistory": false
       },
       {
@@ -2944,8 +2944,8 @@
       {
         "rank": 14,
         "name": "Crush Roller",
-        "price_usd": 67.3,
-        "price_eur": 61.92,
+        "price_usd": 67.65,
+        "price_eur": 62.24,
         "isHistory": false
       },
       {
@@ -2978,16 +2978,16 @@
       },
       {
         "rank": 19,
-        "name": "Picture Puzzle",
-        "price_usd": 52.47,
-        "price_eur": 48.27,
+        "name": "Metal Slug 1st Mission",
+        "price_usd": 53.34,
+        "price_eur": 49.07,
         "isHistory": false
       },
       {
         "rank": 20,
-        "name": "Metal Slug 1st Mission",
-        "price_usd": 52.07,
-        "price_eur": 47.9,
+        "name": "Picture Puzzle",
+        "price_usd": 52.47,
+        "price_eur": 48.27,
         "isHistory": false
       }
     ],
@@ -3064,16 +3064,16 @@
       },
       {
         "rank": 11,
-        "name": "Terra Cresta II",
-        "price_usd": 299.61,
-        "price_eur": 275.64,
+        "name": "Bomberman '93 [Special]",
+        "price_usd": 287.68,
+        "price_eur": 264.67,
         "isHistory": false
       },
       {
         "rank": 12,
-        "name": "Bomberman '93 [Special]",
-        "price_usd": 287.68,
-        "price_eur": 264.67,
+        "name": "Terra Cresta II",
+        "price_usd": 286.77,
+        "price_eur": 263.83,
         "isHistory": false
       },
       {
@@ -3100,8 +3100,8 @@
       {
         "rank": 16,
         "name": "Tatsujin",
-        "price_usd": 245.47,
-        "price_eur": 225.83,
+        "price_usd": 249.18,
+        "price_eur": 229.25,
         "isHistory": false
       },
       {
@@ -3349,29 +3349,29 @@
       {
         "rank": 11,
         "name": "Valkyrie Profile",
-        "price_usd": 198.97,
-        "price_eur": 183.05,
+        "price_usd": 199.99,
+        "price_eur": 183.99,
         "isHistory": false
       },
       {
         "rank": 12,
-        "name": "Silent Hill",
-        "price_usd": 187.5,
-        "price_eur": 172.5,
-        "isHistory": false
-      },
-      {
-        "rank": 13,
         "name": "PSOne LCD Screen",
         "price_usd": 180.37,
         "price_eur": 165.94,
         "isHistory": false
       },
       {
-        "rank": 14,
+        "rank": 13,
         "name": "Pink Panther Pinkadelic Pursuit",
         "price_usd": 170,
         "price_eur": 156.4,
+        "isHistory": false
+      },
+      {
+        "rank": 14,
+        "name": "Silent Hill",
+        "price_usd": 165,
+        "price_eur": 151.8,
         "isHistory": false
       },
       {
@@ -3384,8 +3384,8 @@
       {
         "rank": 16,
         "name": "Silent Hill [Greatest Hits]",
-        "price_usd": 154.93,
-        "price_eur": 142.54,
+        "price_usd": 154.83,
+        "price_eur": 142.44,
         "isHistory": false
       },
       {
@@ -3519,8 +3519,8 @@
       {
         "rank": 15,
         "name": "Silent Hill: Shattered Memories",
-        "price_usd": 392.25,
-        "price_eur": 360.87,
+        "price_usd": 383.6,
+        "price_eur": 352.91,
         "isHistory": false
       },
       {
@@ -3563,8 +3563,8 @@
       {
         "rank": 1,
         "name": "The Hilton Family",
-        "price_usd": 1311.7,
-        "price_eur": 1206.76,
+        "price_usd": 1311.92,
+        "price_eur": 1206.97,
         "isHistory": false
       },
       {
@@ -3604,16 +3604,16 @@
       },
       {
         "rank": 7,
-        "name": "PSP 3000 Limited Edition God of War Version [Black & Red]",
+        "name": "PSP Go Piano Black",
         "price_usd": 199.99,
         "price_eur": 183.99,
         "isHistory": false
       },
       {
         "rank": 8,
-        "name": "PSP Go Piano Black",
-        "price_usd": 198.42,
-        "price_eur": 182.55,
+        "name": "PSP 3000 Limited Edition God of War Version [Black & Red]",
+        "price_usd": 199.99,
+        "price_eur": 183.99,
         "isHistory": false
       },
       {
@@ -3726,8 +3726,8 @@
       {
         "rank": 4,
         "name": "Motherbase",
-        "price_usd": 215.05,
-        "price_eur": 197.85,
+        "price_usd": 214.4,
+        "price_eur": 197.25,
         "isHistory": false
       },
       {
@@ -3990,8 +3990,8 @@
       {
         "rank": 1,
         "name": "Donkey Kong Country [5-Game Crate]",
-        "price_usd": 1455.62,
-        "price_eur": 1339.17,
+        "price_usd": 1455.59,
+        "price_eur": 1339.14,
         "isHistory": false
       },
       {
@@ -4451,44 +4451,44 @@
       },
       {
         "rank": 6,
+        "name": "Wonderswan [Digimon Version]",
+        "price_usd": 133.49,
+        "price_eur": 122.81,
+        "isHistory": false
+      },
+      {
+        "rank": 7,
         "name": "Rainbow Islands: Putty's Party",
         "price_usd": 130,
         "price_eur": 119.6,
         "isHistory": false
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "Glocal Hexcite",
         "price_usd": 95,
         "price_eur": 87.4,
         "isHistory": false
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "Pocket Fighter",
         "price_usd": 92.78,
         "price_eur": 85.36,
         "isHistory": false
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "Makai-Mura for WonderSwan",
         "price_usd": 87,
         "price_eur": 80.04,
         "isHistory": false
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "WonderSwan Skeleton Pink",
         "price_usd": 85.97,
         "price_eur": 79.09,
-        "isHistory": false
-      },
-      {
-        "rank": 11,
-        "name": "Ochan no Oekaki Logic",
-        "price_usd": 80,
-        "price_eur": 73.6,
         "isHistory": false
       },
       {
@@ -4500,30 +4500,30 @@
       },
       {
         "rank": 13,
+        "name": "Ochan no Oekaki Logic",
+        "price_usd": 80,
+        "price_eur": 73.6,
+        "isHistory": false
+      },
+      {
+        "rank": 14,
         "name": "Wonderswan [Soda Blue]",
         "price_usd": 78.89,
         "price_eur": 72.58,
         "isHistory": false
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "WonderSwan Metalic Blue",
         "price_usd": 76,
         "price_eur": 69.92,
         "isHistory": false
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "Rockman & Forte",
         "price_usd": 75.02,
         "price_eur": 69.02,
-        "isHistory": false
-      },
-      {
-        "rank": 16,
-        "name": "WonderSwan Skeleton Green",
-        "price_usd": 75,
-        "price_eur": 69,
         "isHistory": false
       },
       {
@@ -4535,23 +4535,23 @@
       },
       {
         "rank": 18,
+        "name": "WonderSwan Skeleton Green",
+        "price_usd": 75,
+        "price_eur": 69,
+        "isHistory": false
+      },
+      {
+        "rank": 19,
         "name": "Kaze no Klonoa: Moonlight Museum",
         "price_usd": 72.99,
         "price_eur": 67.15,
         "isHistory": false
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "Uzumaki: Denshi Kaiki Hen",
         "price_usd": 70,
         "price_eur": 64.4,
-        "isHistory": false
-      },
-      {
-        "rank": 20,
-        "name": "Engacho",
-        "price_usd": 67.78,
-        "price_eur": 62.36,
         "isHistory": false
       }
     ],
@@ -4573,8 +4573,8 @@
       {
         "rank": 3,
         "name": "Super Robot Taisen Compact 3",
-        "price_usd": 152.78,
-        "price_eur": 140.56,
+        "price_usd": 152.76,
+        "price_eur": 140.54,
         "isHistory": false
       },
       {
