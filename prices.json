@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "systems": {
     "3do": [
       {
@@ -117,8 +117,8 @@
       {
         "rank": 17,
         "name": "NeuroDancer: Journey Into The Neuronet",
-        "price_usd": 137.39,
-        "price_eur": 126.4,
+        "price_usd": 137.36,
+        "price_eur": 126.37,
         "isHistory": false
       },
       {
@@ -433,8 +433,8 @@
       {
         "rank": 1,
         "name": "Ultima I: The Original",
-        "price_usd": 563.89,
-        "price_eur": 518.78,
+        "price_usd": 563.78,
+        "price_eur": 518.68,
         "isHistory": false
       },
       {
@@ -666,8 +666,8 @@
       {
         "rank": 14,
         "name": "Game Drive",
-        "price_usd": 95.29,
-        "price_eur": 87.67,
+        "price_usd": 95.51,
+        "price_eur": 87.87,
         "isHistory": false
       },
       {
@@ -717,8 +717,8 @@
       {
         "rank": 1,
         "name": "Atari Jaguar System",
-        "price_usd": 493.99,
-        "price_eur": 454.47,
+        "price_usd": 499.99,
+        "price_eur": 459.99,
         "isHistory": false
       },
       {
@@ -752,8 +752,8 @@
       {
         "rank": 6,
         "name": "Atari Karts",
-        "price_usd": 210.81,
-        "price_eur": 193.95,
+        "price_usd": 208.6,
+        "price_eur": 191.91,
         "isHistory": false
       },
       {
@@ -786,37 +786,37 @@
       },
       {
         "rank": 11,
-        "name": "Rayman",
-        "price_usd": 169.99,
-        "price_eur": 156.39,
-        "isHistory": false
-      },
-      {
-        "rank": 12,
         "name": "AirCars",
         "price_usd": 169.95,
         "price_eur": 156.35,
         "isHistory": false
       },
       {
-        "rank": 13,
+        "rank": 12,
         "name": "BattleSphere Gold",
         "price_usd": 169.95,
         "price_eur": 156.35,
         "isHistory": false
       },
       {
-        "rank": 14,
+        "rank": 13,
         "name": "Bubble Bobble",
         "price_usd": 164.99,
         "price_eur": 151.79,
         "isHistory": false
       },
       {
-        "rank": 15,
+        "rank": 14,
         "name": "NBA Jam: Tournament Edition",
-        "price_usd": 154.22,
-        "price_eur": 141.88,
+        "price_usd": 155.63,
+        "price_eur": 143.18,
+        "isHistory": false
+      },
+      {
+        "rank": 15,
+        "name": "Rayman",
+        "price_usd": 150,
+        "price_eur": 138,
         "isHistory": false
       },
       {
@@ -957,14 +957,14 @@
       },
       {
         "rank": 15,
-        "name": "Code Breaker",
+        "name": "JoJo's Bizarre Adventure",
         "price_usd": 119.99,
         "price_eur": 110.39,
         "isHistory": false
       },
       {
         "rank": 16,
-        "name": "JoJo's Bizarre Adventure",
+        "name": "Code Breaker",
         "price_usd": 119.99,
         "price_eur": 110.39,
         "isHistory": false
@@ -972,8 +972,8 @@
       {
         "rank": 17,
         "name": "Resident Evil 2",
-        "price_usd": 119.95,
-        "price_eur": 110.35,
+        "price_usd": 105.17,
+        "price_eur": 96.76,
         "isHistory": false
       },
       {
@@ -1023,8 +1023,8 @@
       {
         "rank": 4,
         "name": "All Night Nippon Super Mario Bros",
-        "price_usd": 90.73,
-        "price_eur": 83.47,
+        "price_usd": 90.51,
+        "price_eur": 83.27,
         "isHistory": false
       },
       {
@@ -1078,65 +1078,65 @@
       },
       {
         "rank": 12,
-        "name": "Falsion",
-        "price_usd": 46.11,
-        "price_eur": 42.42,
-        "isHistory": false
-      },
-      {
-        "rank": 13,
         "name": "Clu Clu Land",
         "price_usd": 42.99,
         "price_eur": 39.55,
         "isHistory": false
       },
       {
-        "rank": 14,
+        "rank": 13,
         "name": "Panic Space",
         "price_usd": 42.2,
         "price_eur": 38.82,
         "isHistory": false
       },
       {
-        "rank": 15,
+        "rank": 14,
         "name": "Kick Challenger: Air Foot",
         "price_usd": 41.47,
         "price_eur": 38.15,
         "isHistory": false
       },
       {
-        "rank": 16,
+        "rank": 15,
         "name": "Time Twist: Rekishi no Katasumi de [Kouhen]",
         "price_usd": 41.06,
         "price_eur": 37.78,
         "isHistory": false
       },
       {
-        "rank": 17,
+        "rank": 16,
         "name": "Dracula II",
         "price_usd": 40.24,
         "price_eur": 37.02,
         "isHistory": false
       },
       {
-        "rank": 18,
+        "rank": 17,
         "name": "Akumajou Dracula",
         "price_usd": 40,
         "price_eur": 36.8,
         "isHistory": false
       },
       {
-        "rank": 19,
+        "rank": 18,
         "name": "Legend of Zelda",
         "price_usd": 39.99,
         "price_eur": 36.79,
         "isHistory": false
       },
       {
-        "rank": 20,
+        "rank": 19,
         "name": "BurgerTime",
         "price_usd": 39.98,
         "price_eur": 36.78,
+        "isHistory": false
+      },
+      {
+        "rank": 20,
+        "name": "Fire Rock",
+        "price_usd": 37.16,
+        "price_eur": 34.19,
         "isHistory": false
       }
     ],
@@ -1151,8 +1151,8 @@
       {
         "rank": 2,
         "name": "Gimmick",
-        "price_usd": 548.31,
-        "price_eur": 504.45,
+        "price_usd": 544.63,
+        "price_eur": 501.06,
         "isHistory": false
       },
       {
@@ -1490,16 +1490,16 @@
       },
       {
         "rank": 10,
-        "name": "Gameboy Advance SP [Charizard Edition]",
-        "price_usd": 550,
-        "price_eur": 506,
+        "name": "Pokemon Emerald [Not for Resale]",
+        "price_usd": 570.29,
+        "price_eur": 524.67,
         "isHistory": false
       },
       {
         "rank": 11,
-        "name": "Pokemon Emerald [Not for Resale]",
-        "price_usd": 490,
-        "price_eur": 450.8,
+        "name": "Gameboy Advance SP [Charizard Edition]",
+        "price_usd": 550,
+        "price_eur": 506,
         "isHistory": false
       },
       {
@@ -1569,16 +1569,16 @@
     "gbc": [
       {
         "rank": 1,
-        "name": "ModRetro Chromatic [Auduril]",
-        "price_usd": 1100,
-        "price_eur": 1012,
+        "name": "Pokemon Crystal [Not For Resale]",
+        "price_usd": 1200,
+        "price_eur": 1104,
         "isHistory": false
       },
       {
         "rank": 2,
-        "name": "Pokemon Crystal [Not For Resale]",
-        "price_usd": 761.69,
-        "price_eur": 700.75,
+        "name": "ModRetro Chromatic [Auduril]",
+        "price_usd": 1100,
+        "price_eur": 1012,
         "isHistory": false
       },
       {
@@ -1674,37 +1674,37 @@
       },
       {
         "rank": 16,
+        "name": "Pokemon Crystal",
+        "price_usd": 162.47,
+        "price_eur": 149.47,
+        "isHistory": false
+      },
+      {
+        "rank": 17,
         "name": "Survival Kids",
         "price_usd": 157.75,
         "price_eur": 145.13,
         "isHistory": false
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "Bomberman Quest",
         "price_usd": 157.5,
         "price_eur": 144.9,
         "isHistory": false
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "Pokemon Special Edition Gameboy Color System",
         "price_usd": 152.46,
         "price_eur": 140.26,
         "isHistory": false
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "Gameshark [Special Edition for Pokemon Crystal]",
         "price_usd": 150,
         "price_eur": 138,
-        "isHistory": false
-      },
-      {
-        "rank": 20,
-        "name": "Pokemon Crystal",
-        "price_usd": 144.4,
-        "price_eur": 132.85,
         "isHistory": false
       }
     ],
@@ -1938,8 +1938,8 @@
       {
         "rank": 13,
         "name": "MUSHA",
-        "price_usd": 325.55,
-        "price_eur": 299.51,
+        "price_usd": 317.83,
+        "price_eur": 292.4,
         "isHistory": false
       },
       {
@@ -1987,8 +1987,8 @@
       {
         "rank": 20,
         "name": "Blockbuster Game Factory Blue",
-        "price_usd": 208.72,
-        "price_eur": 192.02,
+        "price_usd": 208.74,
+        "price_eur": 192.04,
         "isHistory": false
       }
     ],
@@ -2272,9 +2272,9 @@
       },
       {
         "rank": 20,
-        "name": "Gaiares [Retro-Bit]",
-        "price_usd": 107.16,
-        "price_eur": 98.59,
+        "name": "Saturday Night Slam Masters",
+        "price_usd": 108.13,
+        "price_eur": 99.48,
         "isHistory": false
       }
     ],
@@ -2338,8 +2338,8 @@
       {
         "rank": 9,
         "name": "San Francisco Rush 2049",
-        "price_usd": 272.02,
-        "price_eur": 250.26,
+        "price_usd": 271.84,
+        "price_eur": 250.09,
         "isHistory": false
       },
       {
@@ -2415,8 +2415,8 @@
       {
         "rank": 20,
         "name": "Nintendo 64 Ice Blue Console",
-        "price_usd": 164.5,
-        "price_eur": 151.34,
+        "price_usd": 164.51,
+        "price_eur": 151.35,
         "isHistory": false
       }
     ],
@@ -2425,8 +2425,8 @@
       {
         "rank": 1,
         "name": "Pokemon [Not for Resale Arceus]",
-        "price_usd": 2722.65,
-        "price_eur": 2504.84,
+        "price_usd": 2750,
+        "price_eur": 2530,
         "isHistory": false
       },
       {
@@ -2446,8 +2446,8 @@
       {
         "rank": 4,
         "name": "Darkrai Distribution",
-        "price_usd": 2322.02,
-        "price_eur": 2136.26,
+        "price_usd": 2321.73,
+        "price_eur": 2135.99,
         "isHistory": false
       },
       {
@@ -2509,8 +2509,8 @@
       {
         "rank": 13,
         "name": "Pokemon [Not for Resale Diamond & Pearl]",
-        "price_usd": 889.12,
-        "price_eur": 817.99,
+        "price_usd": 888.36,
+        "price_eur": 817.29,
         "isHistory": false
       },
       {
@@ -2793,8 +2793,8 @@
       {
         "rank": 13,
         "name": "Peek-a-Boo Poker",
-        "price_usd": 1734.4,
-        "price_eur": 1595.65,
+        "price_usd": 1734.33,
+        "price_eur": 1595.58,
         "isHistory": false
       },
       {
@@ -3477,8 +3477,8 @@
       {
         "rank": 9,
         "name": "Kuon",
-        "price_usd": 813.96,
-        "price_eur": 748.84,
+        "price_usd": 813.93,
+        "price_eur": 748.82,
         "isHistory": false
       },
       {
@@ -3584,8 +3584,8 @@
       {
         "rank": 4,
         "name": "PSP 3000 Gran Turismo Limited Edition Pack [Mystic Silver]",
-        "price_usd": 232.55,
-        "price_eur": 213.95,
+        "price_usd": 237.12,
+        "price_eur": 218.15,
         "isHistory": false
       },
       {
@@ -3604,14 +3604,14 @@
       },
       {
         "rank": 7,
-        "name": "PSP 3000 Limited Edition God of War Version [Black & Red]",
+        "name": "PSP Go Piano Black",
         "price_usd": 199.99,
         "price_eur": 183.99,
         "isHistory": false
       },
       {
         "rank": 8,
-        "name": "PSP Go Piano Black",
+        "name": "PSP 3000 Limited Edition God of War Version [Black & Red]",
         "price_usd": 199.99,
         "price_eur": 183.99,
         "isHistory": false
@@ -3647,8 +3647,8 @@
       {
         "rank": 13,
         "name": "Shin Megami Tensei: Persona [Collector's Edition]",
-        "price_usd": 164.03,
-        "price_eur": 150.91,
+        "price_usd": 170.48,
+        "price_eur": 156.84,
         "isHistory": false
       },
       {
@@ -3696,8 +3696,8 @@
       {
         "rank": 20,
         "name": "Shin Megami Tensei: Persona 2: Innocent Sin",
-        "price_usd": 142.5,
-        "price_eur": 131.1,
+        "price_usd": 141.18,
+        "price_eur": 129.89,
         "isHistory": false
       }
     ],
@@ -3944,16 +3944,16 @@
       },
       {
         "rank": 15,
-        "name": "Deae Tonosama Appare Ichiban",
-        "price_usd": 224.37,
-        "price_eur": 206.42,
+        "name": "Sutte Hakkun",
+        "price_usd": 224,
+        "price_eur": 206.08,
         "isHistory": false
       },
       {
         "rank": 16,
-        "name": "Sutte Hakkun",
-        "price_usd": 224,
-        "price_eur": 206.08,
+        "name": "Deae Tonosama Appare Ichiban",
+        "price_usd": 222.3,
+        "price_eur": 204.52,
         "isHistory": false
       },
       {
@@ -4217,8 +4217,8 @@
       {
         "rank": 13,
         "name": "Rip Off",
-        "price_usd": 19.52,
-        "price_eur": 17.96,
+        "price_usd": 19.51,
+        "price_eur": 17.95,
         "isHistory": false
       },
       {
@@ -4550,8 +4550,8 @@
       {
         "rank": 20,
         "name": "Engacho",
-        "price_usd": 67.78,
-        "price_eur": 62.36,
+        "price_usd": 67.4,
+        "price_eur": 62.01,
         "isHistory": false
       }
     ],
@@ -4621,16 +4621,16 @@
       },
       {
         "rank": 10,
-        "name": "Rockman EXE WS",
-        "price_usd": 129.7,
-        "price_eur": 119.32,
+        "name": "Rockman EXE N1 Battle",
+        "price_usd": 129.59,
+        "price_eur": 119.22,
         "isHistory": false
       },
       {
         "rank": 11,
-        "name": "Rockman EXE N1 Battle",
-        "price_usd": 129.59,
-        "price_eur": 119.22,
+        "name": "Rockman EXE WS",
+        "price_usd": 122.67,
+        "price_eur": 112.86,
         "isHistory": false
       },
       {
@@ -4806,8 +4806,8 @@
       {
         "rank": 16,
         "name": "Backgammon [ROM Cartridge]",
-        "price_usd": 81.51,
-        "price_eur": 74.99,
+        "price_usd": 82.71,
+        "price_eur": 76.09,
         "isHistory": false
       },
       {
