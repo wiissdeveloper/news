@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "systems": {
     "3do": [
       {
@@ -531,8 +531,8 @@
       {
         "rank": 15,
         "name": "Atari 400 Console",
-        "price_usd": 107.32,
-        "price_eur": 98.73,
+        "price_usd": 108.95,
+        "price_eur": 100.23,
         "isHistory": false
       },
       {
@@ -630,16 +630,16 @@
       },
       {
         "rank": 9,
-        "name": "Lemmings",
-        "price_usd": 114.6,
-        "price_eur": 105.43,
+        "name": "Raiden",
+        "price_usd": 112.75,
+        "price_eur": 103.73,
         "isHistory": false
       },
       {
         "rank": 10,
-        "name": "Raiden",
-        "price_usd": 112.75,
-        "price_eur": 103.73,
+        "name": "Lemmings",
+        "price_usd": 109.8,
+        "price_eur": 101.02,
         "isHistory": false
       },
       {
@@ -786,14 +786,14 @@
       },
       {
         "rank": 11,
-        "name": "BattleSphere Gold",
+        "name": "AirCars",
         "price_usd": 169.95,
         "price_eur": 156.35,
         "isHistory": false
       },
       {
         "rank": 12,
-        "name": "AirCars",
+        "name": "BattleSphere Gold",
         "price_usd": 169.95,
         "price_eur": 156.35,
         "isHistory": false
@@ -1107,8 +1107,8 @@
       {
         "rank": 16,
         "name": "Dracula II",
-        "price_usd": 40.24,
-        "price_eur": 37.02,
+        "price_usd": 40.39,
+        "price_eur": 37.16,
         "isHistory": false
       },
       {
@@ -1270,8 +1270,8 @@
       {
         "rank": 19,
         "name": "Metal Slader Glory",
-        "price_usd": 197.49,
-        "price_eur": 181.69,
+        "price_usd": 197.28,
+        "price_eur": 181.5,
         "isHistory": false
       },
       {
@@ -1321,8 +1321,8 @@
       {
         "rank": 6,
         "name": "Analogue Pocket [Natural Anodized]",
-        "price_usd": 877.25,
-        "price_eur": 807.07,
+        "price_usd": 884.31,
+        "price_eur": 813.57,
         "isHistory": false
       },
       {
@@ -1334,14 +1334,14 @@
       },
       {
         "rank": 8,
-        "name": "Analogue Pocket [Supreme Red]",
+        "name": "Analogue Pocket [Black Anodized]",
         "price_usd": 700,
         "price_eur": 644,
         "isHistory": false
       },
       {
         "rank": 9,
-        "name": "Analogue Pocket [Black Anodized]",
+        "name": "Analogue Pocket [Supreme Red]",
         "price_usd": 700,
         "price_eur": 644,
         "isHistory": false
@@ -1533,8 +1533,8 @@
       {
         "rank": 16,
         "name": "Car Battler Joe",
-        "price_usd": 314.83,
-        "price_eur": 289.64,
+        "price_usd": 314.4,
+        "price_eur": 289.25,
         "isHistory": false
       },
       {
@@ -1626,8 +1626,8 @@
       {
         "rank": 9,
         "name": "Resident Evil Gaiden",
-        "price_usd": 277,
-        "price_eur": 254.84,
+        "price_usd": 272.5,
+        "price_eur": 250.7,
         "isHistory": false
       },
       {
@@ -1681,23 +1681,23 @@
       },
       {
         "rank": 17,
-        "name": "Survival Kids",
-        "price_usd": 157.75,
-        "price_eur": 145.13,
-        "isHistory": false
-      },
-      {
-        "rank": 18,
         "name": "Bomberman Quest",
         "price_usd": 157.5,
         "price_eur": 144.9,
         "isHistory": false
       },
       {
-        "rank": 19,
+        "rank": 18,
         "name": "Pokemon Special Edition Gameboy Color System",
         "price_usd": 152.46,
         "price_eur": 140.26,
+        "isHistory": false
+      },
+      {
+        "rank": 19,
+        "name": "Survival Kids",
+        "price_usd": 152,
+        "price_eur": 139.84,
         "isHistory": false
       },
       {
@@ -1739,16 +1739,16 @@
       },
       {
         "rank": 5,
-        "name": "Game Gear System with Super Columns",
-        "price_usd": 137.33,
-        "price_eur": 126.34,
+        "name": "Pete Sampras Tennis",
+        "price_usd": 137.1,
+        "price_eur": 126.13,
         "isHistory": false
       },
       {
         "rank": 6,
-        "name": "Pete Sampras Tennis",
-        "price_usd": 137.1,
-        "price_eur": 126.13,
+        "name": "Game Gear System with Super Columns",
+        "price_usd": 135.88,
+        "price_eur": 125.01,
         "isHistory": false
       },
       {
@@ -1761,8 +1761,8 @@
       {
         "rank": 8,
         "name": "EverDrive GG X7",
-        "price_usd": 84.75,
-        "price_eur": 77.97,
+        "price_usd": 84.79,
+        "price_eur": 78.01,
         "isHistory": false
       },
       {
@@ -1844,7 +1844,7 @@
       },
       {
         "rank": 20,
-        "name": "Gear Master Converter",
+        "name": "Vampire Master of Darkness",
         "price_usd": 45,
         "price_eur": 41.4,
         "isHistory": false
@@ -2467,8 +2467,8 @@
       {
         "rank": 7,
         "name": "Pokemon [Not for Resale Deoxys]",
-        "price_usd": 1917.09,
-        "price_eur": 1763.72,
+        "price_usd": 1916.48,
+        "price_eur": 1763.16,
         "isHistory": false
       },
       {
@@ -2495,8 +2495,8 @@
       {
         "rank": 11,
         "name": "Pokemon [Not for Resale Zoroark]",
-        "price_usd": 995.04,
-        "price_eur": 915.44,
+        "price_usd": 1007.79,
+        "price_eur": 927.17,
         "isHistory": false
       },
       {
@@ -2692,16 +2692,16 @@
       },
       {
         "rank": 19,
-        "name": "NeoSD PRO AES [Vengeance Hunters Special Edition]",
-        "price_usd": 999.99,
-        "price_eur": 919.99,
+        "name": "Neo Geo System",
+        "price_usd": 983.73,
+        "price_eur": 905.03,
         "isHistory": false
       },
       {
         "rank": 20,
-        "name": "Neo Geo System",
-        "price_usd": 983.73,
-        "price_eur": 905.03,
+        "name": "NeoSD PRO AES [Vengeance Hunters Special Edition]",
+        "price_usd": 912.49,
+        "price_eur": 839.49,
         "isHistory": false
       }
     ],
@@ -3127,9 +3127,9 @@
       },
       {
         "rank": 20,
-        "name": "PC-Engine CD-ROM2 System",
-        "price_usd": 176.12,
-        "price_eur": 162.03,
+        "name": "Mesopotamia",
+        "price_usd": 169.99,
+        "price_eur": 156.39,
         "isHistory": false
       }
     ],
@@ -3384,8 +3384,8 @@
       {
         "rank": 16,
         "name": "Silent Hill [Greatest Hits]",
-        "price_usd": 154.83,
-        "price_eur": 142.44,
+        "price_usd": 154.69,
+        "price_eur": 142.31,
         "isHistory": false
       },
       {
@@ -3477,8 +3477,8 @@
       {
         "rank": 9,
         "name": "Kuon",
-        "price_usd": 813.93,
-        "price_eur": 748.82,
+        "price_usd": 807.77,
+        "price_eur": 743.15,
         "isHistory": false
       },
       {
@@ -3505,8 +3505,8 @@
       {
         "rank": 13,
         "name": "Xenosaga 3 [Lenticular Cover]",
-        "price_usd": 464.23,
-        "price_eur": 427.09,
+        "price_usd": 474.99,
+        "price_eur": 436.99,
         "isHistory": false
       },
       {
@@ -3526,8 +3526,8 @@
       {
         "rank": 16,
         "name": "Obscure",
-        "price_usd": 337.68,
-        "price_eur": 310.67,
+        "price_usd": 341.24,
+        "price_eur": 313.94,
         "isHistory": false
       },
       {
@@ -3696,8 +3696,8 @@
       {
         "rank": 20,
         "name": "Shin Megami Tensei: Persona 2: Innocent Sin",
-        "price_usd": 141.18,
-        "price_eur": 129.89,
+        "price_usd": 140.59,
+        "price_eur": 129.34,
         "isHistory": false
       }
     ],
@@ -3760,37 +3760,37 @@
       },
       {
         "rank": 9,
+        "name": "After Burner Complete",
+        "price_usd": 112.5,
+        "price_eur": 103.5,
+        "isHistory": false
+      },
+      {
+        "rank": 10,
         "name": "Stellar Assault",
         "price_usd": 104.96,
         "price_eur": 96.56,
         "isHistory": false
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "Slam City",
         "price_usd": 91.75,
         "price_eur": 84.41,
         "isHistory": false
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "Space Harrier",
         "price_usd": 84.76,
         "price_eur": 77.98,
         "isHistory": false
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "Supreme Warrior",
         "price_usd": 82.62,
         "price_eur": 76.01,
-        "isHistory": false
-      },
-      {
-        "rank": 13,
-        "name": "After Burner Complete",
-        "price_usd": 80.9,
-        "price_eur": 74.43,
         "isHistory": false
       },
       {
@@ -4045,16 +4045,16 @@
       },
       {
         "rank": 9,
-        "name": "Final Fight 3",
-        "price_usd": 263.35,
-        "price_eur": 242.28,
+        "name": "X-Zone",
+        "price_usd": 263.11,
+        "price_eur": 242.06,
         "isHistory": false
       },
       {
         "rank": 10,
-        "name": "X-Zone",
-        "price_usd": 263.11,
-        "price_eur": 242.06,
+        "name": "Final Fight 3",
+        "price_usd": 261.88,
+        "price_eur": 240.93,
         "isHistory": false
       },
       {
@@ -4275,8 +4275,8 @@
       {
         "rank": 1,
         "name": "Jack Bros.",
-        "price_usd": 889.5,
-        "price_eur": 818.34,
+        "price_usd": 879.42,
+        "price_eur": 809.07,
         "isHistory": false
       },
       {
@@ -4785,8 +4785,8 @@
       {
         "rank": 13,
         "name": "Sinclair ZX Spectrum +2 Action Pack",
-        "price_usd": 88.6,
-        "price_eur": 81.51,
+        "price_usd": 88.83,
+        "price_eur": 81.72,
         "isHistory": false
       },
       {
