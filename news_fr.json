@@ -1,6 +1,14 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "notices": [
+    {
+      "guid": "https://www.jeuxvideo.com/news/2118788/disney-dreamlight-valley-ce-personnage-debarque-enfin-dans-la-prochaine-mise-a-jour-de-noel.htm",
+      "title": "Disney Dreamlight Valley : ce personnage débarque enfin dans la prochaine mise à jour de Noël",
+      "link": "https://www.jeuxvideo.com/news/2118788/disney-dreamlight-valley-ce-personnage-debarque-enfin-dans-la-prochaine-mise-a-jour-de-noel.htm",
+      "pubDate": "Sat, 05 Dec 2026 20:10:07 +0100",
+      "contentSnippet": "Gameloft a donc décidé de ne pas nous laisser une minute de répit ! À peine le temps de finir le dernier DLC The Keepsake Sea qu’une nouvelle mise à jour gratuite débarque le 9 décembre prochain, avec plein de nouveautés, récompenses et l'arrivée d’un tout nouveau personnage. Que nous réserve la mise...",
+      "thumbnail": "https://image.jeuxvideo.com/medias-lg/179639/1796391388-6962-card.jpg"
+    },
     {
       "guid": "https://www.actugaming.net/?p=839014",
       "title": "Fortnite Infinité : Après une fuite provenant d’Xbox, Epic Games obligé d’accélérer la communication à quelques heures de l’événement « Requiem »",
@@ -88,14 +96,6 @@
       "pubDate": "Fri, 04 Dec 2026 22:20:07 +0100",
       "contentSnippet": "Alors que CD Projekt Red prépare une nouvelle présentation de The Witcher 4 aux Game Awards 2026, le jeu n'est pourtant pas attendu avant 2028. Cette façon de communiquer illustre l'une des pires habitudes de l'industrie moderne : vendre du rêve des années avant la sortie.",
       "thumbnail": "https://image.jeuxvideo.com/medias-lg/179638/1796380730-997-card.jpg"
-    },
-    {
-      "guid": "https://www.jeuxvideo.com/news/2118455/28-nominations-0-victoire-le-studio-maudit-des-game-awards.htm",
-      "title": "28 nominations, 0 victoire : le studio maudit des Game Awards",
-      "link": "https://www.jeuxvideo.com/news/2118455/28-nominations-0-victoire-le-studio-maudit-des-game-awards.htm",
-      "pubDate": "Fri, 04 Dec 2026 21:40:09 +0100",
-      "contentSnippet": "Depuis la création des Game Awards en 2014,  ce studio américain a accumulé 28 nominations sans remporter la moindre récompense. À l'approche de l'édition prévue le 10 décembre 2026 à Los Angeles, le studio de PlayStation dispose de deux nouvelles occasions de débloquer enfin son compteur.",
-      "thumbnail": "https://image.jeuxvideo.com/medias-lg/179631/1796312782-1847-card.jpg"
     }
   ]
 }
