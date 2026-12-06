@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "systems": {
     "3do": [
       {
@@ -12,8 +12,8 @@
       {
         "rank": 2,
         "name": "Panasonic FZ-10 Console [Gex Bundle]",
-        "price_usd": 388.62,
-        "price_eur": 357.53,
+        "price_usd": 387.07,
+        "price_eur": 356.1,
         "isHistory": false
       },
       {
@@ -510,8 +510,8 @@
       {
         "rank": 12,
         "name": "Flip Flop",
-        "price_usd": 131.38,
-        "price_eur": 120.87,
+        "price_usd": 130.95,
+        "price_eur": 120.47,
         "isHistory": false
       },
       {
@@ -530,44 +530,44 @@
       },
       {
         "rank": 15,
+        "name": "Boulder Dash",
+        "price_usd": 115.06,
+        "price_eur": 105.86,
+        "isHistory": false
+      },
+      {
+        "rank": 16,
         "name": "Atari 400 Console",
         "price_usd": 108.95,
         "price_eur": 100.23,
         "isHistory": false
       },
       {
-        "rank": 16,
+        "rank": 17,
         "name": "Super Zaxxon",
         "price_usd": 98.65,
         "price_eur": 90.76,
         "isHistory": false
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "Spy Hunter",
         "price_usd": 97.84,
         "price_eur": 90.01,
         "isHistory": false
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "Thunderfox",
         "price_usd": 94.99,
         "price_eur": 87.39,
         "isHistory": false
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "Bounty Bob Strikes Back",
         "price_usd": 94.95,
         "price_eur": 87.35,
-        "isHistory": false
-      },
-      {
-        "rank": 20,
-        "name": "Atari 400 Mini",
-        "price_usd": 90,
-        "price_eur": 82.8,
         "isHistory": false
       }
     ],
@@ -708,8 +708,8 @@
       {
         "rank": 20,
         "name": "Desert Strike",
-        "price_usd": 65.66,
-        "price_eur": 60.41,
+        "price_usd": 65.61,
+        "price_eur": 60.36,
         "isHistory": false
       }
     ],
@@ -888,8 +888,8 @@
       {
         "rank": 5,
         "name": "Cannon Spike",
-        "price_usd": 222.5,
-        "price_eur": 204.7,
+        "price_usd": 222.44,
+        "price_eur": 204.64,
         "isHistory": false
       },
       {
@@ -1363,8 +1363,8 @@
       {
         "rank": 12,
         "name": "Analogue Pocket [Transparent Green]",
-        "price_usd": 547.85,
-        "price_eur": 504.02,
+        "price_usd": 548.38,
+        "price_eur": 504.51,
         "isHistory": false
       },
       {
@@ -1404,14 +1404,14 @@
       },
       {
         "rank": 18,
-        "name": "Analogue Pocket [Berry]",
+        "name": "Analogue Pocket [Red]",
         "price_usd": 500,
         "price_eur": 460,
         "isHistory": false
       },
       {
         "rank": 19,
-        "name": "Analogue Pocket [Red]",
+        "name": "Analogue Pocket [Berry]",
         "price_usd": 500,
         "price_eur": 460,
         "isHistory": false
@@ -1539,14 +1539,14 @@
       },
       {
         "rank": 17,
-        "name": "Gameboy Advance SP [Groudon Edition]",
+        "name": "Drill Dozer [Not for Resale]",
         "price_usd": 300,
         "price_eur": 276,
         "isHistory": false
       },
       {
         "rank": 18,
-        "name": "Drill Dozer [Not for Resale]",
+        "name": "Gameboy Advance SP [Groudon Edition]",
         "price_usd": 300,
         "price_eur": 276,
         "isHistory": false
@@ -1612,8 +1612,8 @@
       {
         "rank": 7,
         "name": "Pokemon Gold [Not For Resale]",
-        "price_usd": 396.58,
-        "price_eur": 364.85,
+        "price_usd": 398.73,
+        "price_eur": 366.83,
         "isHistory": false
       },
       {
@@ -1660,23 +1660,23 @@
       },
       {
         "rank": 14,
+        "name": "Pokemon Crystal",
+        "price_usd": 176.93,
+        "price_eur": 162.78,
+        "isHistory": false
+      },
+      {
+        "rank": 15,
         "name": "Modretro Chromatic [GameStop]",
         "price_usd": 165.25,
         "price_eur": 152.03,
         "isHistory": false
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "The Year After [Collector's Edition]",
         "price_usd": 164.65,
         "price_eur": 151.48,
-        "isHistory": false
-      },
-      {
-        "rank": 16,
-        "name": "Pokemon Crystal",
-        "price_usd": 162.47,
-        "price_eur": 149.47,
         "isHistory": false
       },
       {
@@ -1712,22 +1712,22 @@
       {
         "rank": 1,
         "name": "Sega Game Gear [Super Sonic Sports Pack]",
-        "price_usd": 277.18,
-        "price_eur": 255.01,
+        "price_usd": 277.07,
+        "price_eur": 254.9,
         "isHistory": false
       },
       {
         "rank": 2,
         "name": "Mega Man",
-        "price_usd": 235,
-        "price_eur": 216.2,
+        "price_usd": 243.03,
+        "price_eur": 223.59,
         "isHistory": false
       },
       {
         "rank": 3,
         "name": "Blue Sega Game Gear",
-        "price_usd": 153.16,
-        "price_eur": 140.91,
+        "price_usd": 155.42,
+        "price_eur": 142.99,
         "isHistory": false
       },
       {
@@ -1903,8 +1903,8 @@
       {
         "rank": 8,
         "name": "Analogue Mega Sg [White]",
-        "price_usd": 529.14,
-        "price_eur": 486.81,
+        "price_usd": 527.07,
+        "price_eur": 484.9,
         "isHistory": false
       },
       {
@@ -1937,16 +1937,16 @@
       },
       {
         "rank": 13,
-        "name": "MUSHA",
-        "price_usd": 317.83,
-        "price_eur": 292.4,
+        "name": "Sega Nomad",
+        "price_usd": 350,
+        "price_eur": 322,
         "isHistory": false
       },
       {
         "rank": 14,
-        "name": "Sega Nomad",
-        "price_usd": 300.5,
-        "price_eur": 276.46,
+        "name": "MUSHA",
+        "price_usd": 313.97,
+        "price_eur": 288.85,
         "isHistory": false
       },
       {
@@ -2189,8 +2189,8 @@
       {
         "rank": 8,
         "name": "Ecco Jr.",
-        "price_usd": 209.11,
-        "price_eur": 192.38,
+        "price_usd": 208.9,
+        "price_eur": 192.19,
         "isHistory": false
       },
       {
@@ -2623,8 +2623,8 @@
       {
         "rank": 9,
         "name": "Kizuna Encounter",
-        "price_usd": 2301.22,
-        "price_eur": 2117.12,
+        "price_usd": 2301.23,
+        "price_eur": 2117.13,
         "isHistory": false
       },
       {
@@ -3015,16 +3015,16 @@
       },
       {
         "rank": 4,
-        "name": "1941: Counter Attack",
-        "price_usd": 553.18,
-        "price_eur": 508.93,
+        "name": "Magical Chase",
+        "price_usd": 529.62,
+        "price_eur": 487.25,
         "isHistory": false
       },
       {
         "rank": 5,
-        "name": "Magical Chase",
-        "price_usd": 529.62,
-        "price_eur": 487.25,
+        "name": "1941: Counter Attack",
+        "price_usd": 524.6,
+        "price_eur": 482.63,
         "isHistory": false
       },
       {
@@ -3307,15 +3307,15 @@
       {
         "rank": 5,
         "name": "Shadow Tower",
-        "price_usd": 276.97,
-        "price_eur": 254.81,
+        "price_usd": 278.49,
+        "price_eur": 256.21,
         "isHistory": false
       },
       {
         "rank": 6,
         "name": "PSOne Slim Console with LCD Screen Combo",
-        "price_usd": 251.97,
-        "price_eur": 231.81,
+        "price_usd": 253.3,
+        "price_eur": 233.04,
         "isHistory": false
       },
       {
@@ -3342,8 +3342,8 @@
       {
         "rank": 10,
         "name": "Persona Revelations Series",
-        "price_usd": 229.99,
-        "price_eur": 211.59,
+        "price_usd": 220,
+        "price_eur": 202.4,
         "isHistory": false
       },
       {
@@ -3412,8 +3412,8 @@
       {
         "rank": 20,
         "name": "Klonoa Door to Phantomile",
-        "price_usd": 144.64,
-        "price_eur": 133.07,
+        "price_usd": 143.94,
+        "price_eur": 132.42,
         "isHistory": false
       }
     ],
@@ -3498,8 +3498,8 @@
       {
         "rank": 12,
         "name": "Resident Evil 4 Chainsaw Controller",
-        "price_usd": 506.45,
-        "price_eur": 465.93,
+        "price_usd": 543.7,
+        "price_eur": 500.2,
         "isHistory": false
       },
       {
@@ -3547,8 +3547,8 @@
       {
         "rank": 19,
         "name": ".hack Quarantine",
-        "price_usd": 298.82,
-        "price_eur": 274.91,
+        "price_usd": 299.27,
+        "price_eur": 275.33,
         "isHistory": false
       },
       {
@@ -3604,14 +3604,14 @@
       },
       {
         "rank": 7,
-        "name": "PSP Go Piano Black",
+        "name": "PSP 3000 Limited Edition God of War Version [Black & Red]",
         "price_usd": 199.99,
         "price_eur": 183.99,
         "isHistory": false
       },
       {
         "rank": 8,
-        "name": "PSP 3000 Limited Edition God of War Version [Black & Red]",
+        "name": "PSP Go Piano Black",
         "price_usd": 199.99,
         "price_eur": 183.99,
         "isHistory": false
@@ -3654,8 +3654,8 @@
       {
         "rank": 14,
         "name": "Shin Megami Tensei: Persona 2: Innocent Sin [Limited Edition]",
-        "price_usd": 164.11,
-        "price_eur": 150.98,
+        "price_usd": 164.56,
+        "price_eur": 151.4,
         "isHistory": false
       },
       {
@@ -3903,8 +3903,8 @@
       {
         "rank": 9,
         "name": "Ganpuru",
-        "price_usd": 300.74,
-        "price_eur": 276.68,
+        "price_usd": 297.03,
+        "price_eur": 273.27,
         "isHistory": false
       },
       {
@@ -4296,8 +4296,8 @@
       {
         "rank": 4,
         "name": "Virtual Boy System",
-        "price_usd": 399.99,
-        "price_eur": 367.99,
+        "price_usd": 407.38,
+        "price_eur": 374.79,
         "isHistory": false
       },
       {
@@ -4352,8 +4352,8 @@
       {
         "rank": 12,
         "name": "Bound High",
-        "price_usd": 177.19,
-        "price_eur": 163.01,
+        "price_usd": 176.81,
+        "price_eur": 162.67,
         "isHistory": false
       },
       {
@@ -4487,8 +4487,8 @@
       {
         "rank": 11,
         "name": "WonderSwan Skeleton Pink",
-        "price_usd": 85.97,
-        "price_eur": 79.09,
+        "price_usd": 85.9,
+        "price_eur": 79.03,
         "isHistory": false
       },
       {
@@ -4600,44 +4600,44 @@
       },
       {
         "rank": 7,
-        "name": "WonderSwan Color Console [Pearl Blue]",
-        "price_usd": 137.17,
-        "price_eur": 126.2,
-        "isHistory": false
-      },
-      {
-        "rank": 8,
         "name": "Wonderswan Color Console",
         "price_usd": 135.38,
         "price_eur": 124.55,
         "isHistory": false
       },
       {
-        "rank": 9,
+        "rank": 8,
         "name": "Wonderswan Console [Pearl Pink]",
         "price_usd": 134.99,
         "price_eur": 124.19,
         "isHistory": false
       },
       {
-        "rank": 10,
+        "rank": 9,
         "name": "Rockman EXE N1 Battle",
         "price_usd": 129.59,
         "price_eur": 119.22,
         "isHistory": false
       },
       {
-        "rank": 11,
+        "rank": 10,
         "name": "Rockman EXE WS",
         "price_usd": 122.67,
         "price_eur": 112.86,
         "isHistory": false
       },
       {
-        "rank": 12,
+        "rank": 11,
         "name": "Soroban Gu",
         "price_usd": 115.37,
         "price_eur": 106.14,
+        "isHistory": false
+      },
+      {
+        "rank": 12,
+        "name": "WonderSwan Color Console [Pearl Blue]",
+        "price_usd": 112.51,
+        "price_eur": 103.51,
         "isHistory": false
       },
       {
@@ -4708,8 +4708,8 @@
       {
         "rank": 2,
         "name": "Sinclair ZX Spectrum +2 James Bond 007 Action Pack",
-        "price_usd": 173.84,
-        "price_eur": 159.93,
+        "price_usd": 173.77,
+        "price_eur": 159.87,
         "isHistory": false
       },
       {
@@ -4743,8 +4743,8 @@
       {
         "rank": 7,
         "name": "Bubbler",
-        "price_usd": 126.5,
-        "price_eur": 116.38,
+        "price_usd": 127.61,
+        "price_eur": 117.4,
         "isHistory": false
       },
       {
