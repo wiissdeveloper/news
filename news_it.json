@@ -2,6 +2,54 @@
   "date": "2026-12-08",
   "notices": [
     {
+      "guid": "https://www.gamesource.it/?post_type=notizie&p=1151406",
+      "title": "PlayStation Wrap-Up 2026: disponibile questa settimana il riepilogo dell’anno su PS5 e PS4",
+      "link": "https://www.gamesource.it/notizie/playstation-wrap-up-2026-orari-novita/",
+      "pubDate": "Tue, 08 Dec 2026 21:25:57 +0000",
+      "contentSnippet": "Torna l'appuntamento annuale con il bilancio videoludico di fine anno in casa Sony. Attraverso il PlayStation Blog ufficiale, l'azienda ha annunciato il debutto del PlayStation Wrap-Up 2026, la funzionalità in stile Spotify Wrapped che permette a tutti gli utenti PlayStation 5 e PlayStation 4 di ripercorrere i propri traguardi, le ore passate pad alla mano…\nContinua a leggere su GameSource",
+      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/12/PlayStation-Wrap-Up-2026-al-via_-orari-e-novita-su-PS5-e-PS4-1024x576.webp"
+    },
+    {
+      "guid": "https://www.gamesource.it/?post_type=notizie&p=1151399",
+      "title": "Metroid Ravenous: svelati i bonus preordine con carte e pin in Francia",
+      "link": "https://www.gamesource.it/notizie/metroid-ravenous-bonus-preordine-francia/",
+      "pubDate": "Tue, 08 Dec 2026 15:26:54 +0000",
+      "contentSnippet": "Manca ormai soltanto un mese all'uscita di Metroid Ravenous su Nintendo Switch 2, e i rivenditori europei iniziano a svelare i primi incentivi dedicati a chi prenoterà il gioco. Oltre alla già nota Special Edition ufficiale distribuita da Nintendo, alcune note catene francesi hanno appena mostrato dei bonus esclusivi abbinati all'acquisto della copia standard. Carte…\nContinua a leggere su GameSource",
+      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/12/Metroid-Ravenous_-svelati-i-bonus-preordine-in-Francia-1024x576.webp"
+    },
+    {
+      "guid": "https://www.gamesource.it/?post_type=notizie&p=1151369",
+      "title": "GTA 6 è il gioco più scaricato del PS Store a novembre",
+      "link": "https://www.gamesource.it/notizie/gta-6-piu-scaricato-a-novembre/",
+      "pubDate": "Tue, 08 Dec 2026 11:45:40 +0000",
+      "contentSnippet": "La marcia trionfale di GTA 6 prosegue spedita come non mai. Il titolo di Rockstar, che sta frantumando record su record in queste prime settimane di vita, si è rivelato, in maniera del tutto prevedibile, il titolo più scaricato a novembre sul PlayStation Store, sia in Europa sia in negli Stati Uniti e in Canada…\nContinua a leggere su GameSource",
+      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/12/GTA-6-si-conferma-il-gioco-piu-scaricato-a-novembre-su-PlayStation-Store-1024x576.webp"
+    },
+    {
+      "guid": "https://it.ign.com/offerte-amazon-videogiochi-sconti/229616/little-nightmares-iii-ottimi-prezzi-per-le-versioni-pc-e-xbox",
+      "title": "Little Nightmares III: ottimi prezzi per le versioni PC e Xbox",
+      "link": "https://it.ign.com/offerte-amazon-videogiochi-sconti/229616/little-nightmares-iii-ottimi-prezzi-per-le-versioni-pc-e-xbox",
+      "pubDate": "Tue, 08 Dec 2026 11:01:37 +0000",
+      "contentSnippet": "In offerta anche l'edizione Deluxe.\nSu Instant Gaming è possibile acquistare Little Nightmares III con sconti fino al 58%.",
+      "thumbnail": "https://sm.ign.com/ign_it/screenshot/default/blob_pk4y.jpg"
+    },
+    {
+      "guid": "https://it.ign.com/guns-of-eschaton/229590/guns-of-eschaton-la-recensione",
+      "title": "Guns of Eschaton - La recensione",
+      "link": "https://it.ign.com/guns-of-eschaton/229590/guns-of-eschaton-la-recensione",
+      "pubDate": "Tue, 08 Dec 2026 08:01:38 +0000",
+      "contentSnippet": "Un soulslike in prima persona coraggioso e visionario, frenato però dalle sue stesse spigolosità.\nSiamo tornati nel mondo selvaggio nato dalla mente del compianto Viktor Antonov per scoprire nel profondo i pregi e i difetti di Guns of Eschaton: tutti i dettagli nella nostra recensione!",
+      "thumbnail": "https://sm.ign.com/ign_it/screenshot/default/gunslinger-hero-keyart_kej6.jpg"
+    },
+    {
+      "guid": "https://www.gamesource.it/?post_type=notizie&p=1151364",
+      "title": "Onimusha: Way of the Sword supera i due milioni di copie",
+      "link": "https://www.gamesource.it/notizie/onimusha-way-of-the-sword-vendite/",
+      "pubDate": "Tue, 08 Dec 2026 06:47:10 +0000",
+      "contentSnippet": "Onimusha Way of the Sword si è rivelato uno dei titoli di maggior successo di questo 2026. L'action di Capcom, che di fatto ha sancito il ritorno sulla scena di uno dei brand più gloriosi e rinomati della storia videoludica, ha strappato grandi consensi, sia tra il pubblico sia tra la critica specializzata e ha…\nContinua a leggere su GameSource",
+      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/12/Onimusha-Way-of-The-Sword-Superata-quota-due-milioni-di-copie-vendute-1024x576.webp"
+    },
+    {
       "guid": "https://it.ign.com/warhammer-40000-dawn-of-war-iv/229611/warhammer-40000-dawn-of-war-iv-la-recensione",
       "title": "Warhammer 40,000: Dawn of War IV - La recensione",
       "link": "https://it.ign.com/warhammer-40000-dawn-of-war-iv/229611/warhammer-40000-dawn-of-war-iv-la-recensione",
@@ -48,54 +96,6 @@
       "pubDate": "Mon, 07 Dec 2026 13:31:28 +0000",
       "contentSnippet": "Il nuovo trailer in arrivo ai TGA 2026 potrebbe confermarlo.\nIn vista del nuovo trailer atteso ai The Game Awards del 10 dicembre, il noto insider Dusk Golem restringe la finestra di lancio di Resident Evil Veronica.",
       "thumbnail": "https://sm.ign.com/ign_it/screenshot/default/resident-evil-veronica-screenshot-3_umzh.jpg"
-    },
-    {
-      "guid": "https://it.ign.com/offerte-amazon-videogiochi-sconti/229605/dave-the-diver-collection-in-super-offerta-versione-pc-a-meno-di-15-euro",
-      "title": "Dave The Diver Collection in super offerta: versione PC a meno di 15 euro",
-      "link": "https://it.ign.com/offerte-amazon-videogiochi-sconti/229605/dave-the-diver-collection-in-super-offerta-versione-pc-a-meno-di-15-euro",
-      "pubDate": "Mon, 07 Dec 2026 11:31:23 +0000",
-      "contentSnippet": "Include gioco base, DLC e altri contenuti aggiuntivi.\nLa ricca Dave The Diver Collection è in offerta su PC: date un'occhiata ai nuovi sconti di Instant Gaming.",
-      "thumbnail": "https://sm.ign.com/ign_it/screenshot/default/blob_yv6c.jpg"
-    },
-    {
-      "guid": "https://www.gamesource.it/?post_type=notizie&p=1151308",
-      "title": "Yu-Gi-Oh! YCS Bologna 2026: Gianluca Cantu trionfa in Advanced, Fabio Pieraccioli vince in Genesys",
-      "link": "https://www.gamesource.it/notizie/yu-gi-oh-ycs-bologna-2026-vittorie/",
-      "pubDate": "Mon, 07 Dec 2026 11:23:04 +0000",
-      "contentSnippet": "Si chiude definitivamente il sipario del YCS Bologna 2026 di Yu-Gi-Oh!, uno tra i più grossi eventi organizzati da Konami con i tornei del Formato Avanzato e del Formato Genesys. Un evento che dalla sua ha avuto molte presenze di giocatori italiani e anche di molti altri provenienti da buona parte d'Europa. Nel torneo principale…\nContinua a leggere su GameSource",
-      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/12/yu-gi-oh-ycs-bologna-2026-1024x576.webp"
-    },
-    {
-      "guid": "https://it.ign.com/mortal-kombat-1-reboot/229604/il-prossimo-mortal-kombat-non-sara-un-altro-reboot-parola-di-ed-boon",
-      "title": "Il prossimo Mortal Kombat non sarà un altro reboot, parola di Ed Boon",
-      "link": "https://it.ign.com/mortal-kombat-1-reboot/229604/il-prossimo-mortal-kombat-non-sara-un-altro-reboot-parola-di-ed-boon",
-      "pubDate": "Mon, 07 Dec 2026 11:01:28 +0000",
-      "contentSnippet": "Il co-creatore della saga spegne sul nascere i rumor.\nIl co-creatore della saga interviene sui social per smentire un'indiscrezione secondo cui il prossimo Mortal Kombat sarebbe un altro reboot.",
-      "thumbnail": "https://sm.ign.com/ign_it/screenshot/default/mortalkombat1-4061033b-1600x900_hy33.png"
-    },
-    {
-      "guid": "https://www.gamesource.it/?post_type=notizie&p=1151310",
-      "title": "Il nuovo “Batman Arkham” di Rocksteady punta al 2028, per un rumor",
-      "link": "https://www.gamesource.it/notizie/batman-rocksteady-uscita-2028-rumor/",
-      "pubDate": "Mon, 07 Dec 2026 10:57:00 +0000",
-      "contentSnippet": "Dopo la parentesi poco fortunata di Suicide Squad: Kill the Justice League, progetto live-service costato circa sette anni di lavorazione e tradottosi in una perdita da 200 milioni di dollari per Warner Bros. Games, Rocksteady sembra intenzionata a tornare sulle strade che le hanno regalato il successo mondiale. Secondo a una nuova dichiarazione dell'utente @justxavierisunc…\nContinua a leggere su GameSource",
-      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/12/Il-prossimo-_Batman-Arkham_-di-Rocksteady-punta-al-2028-per-un-rumor-1024x576.webp"
-    },
-    {
-      "guid": "https://it.ign.com/the-game-awards-2026/229602/si-avvicinano-i-the-game-awards-2026-resident-evil-e-the-witcher-iv-tra-i-protagonisti-dellhype-trai",
-      "title": "Si avvicinano i The Game Awards 2026: Resident Evil e The Witcher IV tra i protagonisti dell'hype trailer",
-      "link": "https://it.ign.com/the-game-awards-2026/229602/si-avvicinano-i-the-game-awards-2026-resident-evil-e-the-witcher-iv-tra-i-protagonisti-dellhype-trai",
-      "pubDate": "Mon, 07 Dec 2026 10:31:24 +0000",
-      "contentSnippet": "Il grande evento si terrà nella notte tra il 10 e l'11 dicembre.\nL'evento videoludico più importante dell'anno si terrà questa settimana: ecco l'epico hype trailer dei TGA 2026.",
-      "thumbnail": "https://sm.ign.com/ign_it/screenshot/default/sdg_ezj2.jpg"
-    },
-    {
-      "guid": "https://www.gamesource.it/?post_type=notizie&p=1151299",
-      "title": "Fire Emblem: Fortune’s Weave, c’è la data per la Parte 2 del Pass Espansione",
-      "link": "https://www.gamesource.it/notizie/fire-emblem-fortunes-weave-parte-2-pass/",
-      "pubDate": "Mon, 07 Dec 2026 10:14:55 +0000",
-      "contentSnippet": "Fire Emblem: Fortune's Weave ha ricevuto già qualche settimana fa la prima delle tre parti del Pass Espansione, e ora si appresta tra non molto a ricevere la Parte 2. Come confermato da Nintendo (via Nintendo Life), la seconda parte di contenuti del Pass Espansione dello strategico a turni di Intelligent Systems sarà disponibile dalla…\nContinua a leggere su GameSource",
-      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/09/fire-emblem-fortunes-weave-cast-principale-1024x576.webp"
     }
   ]
 }
