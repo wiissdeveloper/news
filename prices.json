@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "systems": {
     "3do": [
       {
@@ -212,8 +212,8 @@
       {
         "rank": 10,
         "name": "Out of Control",
-        "price_usd": 600.01,
-        "price_eur": 552.01,
+        "price_usd": 600,
+        "price_eur": 552,
         "isHistory": false
       },
       {
@@ -395,37 +395,37 @@
       },
       {
         "rank": 16,
-        "name": "Astro Fighter [Homebrew]",
-        "price_usd": 124,
-        "price_eur": 114.08,
-        "isHistory": false
-      },
-      {
-        "rank": 17,
         "name": "Ikari Warriors",
         "price_usd": 120,
         "price_eur": 110.4,
         "isHistory": false
       },
       {
-        "rank": 18,
+        "rank": 17,
         "name": "Klax [Homebrew]",
         "price_usd": 118.7,
         "price_eur": 109.2,
         "isHistory": false
       },
       {
+        "rank": 18,
+        "name": "Missing In Action [Homebrew]",
+        "price_usd": 113.19,
+        "price_eur": 104.13,
+        "isHistory": false
+      },
+      {
         "rank": 19,
         "name": "Commando",
-        "price_usd": 114.4,
-        "price_eur": 105.25,
+        "price_usd": 105,
+        "price_eur": 96.6,
         "isHistory": false
       },
       {
         "rank": 20,
-        "name": "Missing In Action [Homebrew]",
-        "price_usd": 113.19,
-        "price_eur": 104.13,
+        "name": "Midnight Mutants",
+        "price_usd": 103.78,
+        "price_eur": 95.48,
         "isHistory": false
       }
     ],
@@ -489,8 +489,8 @@
       {
         "rank": 9,
         "name": "Atari 410 Program Recorder",
-        "price_usd": 143.02,
-        "price_eur": 131.58,
+        "price_usd": 143.01,
+        "price_eur": 131.57,
         "isHistory": false
       },
       {
@@ -544,16 +544,16 @@
       },
       {
         "rank": 17,
-        "name": "Super Zaxxon",
-        "price_usd": 98.65,
-        "price_eur": 90.76,
+        "name": "Spy Hunter",
+        "price_usd": 97.84,
+        "price_eur": 90.01,
         "isHistory": false
       },
       {
         "rank": 18,
-        "name": "Spy Hunter",
-        "price_usd": 97.84,
-        "price_eur": 90.01,
+        "name": "Super Zaxxon",
+        "price_usd": 97.49,
+        "price_eur": 89.69,
         "isHistory": false
       },
       {
@@ -957,14 +957,14 @@
       },
       {
         "rank": 15,
-        "name": "JoJo's Bizarre Adventure",
+        "name": "Code Breaker",
         "price_usd": 119.99,
         "price_eur": 110.39,
         "isHistory": false
       },
       {
         "rank": 16,
-        "name": "Code Breaker",
+        "name": "JoJo's Bizarre Adventure",
         "price_usd": 119.99,
         "price_eur": 110.39,
         "isHistory": false
@@ -972,8 +972,8 @@
       {
         "rank": 17,
         "name": "Resident Evil 2",
-        "price_usd": 105.17,
-        "price_eur": 96.76,
+        "price_usd": 105,
+        "price_eur": 96.6,
         "isHistory": false
       },
       {
@@ -1619,15 +1619,15 @@
       {
         "rank": 8,
         "name": "Pine Creek [Collector's Edition]",
-        "price_usd": 319.36,
-        "price_eur": 293.81,
+        "price_usd": 319.4,
+        "price_eur": 293.85,
         "isHistory": false
       },
       {
         "rank": 9,
         "name": "Resident Evil Gaiden",
-        "price_usd": 272.5,
-        "price_eur": 250.7,
+        "price_usd": 267.61,
+        "price_eur": 246.2,
         "isHistory": false
       },
       {
@@ -1831,8 +1831,8 @@
       {
         "rank": 18,
         "name": "Crystal Warriors",
-        "price_usd": 49.57,
-        "price_eur": 45.6,
+        "price_usd": 49.97,
+        "price_eur": 45.97,
         "isHistory": false
       },
       {
@@ -2303,8 +2303,8 @@
       {
         "rank": 4,
         "name": "Nintendo 64 007 Goldeneye Value Pack",
-        "price_usd": 715,
-        "price_eur": 657.8,
+        "price_usd": 711.5,
+        "price_eur": 654.58,
         "isHistory": false
       },
       {
@@ -2366,8 +2366,8 @@
       {
         "rank": 13,
         "name": "Nintendo 64 Fire Orange",
-        "price_usd": 223.91,
-        "price_eur": 206,
+        "price_usd": 218.92,
+        "price_eur": 201.41,
         "isHistory": false
       },
       {
@@ -2800,8 +2800,8 @@
       {
         "rank": 14,
         "name": "Flintstones Surprise at Dinosaur Peak",
-        "price_usd": 1343.86,
-        "price_eur": 1236.35,
+        "price_usd": 1345.68,
+        "price_eur": 1238.03,
         "isHistory": false
       },
       {
@@ -3044,8 +3044,8 @@
       {
         "rank": 8,
         "name": "PC Engine Duo-RX",
-        "price_usd": 449.64,
-        "price_eur": 413.67,
+        "price_usd": 443.53,
+        "price_eur": 408.05,
         "isHistory": false
       },
       {
@@ -3221,8 +3221,8 @@
       {
         "rank": 13,
         "name": "Der Langrisser FX",
-        "price_usd": 100.54,
-        "price_eur": 92.5,
+        "price_usd": 100.58,
+        "price_eur": 92.53,
         "isHistory": false
       },
       {
@@ -3376,16 +3376,16 @@
       },
       {
         "rank": 15,
-        "name": "Silent Hill [Greatest Hits]",
-        "price_usd": 154.69,
-        "price_eur": 142.31,
+        "name": "Silent Hill",
+        "price_usd": 152.96,
+        "price_eur": 140.72,
         "isHistory": false
       },
       {
         "rank": 16,
-        "name": "Silent Hill",
-        "price_usd": 152.96,
-        "price_eur": 140.72,
+        "name": "Silent Hill [Greatest Hits]",
+        "price_usd": 152.31,
+        "price_eur": 140.13,
         "isHistory": false
       },
       {
@@ -3512,8 +3512,8 @@
       {
         "rank": 14,
         "name": "Silent Hill: Shattered Memories",
-        "price_usd": 394.67,
-        "price_eur": 363.1,
+        "price_usd": 399.98,
+        "price_eur": 367.98,
         "isHistory": false
       },
       {
@@ -3647,8 +3647,8 @@
       {
         "rank": 13,
         "name": "Shin Megami Tensei: Persona [Collector's Edition]",
-        "price_usd": 170.48,
-        "price_eur": 156.84,
+        "price_usd": 166.01,
+        "price_eur": 152.73,
         "isHistory": false
       },
       {
@@ -3846,86 +3846,86 @@
     "sfc": [
       {
         "rank": 1,
+        "name": "Hyundai Super Comboy System",
+        "price_usd": 2000,
+        "price_eur": 1840,
+        "isHistory": false
+      },
+      {
+        "rank": 2,
         "name": "Sharp SF1",
         "price_usd": 1500,
         "price_eur": 1380,
         "isHistory": false
       },
       {
-        "rank": 2,
+        "rank": 3,
         "name": "Super Famicom Box Console",
         "price_usd": 711.35,
         "price_eur": 654.44,
         "isHistory": false
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "Rendering Ranger",
         "price_usd": 544.79,
         "price_eur": 501.21,
         "isHistory": false
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "Magical Pop'n",
         "price_usd": 516.04,
         "price_eur": 474.76,
         "isHistory": false
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "Fire Emblem: Thracia 776 [Deluxe Pack]",
         "price_usd": 431.5,
         "price_eur": 396.98,
         "isHistory": false
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "Gokinjo Bokentai",
         "price_usd": 380,
         "price_eur": 349.6,
         "isHistory": false
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "Super Bomberman 5: Gold Cartridge",
         "price_usd": 376,
         "price_eur": 345.92,
         "isHistory": false
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "Chrono Trigger [Prerelease]",
         "price_usd": 331.17,
         "price_eur": 304.68,
         "isHistory": false
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "Ganpuru",
         "price_usd": 297.03,
         "price_eur": 273.27,
         "isHistory": false
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "Laser Birdie",
         "price_usd": 293.51,
         "price_eur": 270.03,
         "isHistory": false
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "Columns",
         "price_usd": 285.49,
         "price_eur": 262.65,
-        "isHistory": false
-      },
-      {
-        "rank": 12,
-        "name": "Hyundai Super Comboy",
-        "price_usd": 279.8,
-        "price_eur": 257.42,
         "isHistory": false
       },
       {
@@ -4074,8 +4074,8 @@
       {
         "rank": 13,
         "name": "The Firemen",
-        "price_usd": 238.76,
-        "price_eur": 219.66,
+        "price_usd": 236.59,
+        "price_eur": 217.66,
         "isHistory": false
       },
       {
@@ -4451,16 +4451,16 @@
       },
       {
         "rank": 6,
-        "name": "Wonderswan [Digimon Version]",
-        "price_usd": 133.49,
-        "price_eur": 122.81,
+        "name": "Rainbow Islands: Putty's Party",
+        "price_usd": 130,
+        "price_eur": 119.6,
         "isHistory": false
       },
       {
         "rank": 7,
-        "name": "Rainbow Islands: Putty's Party",
-        "price_usd": 130,
-        "price_eur": 119.6,
+        "name": "Wonderswan [Digimon Version]",
+        "price_usd": 111.74,
+        "price_eur": 102.8,
         "isHistory": false
       },
       {
@@ -4542,16 +4542,16 @@
       },
       {
         "rank": 19,
-        "name": "Uzumaki: Denshi Kaiki Hen",
-        "price_usd": 70,
-        "price_eur": 64.4,
+        "name": "Ganso Jajamaru-kun",
+        "price_usd": 71.51,
+        "price_eur": 65.79,
         "isHistory": false
       },
       {
         "rank": 20,
-        "name": "Engacho",
-        "price_usd": 67.4,
-        "price_eur": 62.01,
+        "name": "Uzumaki: Denshi Kaiki Hen",
+        "price_usd": 70,
+        "price_eur": 64.4,
         "isHistory": false
       }
     ],
@@ -4820,8 +4820,8 @@
       {
         "rank": 18,
         "name": "Deus Ex Machina",
-        "price_usd": 64.56,
-        "price_eur": 59.4,
+        "price_usd": 64.93,
+        "price_eur": 59.74,
         "isHistory": false
       },
       {
