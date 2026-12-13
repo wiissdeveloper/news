@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "systems": {
     "3do": [
       {
@@ -117,8 +117,8 @@
       {
         "rank": 17,
         "name": "NeuroDancer: Journey Into The Neuronet",
-        "price_usd": 137.36,
-        "price_eur": 126.37,
+        "price_usd": 138.5,
+        "price_eur": 127.42,
         "isHistory": false
       },
       {
@@ -551,23 +551,23 @@
       },
       {
         "rank": 18,
+        "name": "Rainbow Walker",
+        "price_usd": 97.54,
+        "price_eur": 89.74,
+        "isHistory": false
+      },
+      {
+        "rank": 19,
         "name": "Super Zaxxon",
         "price_usd": 97.49,
         "price_eur": 89.69,
         "isHistory": false
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "Thunderfox",
         "price_usd": 94.99,
         "price_eur": 87.39,
-        "isHistory": false
-      },
-      {
-        "rank": 20,
-        "name": "Bounty Bob Strikes Back",
-        "price_usd": 94.95,
-        "price_eur": 87.35,
         "isHistory": false
       }
     ],
@@ -589,8 +589,8 @@
       {
         "rank": 3,
         "name": "Atari Lynx Console",
-        "price_usd": 179.99,
-        "price_eur": 165.59,
+        "price_usd": 187.68,
+        "price_eur": 172.67,
         "isHistory": false
       },
       {
@@ -772,14 +772,14 @@
       },
       {
         "rank": 9,
-        "name": "JagZombies II",
+        "name": "R-Type",
         "price_usd": 175,
         "price_eur": 161,
         "isHistory": false
       },
       {
         "rank": 10,
-        "name": "R-Type",
+        "name": "JagZombies II",
         "price_usd": 175,
         "price_eur": 161,
         "isHistory": false
@@ -821,14 +821,14 @@
       },
       {
         "rank": 16,
-        "name": "Stunt Car Racer",
+        "name": "Beast Busters",
         "price_usd": 149.99,
         "price_eur": 137.99,
         "isHistory": false
       },
       {
         "rank": 17,
-        "name": "Beast Busters",
+        "name": "Stunt Car Racer",
         "price_usd": 149.99,
         "price_eur": 137.99,
         "isHistory": false
@@ -1023,8 +1023,8 @@
       {
         "rank": 4,
         "name": "All Night Nippon Super Mario Bros",
-        "price_usd": 90.51,
-        "price_eur": 83.27,
+        "price_usd": 90.1,
+        "price_eur": 82.89,
         "isHistory": false
       },
       {
@@ -1256,8 +1256,8 @@
       {
         "rank": 17,
         "name": "Twin Famicom AN-505",
-        "price_usd": 212.36,
-        "price_eur": 195.37,
+        "price_usd": 213.25,
+        "price_eur": 196.19,
         "isHistory": false
       },
       {
@@ -1314,8 +1314,8 @@
       {
         "rank": 5,
         "name": "Gameboy Camera [Gold]",
-        "price_usd": 967.08,
-        "price_eur": 889.71,
+        "price_usd": 961.29,
+        "price_eur": 884.39,
         "isHistory": false
       },
       {
@@ -1370,8 +1370,8 @@
       {
         "rank": 13,
         "name": "Analogue Pocket [Transparent Purple]",
-        "price_usd": 524.76,
-        "price_eur": 482.78,
+        "price_usd": 524.77,
+        "price_eur": 482.79,
         "isHistory": false
       },
       {
@@ -1505,8 +1505,8 @@
       {
         "rank": 12,
         "name": "Gameboy Advance SP [Rayquaza Edition]",
-        "price_usd": 448.62,
-        "price_eur": 412.73,
+        "price_usd": 420,
+        "price_eur": 386.4,
         "isHistory": false
       },
       {
@@ -1660,51 +1660,51 @@
       },
       {
         "rank": 14,
+        "name": "Space Marauder",
+        "price_usd": 180,
+        "price_eur": 165.6,
+        "isHistory": false
+      },
+      {
+        "rank": 15,
         "name": "Modretro Chromatic [GameStop]",
         "price_usd": 165.25,
         "price_eur": 152.03,
         "isHistory": false
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "The Year After [Collector's Edition]",
         "price_usd": 164.65,
         "price_eur": 151.48,
         "isHistory": false
       },
       {
-        "rank": 16,
+        "rank": 17,
         "name": "Bomberman Quest",
         "price_usd": 157.5,
         "price_eur": 144.9,
         "isHistory": false
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "Pokemon Special Edition Gameboy Color System",
         "price_usd": 152.46,
         "price_eur": 140.26,
         "isHistory": false
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "Pokemon Crystal",
         "price_usd": 152,
         "price_eur": 139.84,
         "isHistory": false
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "Survival Kids",
         "price_usd": 151,
         "price_eur": 138.92,
-        "isHistory": false
-      },
-      {
-        "rank": 20,
-        "name": "Gameshark [Special Edition for Pokemon Crystal]",
-        "price_usd": 150,
-        "price_eur": 138,
         "isHistory": false
       }
     ],
@@ -1789,8 +1789,8 @@
       {
         "rank": 12,
         "name": "Sega Game Gear Handheld",
-        "price_usd": 72.58,
-        "price_eur": 66.77,
+        "price_usd": 70.5,
+        "price_eur": 64.86,
         "isHistory": false
       },
       {
@@ -1803,8 +1803,8 @@
       {
         "rank": 14,
         "name": "Defenders of Oasis",
-        "price_usd": 63.84,
-        "price_eur": 58.73,
+        "price_usd": 62.97,
+        "price_eur": 57.93,
         "isHistory": false
       },
       {
@@ -1987,8 +1987,8 @@
       {
         "rank": 20,
         "name": "Blockbuster Game Factory Blue",
-        "price_usd": 208.74,
-        "price_eur": 192.04,
+        "price_usd": 208.75,
+        "price_eur": 192.05,
         "isHistory": false
       }
     ],
@@ -2012,8 +2012,8 @@
       {
         "rank": 3,
         "name": "Sega Master System II Console",
-        "price_usd": 180.48,
-        "price_eur": 166.04,
+        "price_usd": 180.31,
+        "price_eur": 165.89,
         "isHistory": false
       },
       {
@@ -2874,8 +2874,8 @@
       {
         "rank": 4,
         "name": "Magical Drop Pocket",
-        "price_usd": 171.53,
-        "price_eur": 157.81,
+        "price_usd": 176.28,
+        "price_eur": 162.18,
         "isHistory": false
       },
       {
@@ -2972,8 +2972,8 @@
       {
         "rank": 18,
         "name": "Dark Arms: Beast Buster 1999",
-        "price_usd": 53.38,
-        "price_eur": 49.11,
+        "price_usd": 53.77,
+        "price_eur": 49.47,
         "isHistory": false
       },
       {
@@ -3362,16 +3362,16 @@
       },
       {
         "rank": 13,
-        "name": "Pink Panther Pinkadelic Pursuit",
-        "price_usd": 166.11,
-        "price_eur": 152.82,
+        "name": "Silent Hill",
+        "price_usd": 169.99,
+        "price_eur": 156.39,
         "isHistory": false
       },
       {
         "rank": 14,
-        "name": "Silent Hill",
-        "price_usd": 165,
-        "price_eur": 151.8,
+        "name": "Pink Panther Pinkadelic Pursuit",
+        "price_usd": 166.11,
+        "price_eur": 152.82,
         "isHistory": false
       },
       {
@@ -3412,8 +3412,8 @@
       {
         "rank": 20,
         "name": "Klonoa Door to Phantomile",
-        "price_usd": 143.61,
-        "price_eur": 132.12,
+        "price_usd": 145,
+        "price_eur": 133.4,
         "isHistory": false
       }
     ],
@@ -3533,8 +3533,8 @@
       {
         "rank": 17,
         "name": "PlayStation 2 System [Silver Automotive Edition]",
-        "price_usd": 320.38,
-        "price_eur": 294.75,
+        "price_usd": 320.19,
+        "price_eur": 294.57,
         "isHistory": false
       },
       {
@@ -3553,9 +3553,9 @@
       },
       {
         "rank": 20,
-        "name": "Gran Turismo 4 [Online Public Beta]",
-        "price_usd": 292.91,
-        "price_eur": 269.48,
+        "name": "Sony Playstation 2 GT3 Racing Pack",
+        "price_usd": 296.99,
+        "price_eur": 273.23,
         "isHistory": false
       }
     ],
@@ -3704,16 +3704,16 @@
     "sega32x": [
       {
         "rank": 1,
-        "name": "Sega 32X Unit",
-        "price_usd": 451.68,
-        "price_eur": 415.55,
+        "name": "Darxide",
+        "price_usd": 451.7,
+        "price_eur": 415.56,
         "isHistory": false
       },
       {
         "rank": 2,
-        "name": "Darxide",
-        "price_usd": 449.71,
-        "price_eur": 413.73,
+        "name": "Sega 32X Unit",
+        "price_usd": 451.68,
+        "price_eur": 415.55,
         "isHistory": false
       },
       {
@@ -3796,8 +3796,8 @@
       {
         "rank": 14,
         "name": "Night Trap",
-        "price_usd": 75.94,
-        "price_eur": 69.86,
+        "price_usd": 75.89,
+        "price_eur": 69.82,
         "isHistory": false
       },
       {
@@ -4066,23 +4066,23 @@
       },
       {
         "rank": 12,
-        "name": "Daze Before Christmas",
-        "price_usd": 255.41,
-        "price_eur": 234.98,
-        "isHistory": false
-      },
-      {
-        "rank": 13,
         "name": "Knights of the Round",
         "price_usd": 251.27,
         "price_eur": 231.17,
         "isHistory": false
       },
       {
-        "rank": 14,
+        "rank": 13,
         "name": "The Firemen",
         "price_usd": 236.59,
         "price_eur": 217.66,
+        "isHistory": false
+      },
+      {
+        "rank": 14,
+        "name": "Daze Before Christmas",
+        "price_usd": 234.63,
+        "price_eur": 215.86,
         "isHistory": false
       },
       {
@@ -4115,16 +4115,16 @@
       },
       {
         "rank": 19,
-        "name": "Castlevania: Vampire's Kiss",
-        "price_usd": 203.74,
-        "price_eur": 187.44,
+        "name": "Whirlo",
+        "price_usd": 196.63,
+        "price_eur": 180.9,
         "isHistory": false
       },
       {
         "rank": 20,
-        "name": "Whirlo",
-        "price_usd": 196.63,
-        "price_eur": 180.9,
+        "name": "Aero the Acro-Bat 2",
+        "price_usd": 196.05,
+        "price_eur": 180.37,
         "isHistory": false
       }
     ],
@@ -4210,15 +4210,15 @@
       {
         "rank": 12,
         "name": "WebWarp",
-        "price_usd": 20.12,
-        "price_eur": 18.51,
+        "price_usd": 20.13,
+        "price_eur": 18.52,
         "isHistory": false
       },
       {
         "rank": 13,
         "name": "Rip Off",
-        "price_usd": 19.51,
-        "price_eur": 17.95,
+        "price_usd": 19.6,
+        "price_eur": 18.03,
         "isHistory": false
       },
       {
@@ -4622,8 +4622,8 @@
       {
         "rank": 10,
         "name": "Rockman EXE WS",
-        "price_usd": 122.67,
-        "price_eur": 112.86,
+        "price_usd": 119,
+        "price_eur": 109.48,
         "isHistory": false
       },
       {
@@ -4692,8 +4692,8 @@
       {
         "rank": 20,
         "name": "Guilty Gear Petit",
-        "price_usd": 68.76,
-        "price_eur": 63.26,
+        "price_usd": 68.93,
+        "price_eur": 63.42,
         "isHistory": false
       }
     ],
@@ -4729,8 +4729,8 @@
       {
         "rank": 5,
         "name": "Jet Pac [ROM Cartridge]",
-        "price_usd": 139.2,
-        "price_eur": 128.06,
+        "price_usd": 139.39,
+        "price_eur": 128.24,
         "isHistory": false
       },
       {
