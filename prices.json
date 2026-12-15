@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "systems": {
     "3do": [
       {
@@ -130,16 +130,16 @@
       },
       {
         "rank": 19,
-        "name": "3DO Gamegun",
-        "price_usd": 123.4,
-        "price_eur": 113.53,
+        "name": "3DO Console Goldstar",
+        "price_usd": 119,
+        "price_eur": 109.48,
         "isHistory": false
       },
       {
         "rank": 20,
-        "name": "3DO Console Goldstar",
-        "price_usd": 119,
-        "price_eur": 109.48,
+        "name": "Policenauts Limited Edition",
+        "price_usd": 100,
+        "price_eur": 92,
         "isHistory": false
       }
     ],
@@ -446,100 +446,100 @@
       },
       {
         "rank": 3,
-        "name": "Alley Cat",
-        "price_usd": 355.9,
-        "price_eur": 327.43,
-        "isHistory": false
-      },
-      {
-        "rank": 4,
         "name": "Into the Eagle's Nest",
         "price_usd": 200.99,
         "price_eur": 184.91,
         "isHistory": false
       },
       {
-        "rank": 5,
+        "rank": 4,
         "name": "New York City",
         "price_usd": 159.99,
         "price_eur": 147.19,
         "isHistory": false
       },
       {
-        "rank": 6,
+        "rank": 5,
         "name": "The Educator",
         "price_usd": 150,
         "price_eur": 138,
         "isHistory": false
       },
       {
-        "rank": 7,
+        "rank": 6,
         "name": "Airball",
         "price_usd": 149.88,
         "price_eur": 137.89,
         "isHistory": false
       },
       {
-        "rank": 8,
+        "rank": 7,
         "name": "Atari 400 Computer System",
         "price_usd": 144.99,
         "price_eur": 133.39,
         "isHistory": false
       },
       {
-        "rank": 9,
+        "rank": 8,
         "name": "Atari 410 Program Recorder",
         "price_usd": 143.01,
         "price_eur": 131.57,
         "isHistory": false
       },
       {
-        "rank": 10,
+        "rank": 9,
         "name": "Atari 800 Console",
         "price_usd": 141.5,
         "price_eur": 130.18,
         "isHistory": false
       },
       {
-        "rank": 11,
+        "rank": 10,
         "name": "Scramble",
         "price_usd": 133.2,
         "price_eur": 122.54,
         "isHistory": false
       },
       {
-        "rank": 12,
+        "rank": 11,
         "name": "Flip Flop",
         "price_usd": 130.95,
         "price_eur": 120.47,
         "isHistory": false
       },
       {
-        "rank": 13,
+        "rank": 12,
         "name": "Atari 1010 Program Recorder",
         "price_usd": 129.99,
         "price_eur": 119.59,
         "isHistory": false
       },
       {
-        "rank": 14,
+        "rank": 13,
         "name": "Crystal Castles",
         "price_usd": 129.51,
         "price_eur": 119.15,
         "isHistory": false
       },
       {
-        "rank": 15,
+        "rank": 14,
         "name": "Boulder Dash",
         "price_usd": 115.06,
         "price_eur": 105.86,
         "isHistory": false
       },
       {
-        "rank": 16,
+        "rank": 15,
         "name": "Atari 400 Console",
-        "price_usd": 108.95,
-        "price_eur": 100.23,
+        "price_usd": 109.18,
+        "price_eur": 100.45,
+        "isHistory": false
+      },
+      {
+        "rank": 16,
+        "name": "Alley Cat",
+        "price_usd": 99.95,
+        "price_eur": 91.95,
         "isHistory": false
       },
       {
@@ -582,8 +582,8 @@
       {
         "rank": 2,
         "name": "Atari Lynx II Console",
-        "price_usd": 194.81,
-        "price_eur": 179.23,
+        "price_usd": 194.83,
+        "price_eur": 179.24,
         "isHistory": false
       },
       {
@@ -738,8 +738,8 @@
       {
         "rank": 4,
         "name": "BattleSphere",
-        "price_usd": 371.14,
-        "price_eur": 341.45,
+        "price_usd": 371.51,
+        "price_eur": 341.79,
         "isHistory": false
       },
       {
@@ -821,14 +821,14 @@
       },
       {
         "rank": 16,
-        "name": "Beast Busters",
+        "name": "Stunt Car Racer",
         "price_usd": 149.99,
         "price_eur": 137.99,
         "isHistory": false
       },
       {
         "rank": 17,
-        "name": "Stunt Car Racer",
+        "name": "Beast Busters",
         "price_usd": 149.99,
         "price_eur": 137.99,
         "isHistory": false
@@ -836,8 +836,8 @@
       {
         "rank": 18,
         "name": "Black Lamp",
-        "price_usd": 142.38,
-        "price_eur": 130.99,
+        "price_usd": 142.47,
+        "price_eur": 131.07,
         "isHistory": false
       },
       {
@@ -979,8 +979,8 @@
       {
         "rank": 18,
         "name": "D2",
-        "price_usd": 100.33,
-        "price_eur": 92.3,
+        "price_usd": 100.5,
+        "price_eur": 92.46,
         "isHistory": false
       },
       {
@@ -1186,8 +1186,8 @@
       {
         "rank": 7,
         "name": "Seirei Densetsu Lickle",
-        "price_usd": 300.2,
-        "price_eur": 276.18,
+        "price_usd": 299.46,
+        "price_eur": 275.5,
         "isHistory": false
       },
       {
@@ -1241,16 +1241,16 @@
       },
       {
         "rank": 15,
-        "name": "Metal Storm",
-        "price_usd": 216.95,
-        "price_eur": 199.59,
+        "name": "Akumajou Dracula",
+        "price_usd": 219.46,
+        "price_eur": 201.9,
         "isHistory": false
       },
       {
         "rank": 16,
-        "name": "Akumajou Dracula",
-        "price_usd": 215.33,
-        "price_eur": 198.1,
+        "name": "Metal Storm",
+        "price_usd": 216.95,
+        "price_eur": 199.59,
         "isHistory": false
       },
       {
@@ -1270,8 +1270,8 @@
       {
         "rank": 19,
         "name": "Metal Slader Glory",
-        "price_usd": 197.28,
-        "price_eur": 181.5,
+        "price_usd": 197.08,
+        "price_eur": 181.31,
         "isHistory": false
       },
       {
@@ -1321,8 +1321,8 @@
       {
         "rank": 6,
         "name": "Analogue Pocket [Natural Anodized]",
-        "price_usd": 884.31,
-        "price_eur": 813.57,
+        "price_usd": 887.55,
+        "price_eur": 816.55,
         "isHistory": false
       },
       {
@@ -1334,14 +1334,14 @@
       },
       {
         "rank": 8,
-        "name": "Analogue Pocket [Supreme Red]",
+        "name": "Analogue Pocket [Black Anodized]",
         "price_usd": 700,
         "price_eur": 644,
         "isHistory": false
       },
       {
         "rank": 9,
-        "name": "Analogue Pocket [Black Anodized]",
+        "name": "Analogue Pocket [Supreme Red]",
         "price_usd": 700,
         "price_eur": 644,
         "isHistory": false
@@ -1654,8 +1654,8 @@
       {
         "rank": 13,
         "name": "Hamtaro Ham-Hams Unite! [Not For Resale]",
-        "price_usd": 189.23,
-        "price_eur": 174.09,
+        "price_usd": 189.68,
+        "price_eur": 174.51,
         "isHistory": false
       },
       {
@@ -1667,37 +1667,37 @@
       },
       {
         "rank": 15,
+        "name": "Pokemon Crystal",
+        "price_usd": 167.69,
+        "price_eur": 154.27,
+        "isHistory": false
+      },
+      {
+        "rank": 16,
         "name": "Modretro Chromatic [GameStop]",
         "price_usd": 165.25,
         "price_eur": 152.03,
         "isHistory": false
       },
       {
-        "rank": 16,
+        "rank": 17,
         "name": "The Year After [Collector's Edition]",
         "price_usd": 164.65,
         "price_eur": 151.48,
         "isHistory": false
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "Bomberman Quest",
         "price_usd": 157.5,
         "price_eur": 144.9,
         "isHistory": false
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "Pokemon Special Edition Gameboy Color System",
         "price_usd": 152.46,
         "price_eur": 140.26,
-        "isHistory": false
-      },
-      {
-        "rank": 19,
-        "name": "Pokemon Crystal",
-        "price_usd": 152,
-        "price_eur": 139.84,
         "isHistory": false
       },
       {
@@ -1739,16 +1739,16 @@
       },
       {
         "rank": 5,
-        "name": "Game Gear System with Super Columns",
-        "price_usd": 135.88,
-        "price_eur": 125.01,
+        "name": "Pete Sampras Tennis",
+        "price_usd": 135.53,
+        "price_eur": 124.69,
         "isHistory": false
       },
       {
         "rank": 6,
-        "name": "Pete Sampras Tennis",
-        "price_usd": 135.53,
-        "price_eur": 124.69,
+        "name": "Game Gear System with Super Columns",
+        "price_usd": 135.15,
+        "price_eur": 124.34,
         "isHistory": false
       },
       {
@@ -1761,8 +1761,8 @@
       {
         "rank": 8,
         "name": "EverDrive GG X7",
-        "price_usd": 84.79,
-        "price_eur": 78.01,
+        "price_usd": 84.83,
+        "price_eur": 78.04,
         "isHistory": false
       },
       {
@@ -1889,8 +1889,8 @@
       {
         "rank": 6,
         "name": "Sega Genesis JVC X'Eye",
-        "price_usd": 609.82,
-        "price_eur": 561.03,
+        "price_usd": 599.99,
+        "price_eur": 551.99,
         "isHistory": false
       },
       {
@@ -2161,8 +2161,8 @@
       {
         "rank": 4,
         "name": "Daze Before Christmas",
-        "price_usd": 303.2,
-        "price_eur": 278.94,
+        "price_usd": 303.19,
+        "price_eur": 278.93,
         "isHistory": false
       },
       {
@@ -2467,8 +2467,8 @@
       {
         "rank": 7,
         "name": "Pokemon [Not for Resale Deoxys]",
-        "price_usd": 1916.48,
-        "price_eur": 1763.16,
+        "price_usd": 1880.09,
+        "price_eur": 1729.68,
         "isHistory": false
       },
       {
@@ -2495,8 +2495,8 @@
       {
         "rank": 11,
         "name": "Pokemon [Not for Resale Zoroark]",
-        "price_usd": 1007.79,
-        "price_eur": 927.17,
+        "price_usd": 1016.88,
+        "price_eur": 935.53,
         "isHistory": false
       },
       {
@@ -2523,8 +2523,8 @@
       {
         "rank": 15,
         "name": "Pokemon Legendary Distribution",
-        "price_usd": 682.64,
-        "price_eur": 628.03,
+        "price_usd": 676.42,
+        "price_eur": 622.31,
         "isHistory": false
       },
       {
@@ -2574,8 +2574,8 @@
       {
         "rank": 2,
         "name": "Stakes Winner",
-        "price_usd": 4300,
-        "price_eur": 3956,
+        "price_usd": 4308.29,
+        "price_eur": 3963.63,
         "isHistory": false
       },
       {
@@ -2693,8 +2693,8 @@
       {
         "rank": 19,
         "name": "Neo Geo System",
-        "price_usd": 983.73,
-        "price_eur": 905.03,
+        "price_usd": 988.96,
+        "price_eur": 909.84,
         "isHistory": false
       },
       {
@@ -2708,23 +2708,23 @@
     "nes": [
       {
         "rank": 1,
-        "name": "Family Fun Fitness Stadium Events",
-        "price_usd": 19000,
-        "price_eur": 17480,
-        "isHistory": false
-      },
-      {
-        "rank": 2,
         "name": "Nintendo Campus Challenge 1991",
         "price_usd": 17050,
         "price_eur": 15686,
         "isHistory": false
       },
       {
-        "rank": 3,
+        "rank": 2,
         "name": "Nintendo World Championship Gold",
-        "price_usd": 13633.25,
-        "price_eur": 12542.59,
+        "price_usd": 13772.13,
+        "price_eur": 12670.36,
+        "isHistory": false
+      },
+      {
+        "rank": 3,
+        "name": "Family Fun Fitness Stadium Events",
+        "price_usd": 11314.43,
+        "price_eur": 10409.28,
         "isHistory": false
       },
       {
@@ -2807,8 +2807,8 @@
       {
         "rank": 15,
         "name": "Power Pad Test Cartridge",
-        "price_usd": 1298.87,
-        "price_eur": 1194.96,
+        "price_usd": 1301.65,
+        "price_eur": 1197.52,
         "isHistory": false
       },
       {
@@ -3009,8 +3009,8 @@
       {
         "rank": 3,
         "name": "PC Engine GT",
-        "price_usd": 622.97,
-        "price_eur": 573.13,
+        "price_usd": 622.2,
+        "price_eur": 572.42,
         "isHistory": false
       },
       {
@@ -3207,15 +3207,15 @@
       {
         "rank": 11,
         "name": "Ojousama Sousamou",
-        "price_usd": 109.7,
-        "price_eur": 100.92,
+        "price_usd": 109.71,
+        "price_eur": 100.93,
         "isHistory": false
       },
       {
         "rank": 12,
         "name": "Pia Carrot & Can Can Bunny Extra DX",
-        "price_usd": 107.6,
-        "price_eur": 98.99,
+        "price_usd": 107.59,
+        "price_eur": 98.98,
         "isHistory": false
       },
       {
@@ -3269,9 +3269,9 @@
       },
       {
         "rank": 20,
-        "name": "Last Imperial Prince",
-        "price_usd": 70,
-        "price_eur": 64.4,
+        "name": "Lunatic Dawn",
+        "price_usd": 69,
+        "price_eur": 63.48,
         "isHistory": false
       }
     ],
@@ -3328,8 +3328,8 @@
       {
         "rank": 8,
         "name": "Koudelka",
-        "price_usd": 237.55,
-        "price_eur": 218.55,
+        "price_usd": 237.23,
+        "price_eur": 218.25,
         "isHistory": false
       },
       {
@@ -3391,8 +3391,8 @@
       {
         "rank": 17,
         "name": "Elemental Gearbolt",
-        "price_usd": 150.07,
-        "price_eur": 138.06,
+        "price_usd": 150.28,
+        "price_eur": 138.26,
         "isHistory": false
       },
       {
@@ -3420,14 +3420,14 @@
     "ps2": [
       {
         "rank": 1,
-        "name": "PlayStation 2 System [Blue Automotive Edition]",
+        "name": "PlayStation 2 System [Yellow Automotive Edition]",
         "price_usd": 1999.99,
         "price_eur": 1839.99,
         "isHistory": false
       },
       {
         "rank": 2,
-        "name": "PlayStation 2 System [Yellow Automotive Edition]",
+        "name": "PlayStation 2 System [Blue Automotive Edition]",
         "price_usd": 1999.99,
         "price_eur": 1839.99,
         "isHistory": false
@@ -3526,8 +3526,8 @@
       {
         "rank": 16,
         "name": "Obscure",
-        "price_usd": 341.24,
-        "price_eur": 313.94,
+        "price_usd": 345.13,
+        "price_eur": 317.52,
         "isHistory": false
       },
       {
@@ -3591,8 +3591,8 @@
       {
         "rank": 5,
         "name": "PSP 2000 Limited Edition God of War [Red]",
-        "price_usd": 217.96,
-        "price_eur": 200.52,
+        "price_usd": 219.99,
+        "price_eur": 202.39,
         "isHistory": false
       },
       {
@@ -3619,8 +3619,8 @@
       {
         "rank": 9,
         "name": "PSP Go Pearl White",
-        "price_usd": 187,
-        "price_eur": 172.04,
+        "price_usd": 187.5,
+        "price_eur": 172.5,
         "isHistory": false
       },
       {
@@ -3640,8 +3640,8 @@
       {
         "rank": 12,
         "name": "My Chemical Romance: Life On The Murder Scene [UMD]",
-        "price_usd": 181.95,
-        "price_eur": 167.39,
+        "price_usd": 181.63,
+        "price_eur": 167.1,
         "isHistory": false
       },
       {
@@ -4189,8 +4189,8 @@
       {
         "rank": 9,
         "name": "Hyperchase",
-        "price_usd": 22.29,
-        "price_eur": 20.51,
+        "price_usd": 22.3,
+        "price_eur": 20.52,
         "isHistory": false
       },
       {
@@ -4338,8 +4338,8 @@
       {
         "rank": 10,
         "name": "3D Tetris",
-        "price_usd": 179.99,
-        "price_eur": 165.59,
+        "price_usd": 179.76,
+        "price_eur": 165.38,
         "isHistory": false
       },
       {
@@ -4566,8 +4566,8 @@
       {
         "rank": 2,
         "name": "Golden Axe",
-        "price_usd": 198.67,
-        "price_eur": 182.78,
+        "price_usd": 198.77,
+        "price_eur": 182.87,
         "isHistory": false
       },
       {
@@ -4785,8 +4785,8 @@
       {
         "rank": 13,
         "name": "Sinclair ZX Spectrum +2 Action Pack",
-        "price_usd": 88.83,
-        "price_eur": 81.72,
+        "price_usd": 89.06,
+        "price_eur": 81.94,
         "isHistory": false
       },
       {
