@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "systems": {
     "3do": [
       {
@@ -19,8 +19,8 @@
       {
         "rank": 3,
         "name": "Panasonic FZ-10 Console [Gex Bundle]",
-        "price_usd": 387.07,
-        "price_eur": 356.1,
+        "price_usd": 385.68,
+        "price_eur": 354.83,
         "isHistory": false
       },
       {
@@ -281,9 +281,9 @@
       },
       {
         "rank": 20,
-        "name": "Tooth Protectors",
-        "price_usd": 296.82,
-        "price_eur": 273.07,
+        "name": "Condor Attack",
+        "price_usd": 307.49,
+        "price_eur": 282.89,
         "isHistory": false
       }
     ],
@@ -638,8 +638,8 @@
       {
         "rank": 10,
         "name": "Lemmings",
-        "price_usd": 109.8,
-        "price_eur": 101.02,
+        "price_usd": 109.5,
+        "price_eur": 100.74,
         "isHistory": false
       },
       {
@@ -772,14 +772,14 @@
       },
       {
         "rank": 9,
-        "name": "R-Type",
+        "name": "JagZombies II",
         "price_usd": 175,
         "price_eur": 161,
         "isHistory": false
       },
       {
         "rank": 10,
-        "name": "JagZombies II",
+        "name": "R-Type",
         "price_usd": 175,
         "price_eur": 161,
         "isHistory": false
@@ -821,14 +821,14 @@
       },
       {
         "rank": 16,
-        "name": "Stunt Car Racer",
+        "name": "Beast Busters",
         "price_usd": 149.99,
         "price_eur": 137.99,
         "isHistory": false
       },
       {
         "rank": 17,
-        "name": "Beast Busters",
+        "name": "Stunt Car Racer",
         "price_usd": 149.99,
         "price_eur": 137.99,
         "isHistory": false
@@ -860,8 +860,8 @@
       {
         "rank": 1,
         "name": "Katana Development System",
-        "price_usd": 3169.61,
-        "price_eur": 2916.04,
+        "price_usd": 3167.04,
+        "price_eur": 2913.68,
         "isHistory": false
       },
       {
@@ -874,8 +874,8 @@
       {
         "rank": 3,
         "name": "Sega Dreamcast Sports Edition Console",
-        "price_usd": 244.25,
-        "price_eur": 224.71,
+        "price_usd": 249.97,
+        "price_eur": 229.97,
         "isHistory": false
       },
       {
@@ -895,8 +895,8 @@
       {
         "rank": 6,
         "name": "Cannon Spike",
-        "price_usd": 201.78,
-        "price_eur": 185.64,
+        "price_usd": 200.57,
+        "price_eur": 184.52,
         "isHistory": false
       },
       {
@@ -972,8 +972,8 @@
       {
         "rank": 17,
         "name": "Resident Evil 2",
-        "price_usd": 105,
-        "price_eur": 96.6,
+        "price_usd": 111.75,
+        "price_eur": 102.81,
         "isHistory": false
       },
       {
@@ -993,8 +993,8 @@
       {
         "rank": 20,
         "name": "Sonic Adventure [Limited Edition]",
-        "price_usd": 98.9,
-        "price_eur": 90.99,
+        "price_usd": 99.3,
+        "price_eur": 91.36,
         "isHistory": false
       }
     ],
@@ -1016,8 +1016,8 @@
       {
         "rank": 3,
         "name": "All One",
-        "price_usd": 104.67,
-        "price_eur": 96.3,
+        "price_usd": 104.52,
+        "price_eur": 96.16,
         "isHistory": false
       },
       {
@@ -1029,86 +1029,86 @@
       },
       {
         "rank": 5,
-        "name": "Janken Disk Jo",
-        "price_usd": 84.99,
-        "price_eur": 78.19,
+        "name": "Roger Rabbit",
+        "price_usd": 76.65,
+        "price_eur": 70.52,
         "isHistory": false
       },
       {
         "rank": 6,
-        "name": "Roger Rabbit",
-        "price_usd": 79.04,
-        "price_eur": 72.72,
-        "isHistory": false
-      },
-      {
-        "rank": 7,
         "name": "Famicom Disk System Console",
         "price_usd": 72.49,
         "price_eur": 66.69,
         "isHistory": false
       },
       {
-        "rank": 8,
+        "rank": 7,
         "name": "Doremikko",
         "price_usd": 59.49,
         "price_eur": 54.73,
         "isHistory": false
       },
       {
-        "rank": 9,
+        "rank": 8,
         "name": "Omoikkiri Tanteidan Haado Gumi",
         "price_usd": 57.19,
         "price_eur": 52.61,
         "isHistory": false
       },
       {
-        "rank": 10,
+        "rank": 9,
         "name": "Battle City [Homebrew]",
         "price_usd": 50,
         "price_eur": 46,
         "isHistory": false
       },
       {
-        "rank": 11,
+        "rank": 10,
         "name": "Metroid",
         "price_usd": 48.49,
         "price_eur": 44.61,
         "isHistory": false
       },
       {
+        "rank": 11,
+        "name": "Janken Disk Jo",
+        "price_usd": 48.21,
+        "price_eur": 44.35,
+        "isHistory": false
+      },
+      {
         "rank": 12,
+        "name": "Dracula II",
+        "price_usd": 45.7,
+        "price_eur": 42.04,
+        "isHistory": false
+      },
+      {
+        "rank": 13,
         "name": "Clu Clu Land",
         "price_usd": 42.99,
         "price_eur": 39.55,
         "isHistory": false
       },
       {
-        "rank": 13,
+        "rank": 14,
         "name": "Panic Space",
         "price_usd": 42.19,
         "price_eur": 38.81,
         "isHistory": false
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "Kick Challenger: Air Foot",
         "price_usd": 41.47,
         "price_eur": 38.15,
         "isHistory": false
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "Time Twist: Rekishi no Katasumi de [Kouhen]",
         "price_usd": 41.06,
         "price_eur": 37.78,
-        "isHistory": false
-      },
-      {
-        "rank": 16,
-        "name": "Dracula II",
-        "price_usd": 40.39,
-        "price_eur": 37.16,
         "isHistory": false
       },
       {
@@ -1334,14 +1334,14 @@
       },
       {
         "rank": 8,
-        "name": "Analogue Pocket [Black Anodized]",
+        "name": "Analogue Pocket [Supreme Red]",
         "price_usd": 700,
         "price_eur": 644,
         "isHistory": false
       },
       {
         "rank": 9,
-        "name": "Analogue Pocket [Supreme Red]",
+        "name": "Analogue Pocket [Black Anodized]",
         "price_usd": 700,
         "price_eur": 644,
         "isHistory": false
@@ -1404,14 +1404,14 @@
       },
       {
         "rank": 18,
-        "name": "Analogue Pocket [Red]",
+        "name": "Analogue Pocket [Berry]",
         "price_usd": 500,
         "price_eur": 460,
         "isHistory": false
       },
       {
         "rank": 19,
-        "name": "Analogue Pocket [Berry]",
+        "name": "Analogue Pocket [Red]",
         "price_usd": 500,
         "price_eur": 460,
         "isHistory": false
@@ -1612,8 +1612,8 @@
       {
         "rank": 7,
         "name": "Pokemon Gold [Not For Resale]",
-        "price_usd": 398.73,
-        "price_eur": 366.83,
+        "price_usd": 399.45,
+        "price_eur": 367.49,
         "isHistory": false
       },
       {
@@ -1626,8 +1626,8 @@
       {
         "rank": 9,
         "name": "Resident Evil Gaiden",
-        "price_usd": 267.61,
-        "price_eur": 246.2,
+        "price_usd": 297.48,
+        "price_eur": 273.68,
         "isHistory": false
       },
       {
@@ -1647,8 +1647,8 @@
       {
         "rank": 12,
         "name": "Zelda Oracle of Seasons [Not for Resale]",
-        "price_usd": 210,
-        "price_eur": 193.2,
+        "price_usd": 204.06,
+        "price_eur": 187.74,
         "isHistory": false
       },
       {
@@ -2018,16 +2018,16 @@
       },
       {
         "rank": 4,
-        "name": "Sega Master System III",
-        "price_usd": 151.69,
-        "price_eur": 139.55,
+        "name": "Sega Master System Console",
+        "price_usd": 164.44,
+        "price_eur": 151.28,
         "isHistory": false
       },
       {
         "rank": 5,
-        "name": "Sega Master System Console",
-        "price_usd": 150,
-        "price_eur": 138,
+        "name": "Sega Master System III",
+        "price_usd": 151.69,
+        "price_eur": 139.55,
         "isHistory": false
       },
       {
@@ -2074,14 +2074,14 @@
       },
       {
         "rank": 12,
-        "name": "Phantasy Star",
+        "name": "Alex Kidd in Shinobi World [Blue Label]",
         "price_usd": 80,
         "price_eur": 73.6,
         "isHistory": false
       },
       {
         "rank": 13,
-        "name": "Alex Kidd in Shinobi World [Blue Label]",
+        "name": "Phantasy Star",
         "price_usd": 80,
         "price_eur": 73.6,
         "isHistory": false
@@ -2813,23 +2813,23 @@
       },
       {
         "rank": 16,
-        "name": "Power Blade 2",
-        "price_usd": 1222.55,
-        "price_eur": 1124.75,
-        "isHistory": false
-      },
-      {
-        "rank": 17,
         "name": "Myriad 6-in-1",
         "price_usd": 1197.42,
         "price_eur": 1101.63,
         "isHistory": false
       },
       {
-        "rank": 18,
+        "rank": 17,
         "name": "Joystick Test Cartridge",
         "price_usd": 1108.33,
         "price_eur": 1019.66,
+        "isHistory": false
+      },
+      {
+        "rank": 18,
+        "name": "Power Blade 2",
+        "price_usd": 1087.5,
+        "price_eur": 1000.5,
         "isHistory": false
       },
       {
@@ -3023,8 +3023,8 @@
       {
         "rank": 5,
         "name": "1941: Counter Attack",
-        "price_usd": 524.6,
-        "price_eur": 482.63,
+        "price_usd": 512.3,
+        "price_eur": 471.32,
         "isHistory": false
       },
       {
@@ -3306,23 +3306,23 @@
       },
       {
         "rank": 5,
+        "name": "PSOne Slim Console with LCD Screen Combo",
+        "price_usd": 278.56,
+        "price_eur": 256.28,
+        "isHistory": false
+      },
+      {
+        "rank": 6,
         "name": "Tail Concerto",
         "price_usd": 277,
         "price_eur": 254.84,
         "isHistory": false
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "The Misadventures of Tron Bonne",
         "price_usd": 253.46,
         "price_eur": 233.18,
-        "isHistory": false
-      },
-      {
-        "rank": 7,
-        "name": "PSOne Slim Console with LCD Screen Combo",
-        "price_usd": 253.3,
-        "price_eur": 233.04,
         "isHistory": false
       },
       {
@@ -3348,16 +3348,16 @@
       },
       {
         "rank": 11,
-        "name": "PSOne LCD Screen",
-        "price_usd": 180.47,
-        "price_eur": 166.03,
+        "name": "Valkyrie Profile",
+        "price_usd": 189.74,
+        "price_eur": 174.56,
         "isHistory": false
       },
       {
         "rank": 12,
-        "name": "Valkyrie Profile",
-        "price_usd": 169.99,
-        "price_eur": 156.39,
+        "name": "PSOne LCD Screen",
+        "price_usd": 180.47,
+        "price_eur": 166.03,
         "isHistory": false
       },
       {
@@ -3761,8 +3761,8 @@
       {
         "rank": 9,
         "name": "After Burner Complete",
-        "price_usd": 112.5,
-        "price_eur": 103.5,
+        "price_usd": 115.53,
+        "price_eur": 106.29,
         "isHistory": false
       },
       {
@@ -3917,8 +3917,8 @@
       {
         "rank": 11,
         "name": "Ganpuru",
-        "price_usd": 297.03,
-        "price_eur": 273.27,
+        "price_usd": 295.17,
+        "price_eur": 271.56,
         "isHistory": false
       },
       {
@@ -4046,8 +4046,8 @@
       {
         "rank": 9,
         "name": "Hagane The Final Conflict",
-        "price_usd": 264.41,
-        "price_eur": 243.26,
+        "price_usd": 263.75,
+        "price_eur": 242.65,
         "isHistory": false
       },
       {
@@ -4060,8 +4060,8 @@
       {
         "rank": 11,
         "name": "Final Fight 3",
-        "price_usd": 261.88,
-        "price_eur": 240.93,
+        "price_usd": 261.8,
+        "price_eur": 240.86,
         "isHistory": false
       },
       {
@@ -4275,8 +4275,8 @@
       {
         "rank": 1,
         "name": "Jack Bros.",
-        "price_usd": 879.42,
-        "price_eur": 809.07,
+        "price_usd": 865.91,
+        "price_eur": 796.64,
         "isHistory": false
       },
       {
@@ -4494,8 +4494,8 @@
       {
         "rank": 12,
         "name": "WonderSwan Skeleton Pink",
-        "price_usd": 85.9,
-        "price_eur": 79.03,
+        "price_usd": 85.82,
+        "price_eur": 78.95,
         "isHistory": false
       },
       {
@@ -4636,8 +4636,8 @@
       {
         "rank": 12,
         "name": "WonderSwan Color Console [Pearl Blue]",
-        "price_usd": 112.51,
-        "price_eur": 103.51,
+        "price_usd": 112.53,
+        "price_eur": 103.53,
         "isHistory": false
       },
       {
@@ -4736,8 +4736,8 @@
       {
         "rank": 6,
         "name": "Planetoids [ROM Cartridge]",
-        "price_usd": 131.38,
-        "price_eur": 120.87,
+        "price_usd": 131.29,
+        "price_eur": 120.79,
         "isHistory": false
       },
       {
@@ -4756,16 +4756,16 @@
       },
       {
         "rank": 9,
-        "name": "Competition Pro Joystick",
-        "price_usd": 97.85,
-        "price_eur": 90.02,
+        "name": "Lord Harry",
+        "price_usd": 97.62,
+        "price_eur": 89.81,
         "isHistory": false
       },
       {
         "rank": 10,
-        "name": "Lord Harry",
-        "price_usd": 97.62,
-        "price_eur": 89.81,
+        "name": "Competition Pro Joystick",
+        "price_usd": 97.57,
+        "price_eur": 89.76,
         "isHistory": false
       },
       {
