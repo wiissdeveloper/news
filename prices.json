@@ -149,8 +149,8 @@
       {
         "rank": 1,
         "name": "Air Raid",
-        "price_usd": 8499.99,
-        "price_eur": 7819.99,
+        "price_usd": 11501.39,
+        "price_eur": 10581.28,
         "isHistory": false
       },
       {
@@ -305,8 +305,8 @@
       {
         "rank": 3,
         "name": "Tank Command",
-        "price_usd": 272.84,
-        "price_eur": 251.01,
+        "price_usd": 274.26,
+        "price_eur": 252.32,
         "isHistory": false
       },
       {
@@ -353,16 +353,16 @@
       },
       {
         "rank": 10,
-        "name": "Beef Drop [Homebrew]",
-        "price_usd": 165,
-        "price_eur": 151.8,
+        "name": "Baby Pac-Man [Homebrew]",
+        "price_usd": 167.78,
+        "price_eur": 154.36,
         "isHistory": false
       },
       {
         "rank": 11,
-        "name": "Serpentine [Homebrew]",
-        "price_usd": 140,
-        "price_eur": 128.8,
+        "name": "Beef Drop [Homebrew]",
+        "price_usd": 165,
+        "price_eur": 151.8,
         "isHistory": false
       },
       {
@@ -374,9 +374,9 @@
       },
       {
         "rank": 13,
-        "name": "Baby Pac-Man [Homebrew]",
-        "price_usd": 139.95,
-        "price_eur": 128.75,
+        "name": "Serpentine [Homebrew]",
+        "price_usd": 140,
+        "price_eur": 128.8,
         "isHistory": false
       },
       {
@@ -502,72 +502,72 @@
       },
       {
         "rank": 11,
-        "name": "Flip Flop",
-        "price_usd": 130.95,
-        "price_eur": 120.47,
-        "isHistory": false
-      },
-      {
-        "rank": 12,
         "name": "Atari 1010 Program Recorder",
         "price_usd": 129.99,
         "price_eur": 119.59,
         "isHistory": false
       },
       {
-        "rank": 13,
+        "rank": 12,
         "name": "Crystal Castles",
         "price_usd": 129.51,
         "price_eur": 119.15,
         "isHistory": false
       },
       {
-        "rank": 14,
-        "name": "Boulder Dash",
-        "price_usd": 115.06,
-        "price_eur": 105.86,
+        "rank": 13,
+        "name": "Flip Flop",
+        "price_usd": 123.68,
+        "price_eur": 113.79,
         "isHistory": false
       },
       {
-        "rank": 15,
+        "rank": 14,
         "name": "Atari 400 Console",
         "price_usd": 109.18,
         "price_eur": 100.45,
         "isHistory": false
       },
       {
-        "rank": 16,
+        "rank": 15,
         "name": "Alley Cat",
         "price_usd": 99.95,
         "price_eur": 91.95,
         "isHistory": false
       },
       {
-        "rank": 17,
+        "rank": 16,
         "name": "Spy Hunter",
         "price_usd": 97.84,
         "price_eur": 90.01,
         "isHistory": false
       },
       {
-        "rank": 18,
+        "rank": 17,
         "name": "Rainbow Walker",
         "price_usd": 97.54,
         "price_eur": 89.74,
         "isHistory": false
       },
       {
-        "rank": 19,
+        "rank": 18,
         "name": "Super Zaxxon",
         "price_usd": 97.49,
         "price_eur": 89.69,
         "isHistory": false
       },
       {
-        "rank": 20,
+        "rank": 19,
         "name": "Thunderfox",
         "price_usd": 94.99,
         "price_eur": 87.39,
+        "isHistory": false
+      },
+      {
+        "rank": 20,
+        "name": "Bounty Bob Strikes Back",
+        "price_usd": 94.95,
+        "price_eur": 87.35,
         "isHistory": false
       }
     ],
@@ -937,8 +937,8 @@
       {
         "rank": 12,
         "name": "Sega Dreamcast Console",
-        "price_usd": 142.01,
-        "price_eur": 130.65,
+        "price_usd": 151.25,
+        "price_eur": 139.15,
         "isHistory": false
       },
       {
@@ -1127,9 +1127,9 @@
       },
       {
         "rank": 19,
-        "name": "Super Mario Bros.",
-        "price_usd": 37.87,
-        "price_eur": 34.84,
+        "name": "Yume Koujou: Doki Doki Panic",
+        "price_usd": 38.42,
+        "price_eur": 35.35,
         "isHistory": false
       },
       {
@@ -1712,8 +1712,8 @@
       {
         "rank": 1,
         "name": "Sega Game Gear [Super Sonic Sports Pack]",
-        "price_usd": 277.07,
-        "price_eur": 254.9,
+        "price_usd": 276.97,
+        "price_eur": 254.81,
         "isHistory": false
       },
       {
@@ -1726,8 +1726,8 @@
       {
         "rank": 3,
         "name": "Blue Sega Game Gear",
-        "price_usd": 155.42,
-        "price_eur": 142.99,
+        "price_usd": 154.29,
+        "price_eur": 141.95,
         "isHistory": false
       },
       {
@@ -1767,14 +1767,14 @@
       },
       {
         "rank": 9,
-        "name": "Tails' Adventure",
-        "price_usd": 80.09,
-        "price_eur": 73.68,
+        "name": "Sega Game Gear [Majesco Revision]",
+        "price_usd": 80,
+        "price_eur": 73.6,
         "isHistory": false
       },
       {
         "rank": 10,
-        "name": "Sega Game Gear [Majesco Revision]",
+        "name": "Tails' Adventure",
         "price_usd": 80,
         "price_eur": 73.6,
         "isHistory": false
@@ -1903,8 +1903,8 @@
       {
         "rank": 8,
         "name": "Analogue Mega Sg [White]",
-        "price_usd": 527.07,
-        "price_eur": 484.9,
+        "price_usd": 526.19,
+        "price_eur": 484.09,
         "isHistory": false
       },
       {
@@ -2060,79 +2060,79 @@
       },
       {
         "rank": 10,
-        "name": "Power Supply",
-        "price_usd": 98.3,
-        "price_eur": 90.44,
+        "name": "Alf",
+        "price_usd": 83.11,
+        "price_eur": 76.46,
         "isHistory": false
       },
       {
         "rank": 11,
-        "name": "Alf",
-        "price_usd": 83.26,
-        "price_eur": 76.6,
-        "isHistory": false
-      },
-      {
-        "rank": 12,
         "name": "Alex Kidd in Shinobi World [Blue Label]",
         "price_usd": 80,
         "price_eur": 73.6,
         "isHistory": false
       },
       {
-        "rank": 13,
-        "name": "Phantasy Star",
-        "price_usd": 80,
-        "price_eur": 73.6,
-        "isHistory": false
-      },
-      {
-        "rank": 14,
+        "rank": 12,
         "name": "Chapolim x Dracula: Um Duelo Assustador",
         "price_usd": 79.99,
         "price_eur": 73.59,
         "isHistory": false
       },
       {
-        "rank": 15,
+        "rank": 13,
+        "name": "Phantasy Star",
+        "price_usd": 78.07,
+        "price_eur": 71.82,
+        "isHistory": false
+      },
+      {
+        "rank": 14,
         "name": "Psycho Fox",
         "price_usd": 75,
         "price_eur": 69,
         "isHistory": false
       },
       {
-        "rank": 16,
+        "rank": 15,
         "name": "Power Strike",
         "price_usd": 70.08,
         "price_eur": 64.47,
         "isHistory": false
       },
       {
-        "rank": 17,
+        "rank": 16,
         "name": "Alex Kidd in Shinobi World",
         "price_usd": 65,
         "price_eur": 59.8,
         "isHistory": false
       },
       {
-        "rank": 18,
+        "rank": 17,
         "name": "Asterix and the Great Rescue",
         "price_usd": 60,
         "price_eur": 55.2,
         "isHistory": false
       },
       {
-        "rank": 19,
+        "rank": 18,
         "name": "King's Quest",
         "price_usd": 59.9,
         "price_eur": 55.11,
         "isHistory": false
       },
       {
-        "rank": 20,
+        "rank": 19,
         "name": "Montezuma's Revenge",
         "price_usd": 59,
         "price_eur": 54.28,
+        "isHistory": false
+      },
+      {
+        "rank": 20,
+        "name": "Out Run [Blue Label]",
+        "price_usd": 53.92,
+        "price_eur": 49.61,
         "isHistory": false
       }
     ],
@@ -3314,8 +3314,8 @@
       {
         "rank": 6,
         "name": "Tail Concerto",
-        "price_usd": 277,
-        "price_eur": 254.84,
+        "price_usd": 276,
+        "price_eur": 253.92,
         "isHistory": false
       },
       {
@@ -3363,15 +3363,15 @@
       {
         "rank": 13,
         "name": "Silent Hill",
-        "price_usd": 169.99,
-        "price_eur": 156.39,
+        "price_usd": 170,
+        "price_eur": 156.4,
         "isHistory": false
       },
       {
         "rank": 14,
         "name": "Pink Panther Pinkadelic Pursuit",
-        "price_usd": 166.11,
-        "price_eur": 152.82,
+        "price_usd": 165.73,
+        "price_eur": 152.47,
         "isHistory": false
       },
       {
@@ -3519,8 +3519,8 @@
       {
         "rank": 15,
         "name": "Haunting Ground",
-        "price_usd": 380,
-        "price_eur": 349.6,
+        "price_usd": 389.98,
+        "price_eur": 358.78,
         "isHistory": false
       },
       {
@@ -4296,8 +4296,8 @@
       {
         "rank": 4,
         "name": "Virtual Boy System",
-        "price_usd": 407.38,
-        "price_eur": 374.79,
+        "price_usd": 400,
+        "price_eur": 368,
         "isHistory": false
       },
       {
