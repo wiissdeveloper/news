@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "systems": {
     "3do": [
       {
@@ -148,16 +148,16 @@
     "atari2600": [
       {
         "rank": 1,
-        "name": "Air Raid",
-        "price_usd": 11501.39,
-        "price_eur": 10581.28,
+        "name": "Red Sea Crossing",
+        "price_usd": 13281.5,
+        "price_eur": 12218.98,
         "isHistory": false
       },
       {
         "rank": 2,
-        "name": "Red Sea Crossing",
-        "price_usd": 7031,
-        "price_eur": 6468.52,
+        "name": "Air Raid",
+        "price_usd": 11501.39,
+        "price_eur": 10581.28,
         "isHistory": false
       },
       {
@@ -396,8 +396,8 @@
       {
         "rank": 16,
         "name": "Klax [Homebrew]",
-        "price_usd": 118.7,
-        "price_eur": 109.2,
+        "price_usd": 118.66,
+        "price_eur": 109.17,
         "isHistory": false
       },
       {
@@ -424,8 +424,8 @@
       {
         "rank": 20,
         "name": "Mean 18 Ultimate Golf",
-        "price_usd": 100,
-        "price_eur": 92,
+        "price_usd": 99.99,
+        "price_eur": 91.99,
         "isHistory": false
       }
     ],
@@ -951,8 +951,8 @@
       {
         "rank": 14,
         "name": "Giga Wing 2",
-        "price_usd": 134.14,
-        "price_eur": 123.41,
+        "price_usd": 134.41,
+        "price_eur": 123.66,
         "isHistory": false
       },
       {
@@ -1334,14 +1334,14 @@
       },
       {
         "rank": 8,
-        "name": "Analogue Pocket [Supreme Red]",
+        "name": "Analogue Pocket [Black Anodized]",
         "price_usd": 700,
         "price_eur": 644,
         "isHistory": false
       },
       {
         "rank": 9,
-        "name": "Analogue Pocket [Black Anodized]",
+        "name": "Analogue Pocket [Supreme Red]",
         "price_usd": 700,
         "price_eur": 644,
         "isHistory": false
@@ -1356,15 +1356,15 @@
       {
         "rank": 11,
         "name": "Amazing Tater",
-        "price_usd": 614.95,
-        "price_eur": 565.75,
+        "price_usd": 579.95,
+        "price_eur": 533.55,
         "isHistory": false
       },
       {
         "rank": 12,
         "name": "Analogue Pocket [Transparent Green]",
-        "price_usd": 548.38,
-        "price_eur": 504.51,
+        "price_usd": 548.86,
+        "price_eur": 504.95,
         "isHistory": false
       },
       {
@@ -1404,14 +1404,14 @@
       },
       {
         "rank": 18,
-        "name": "Analogue Pocket [Berry]",
+        "name": "Analogue Pocket [Red]",
         "price_usd": 500,
         "price_eur": 460,
         "isHistory": false
       },
       {
         "rank": 19,
-        "name": "Analogue Pocket [Red]",
+        "name": "Analogue Pocket [Berry]",
         "price_usd": 500,
         "price_eur": 460,
         "isHistory": false
@@ -1688,16 +1688,16 @@
       },
       {
         "rank": 18,
-        "name": "Bomberman Quest",
-        "price_usd": 157.5,
-        "price_eur": 144.9,
+        "name": "Pokemon Special Edition Gameboy Color System",
+        "price_usd": 164.39,
+        "price_eur": 151.24,
         "isHistory": false
       },
       {
         "rank": 19,
-        "name": "Pokemon Special Edition Gameboy Color System",
-        "price_usd": 152.46,
-        "price_eur": 140.26,
+        "name": "Bomberman Quest",
+        "price_usd": 157.5,
+        "price_eur": 144.9,
         "isHistory": false
       },
       {
@@ -1998,8 +1998,8 @@
       {
         "rank": 1,
         "name": "James Buster Douglas Knockout Boxing",
-        "price_usd": 314.81,
-        "price_eur": 289.63,
+        "price_usd": 317.14,
+        "price_eur": 291.77,
         "isHistory": false
       },
       {
@@ -2040,8 +2040,8 @@
       {
         "rank": 7,
         "name": "Master Everdrive",
-        "price_usd": 112.79,
-        "price_eur": 103.77,
+        "price_usd": 112.83,
+        "price_eur": 103.8,
         "isHistory": false
       },
       {
@@ -2054,8 +2054,8 @@
       {
         "rank": 9,
         "name": "Master EverDrive X7",
-        "price_usd": 104.01,
-        "price_eur": 95.69,
+        "price_usd": 103.89,
+        "price_eur": 95.58,
         "isHistory": false
       },
       {
@@ -2175,8 +2175,8 @@
       {
         "rank": 6,
         "name": "The Death and Return of Superman",
-        "price_usd": 236.07,
-        "price_eur": 217.18,
+        "price_usd": 237.65,
+        "price_eur": 218.64,
         "isHistory": false
       },
       {
@@ -2189,8 +2189,8 @@
       {
         "rank": 8,
         "name": "Ecco Jr.",
-        "price_usd": 208.9,
-        "price_eur": 192.19,
+        "price_usd": 208.85,
+        "price_eur": 192.14,
         "isHistory": false
       },
       {
@@ -2265,16 +2265,16 @@
       },
       {
         "rank": 19,
-        "name": "Megadrive II Infra Red Control Pad",
-        "price_usd": 111.48,
-        "price_eur": 102.56,
+        "name": "Saturday Night Slam Masters",
+        "price_usd": 108.82,
+        "price_eur": 100.11,
         "isHistory": false
       },
       {
         "rank": 20,
-        "name": "Saturday Night Slam Masters",
-        "price_usd": 108.82,
-        "price_eur": 100.11,
+        "name": "Gaiares [Retro-Bit]",
+        "price_usd": 107.16,
+        "price_eur": 98.59,
         "isHistory": false
       }
     ],
@@ -2400,23 +2400,23 @@
       },
       {
         "rank": 18,
-        "name": "Conker's Bad Fur Day",
-        "price_usd": 172.37,
-        "price_eur": 158.58,
-        "isHistory": false
-      },
-      {
-        "rank": 19,
         "name": "Rat Attack",
         "price_usd": 172.09,
         "price_eur": 158.32,
         "isHistory": false
       },
       {
-        "rank": 20,
+        "rank": 19,
         "name": "Nintendo 64 Ice Blue Console",
         "price_usd": 164.52,
         "price_eur": 151.36,
+        "isHistory": false
+      },
+      {
+        "rank": 20,
+        "name": "Conker's Bad Fur Day",
+        "price_usd": 160.75,
+        "price_eur": 147.89,
         "isHistory": false
       }
     ],
@@ -2665,8 +2665,8 @@
       {
         "rank": 15,
         "name": "SVC Chaos",
-        "price_usd": 1299.68,
-        "price_eur": 1195.71,
+        "price_usd": 1296.49,
+        "price_eur": 1192.77,
         "isHistory": false
       },
       {
@@ -2708,142 +2708,142 @@
     "nes": [
       {
         "rank": 1,
+        "name": "Nintendo World Championship",
+        "price_usd": 19500,
+        "price_eur": 17940,
+        "isHistory": false
+      },
+      {
+        "rank": 2,
+        "name": "Nintendo World Championship Gold",
+        "price_usd": 18753.54,
+        "price_eur": 17253.26,
+        "isHistory": false
+      },
+      {
+        "rank": 3,
         "name": "Nintendo Campus Challenge 1991",
         "price_usd": 17050,
         "price_eur": 15686,
         "isHistory": false
       },
       {
-        "rank": 2,
-        "name": "Nintendo World Championship Gold",
-        "price_usd": 13772.13,
-        "price_eur": 12670.36,
-        "isHistory": false
-      },
-      {
-        "rank": 3,
+        "rank": 4,
         "name": "Family Fun Fitness Stadium Events",
         "price_usd": 11314.43,
         "price_eur": 10409.28,
         "isHistory": false
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "Mega Man [5 Screw]",
         "price_usd": 6500,
         "price_eur": 5980,
         "isHistory": false
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "Zelda Test Cartridge",
         "price_usd": 6369.69,
         "price_eur": 5860.11,
         "isHistory": false
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "NES Test Station",
         "price_usd": 6000,
         "price_eur": 5520,
         "isHistory": false
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "Duck Tales [Gold Cartridge]",
         "price_usd": 3500,
         "price_eur": 3220,
         "isHistory": false
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "Nintendo M82",
         "price_usd": 3135.27,
         "price_eur": 2884.45,
         "isHistory": false
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "Little Samson",
         "price_usd": 2397.5,
         "price_eur": 2205.7,
         "isHistory": false
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "Hot Slots",
         "price_usd": 2372.82,
         "price_eur": 2182.99,
         "isHistory": false
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "Cheetahmen II",
         "price_usd": 1926.47,
         "price_eur": 1772.35,
         "isHistory": false
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "Bubble Bath Babes",
-        "price_usd": 1899.99,
-        "price_eur": 1747.99,
+        "price_usd": 1901.83,
+        "price_eur": 1749.68,
         "isHistory": false
       },
       {
-        "rank": 13,
+        "rank": 14,
         "name": "Peek-a-Boo Poker",
         "price_usd": 1734.26,
         "price_eur": 1595.52,
         "isHistory": false
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "Flintstones Surprise at Dinosaur Peak",
-        "price_usd": 1345.68,
-        "price_eur": 1238.03,
+        "price_usd": 1347.5,
+        "price_eur": 1239.7,
         "isHistory": false
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "Power Pad Test Cartridge",
         "price_usd": 1301.65,
         "price_eur": 1197.52,
         "isHistory": false
       },
       {
-        "rank": 16,
+        "rank": 17,
         "name": "Myriad 6-in-1",
         "price_usd": 1197.42,
         "price_eur": 1101.63,
         "isHistory": false
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "Joystick Test Cartridge",
         "price_usd": 1108.33,
         "price_eur": 1019.66,
         "isHistory": false
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "Power Blade 2",
         "price_usd": 1087.5,
         "price_eur": 1000.5,
         "isHistory": false
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "Control Deck Test Cartridge",
         "price_usd": 1083,
         "price_eur": 996.36,
-        "isHistory": false
-      },
-      {
-        "rank": 20,
-        "name": "Panic Restaurant",
-        "price_usd": 1077.5,
-        "price_eur": 991.3,
         "isHistory": false
       }
     ],
@@ -3058,8 +3058,8 @@
       {
         "rank": 10,
         "name": "XE-1 HE Pro",
-        "price_usd": 298.16,
-        "price_eur": 274.31,
+        "price_usd": 297.69,
+        "price_eur": 273.87,
         "isHistory": false
       },
       {
@@ -3121,8 +3121,8 @@
       {
         "rank": 19,
         "name": "PC Engine Shuttle",
-        "price_usd": 185.9,
-        "price_eur": 171.03,
+        "price_usd": 188.53,
+        "price_eur": 173.45,
         "isHistory": false
       },
       {
@@ -3612,8 +3612,8 @@
       {
         "rank": 8,
         "name": "PSP Go Piano Black",
-        "price_usd": 199.64,
-        "price_eur": 183.67,
+        "price_usd": 199.68,
+        "price_eur": 183.71,
         "isHistory": false
       },
       {
@@ -3660,44 +3660,44 @@
       },
       {
         "rank": 15,
+        "name": "PSP 3000 Bright Yellow",
+        "price_usd": 162.74,
+        "price_eur": 149.72,
+        "isHistory": false
+      },
+      {
+        "rank": 16,
         "name": "PSP 3000 Limited Edition Metal Gear Version [Green]",
         "price_usd": 161.3,
         "price_eur": 148.4,
         "isHistory": false
       },
       {
-        "rank": 16,
+        "rank": 17,
         "name": "PSP 3000 Limited Edition Ratchet & Clank Version",
         "price_usd": 160.75,
         "price_eur": 147.89,
         "isHistory": false
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "Legend of Heroes: Trails in the Sky [Premium Edition]",
         "price_usd": 159.81,
         "price_eur": 147.03,
         "isHistory": false
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "PSP 3000 Kingdom Hearts Limited Edition",
         "price_usd": 155,
         "price_eur": 142.6,
         "isHistory": false
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "PSP System Kiosk Disc 4",
         "price_usd": 149,
         "price_eur": 137.08,
-        "isHistory": false
-      },
-      {
-        "rank": 20,
-        "name": "Shin Megami Tensei: Persona 2: Innocent Sin",
-        "price_usd": 140,
-        "price_eur": 128.8,
         "isHistory": false
       }
     ],
@@ -3944,16 +3944,16 @@
       },
       {
         "rank": 15,
-        "name": "Wild Guns",
-        "price_usd": 254.2,
-        "price_eur": 233.86,
+        "name": "Sutte Hakkun",
+        "price_usd": 254.4,
+        "price_eur": 234.05,
         "isHistory": false
       },
       {
         "rank": 16,
-        "name": "Sutte Hakkun",
-        "price_usd": 224,
-        "price_eur": 206.08,
+        "name": "Wild Guns",
+        "price_usd": 254.2,
+        "price_eur": 233.86,
         "isHistory": false
       },
       {
@@ -4123,8 +4123,8 @@
       {
         "rank": 20,
         "name": "Aero the Acro-Bat 2",
-        "price_usd": 196.05,
-        "price_eur": 180.37,
+        "price_usd": 195.95,
+        "price_eur": 180.27,
         "isHistory": false
       }
     ],
@@ -4352,8 +4352,8 @@
       {
         "rank": 12,
         "name": "Bound High",
-        "price_usd": 176.81,
-        "price_eur": 162.67,
+        "price_usd": 176.46,
+        "price_eur": 162.34,
         "isHistory": false
       },
       {
@@ -4380,8 +4380,8 @@
       {
         "rank": 16,
         "name": "Nintendo Virtual Boy AC Adapter",
-        "price_usd": 120.29,
-        "price_eur": 110.67,
+        "price_usd": 119.86,
+        "price_eur": 110.27,
         "isHistory": false
       },
       {
@@ -4708,8 +4708,8 @@
       {
         "rank": 2,
         "name": "Sinclair ZX Spectrum +2 James Bond 007 Action Pack",
-        "price_usd": 173.77,
-        "price_eur": 159.87,
+        "price_usd": 173.71,
+        "price_eur": 159.81,
         "isHistory": false
       },
       {
@@ -4743,8 +4743,8 @@
       {
         "rank": 7,
         "name": "Bubbler",
-        "price_usd": 127.61,
-        "price_eur": 117.4,
+        "price_usd": 130.88,
+        "price_eur": 120.41,
         "isHistory": false
       },
       {
