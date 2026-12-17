@@ -1,6 +1,22 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "notices": [
+    {
+      "guid": "https://www.gamekult.com/actualite/rock-band-le-jeu-qui-a-voulu-vous-faire-croire-que-vous-etiez-musiciens-3050873539.html",
+      "title": "Mémoire cash - Rock Band : le jeu qui a voulu vous faire croire que vous êtiez musiciens",
+      "link": "https://www.gamekult.com/actualite/rock-band-le-jeu-qui-a-voulu-vous-faire-croire-que-vous-etiez-musiciens-3050873539.html",
+      "pubDate": "Thu, 17 Dec 2026 06:01:00 +0100",
+      "contentSnippet": "Presque 200 balles, quinze kilos de plastique et un carton si monstrueux qu'il fallait pousser la table basse pour l'ouvrir dans votre salon. Fin 2007, quand Harmonix et MTV Games larguent Rock Band sur le marché américain, le studio de Boston sort tout juste de son divorce avec Activision et de la perte de Guitar Hero. Leur riposte tient en un coup commercial qui consiste à coller une guitare, une batterie et un micro dans la même boîte pour transformer quatre joueurs sans la moindre oreille musicale en tête d'affiche de stade. Et tandis que les profanes se prenaient pour Jimmy Page après deux bières, les vrais musiciens invités à tester les jouets finissaient souvent sous les huées de la foule. Quelle indignité.",
+      "thumbnail": "https://cdn.gamekult.com/optim/images/news/30/3050873539/rock-band-le-jeu-qui-a-voulu-vous-faire-croire-que-vous-etiez-musiciens-deaaaa40__930_300__0-195-1600-713.jpg"
+    },
+    {
+      "guid": "https://www.jeuxvideo.com/news/2120786/chez-lui-un-simple-moddeur-a-fait-mieux-que-les-developpeurs-de-bethesda-sur-elder-scrolls-35-de-performances.htm",
+      "title": "Chez lui, un simple moddeur a fait mieux que les développeurs de Bethesda sur Elder Scrolls : +35% de performances",
+      "link": "https://www.jeuxvideo.com/news/2120786/chez-lui-un-simple-moddeur-a-fait-mieux-que-les-developpeurs-de-bethesda-sur-elder-scrolls-35-de-performances.htm",
+      "pubDate": "Wed, 16 Dec 2026 21:40:08 +0100",
+      "contentSnippet": "Près de 20 mois après la sortie de The Elder Scrolls IV: Oblivion Remastered, un simple joueur aidé par l'intelligence artificielle Claude a réussi à corriger les défauts de fluidité du jeu. Grâce à son mod gratuit, le jeu gagne jusqu'à 35 % de FPS sur PC sans rien perdre de sa beauté.",
+      "thumbnail": "https://image.jeuxvideo.com/medias-lg/179744/1797437960-323-card.jpg"
+    },
     {
       "guid": "https://www.actugaming.net/?p=843117",
       "title": "EA Sports FC 27 dévoile la quatorzième Team Of The Week",
@@ -80,22 +96,6 @@
       "pubDate": "Wed, 16 Dec 2026 15:25:12 +0000",
       "contentSnippet": "ActuGaming.net\nSuite à la fuite du trailer du remake Star Wars: Knights of the Old Republic, Geoff Keighley a voulu retirer le jeu des Game Awards\n\nMême si l’on aime de tout notre cœur la série Ace Attorney, voir le nouvel […]\nL'article Suite à la fuite du trailer du remake Star Wars: Knights of the Old Republic, Geoff Keighley a voulu retirer le jeu des Game Awards est disponible sur ActuGaming.net",
       "thumbnail": "https://static.actugaming.net/media/2026/12/star-wars-knights-of-the-old-republic-remake.jpg"
-    },
-    {
-      "guid": "https://www.jeuxvideo.com/news/2120670/faire-un-gta-6-en-quelques-mois-avec-l-ia-un-des-principaux-studio-de-jeu-video-confond-encore-aligner-des-pixels-et-creer-un-chef-d-oeuvre.htm",
-      "title": "Faire un GTA 6 en quelques mois avec l'IA ? Un des principaux studio de jeu vidéo confond encore aligner des pixels et créer un chef-d'œuvre",
-      "link": "https://www.jeuxvideo.com/news/2120670/faire-un-gta-6-en-quelques-mois-avec-l-ia-un-des-principaux-studio-de-jeu-video-confond-encore-aligner-des-pixels-et-creer-un-chef-d-oeuvre.htm",
-      "pubDate": "Wed, 16 Dec 2026 16:00:09 +0100",
-      "contentSnippet": "Dix ans de travail réduits à quelques mois : les récentes déclarations de Daniel Vogel, directeur des opérations d'Epic Games, relancent le débat sur la création de jeux vidéo assistée par IA, prouvant qu'il n'a toujours pas saisi ce qui fait l'essence d'une grande œuvre.",
-      "thumbnail": "https://image.jeuxvideo.com/medias-lg/179742/1797418890-259-card.jpg"
-    },
-    {
-      "guid": "https://www.actugaming.net/?p=843097",
-      "title": "DokeV revient pour nous montrer son monde aussi enfantin qu’enchanteur, avec une sortie confirmée pour 2028",
-      "link": "https://www.actugaming.net/dokev-revient-pour-nous-montrer-son-monde-aussi-enfantin-quenchanteur-avec-une-sortie-confirmee-pour-2028-843097/",
-      "pubDate": "Wed, 16 Dec 2026 14:40:31 +0000",
-      "contentSnippet": "ActuGaming.net\nDokeV revient pour nous montrer son monde aussi enfantin qu’enchanteur, avec une sortie confirmée pour 2028\n\nPearl Abyss peut enfin nous présenter du concret pour DokeV maintenant que Crimson Desert est […]\nL'article DokeV revient pour nous montrer son monde aussi enfantin qu’enchanteur, avec une sortie confirmée pour 2028 est disponible sur ActuGaming.net",
-      "thumbnail": "https://static.actugaming.net/media/2026/12/dokev.jpg"
     }
   ]
 }
