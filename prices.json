@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "systems": {
     "3do": [
       {
@@ -212,8 +212,8 @@
       {
         "rank": 10,
         "name": "Out of Control",
-        "price_usd": 600,
-        "price_eur": 552,
+        "price_usd": 599.99,
+        "price_eur": 551.99,
         "isHistory": false
       },
       {
@@ -552,8 +552,8 @@
       {
         "rank": 18,
         "name": "Super Zaxxon",
-        "price_usd": 97.49,
-        "price_eur": 89.69,
+        "price_usd": 96.91,
+        "price_eur": 89.16,
         "isHistory": false
       },
       {
@@ -717,8 +717,8 @@
       {
         "rank": 1,
         "name": "Atari Jaguar System",
-        "price_usd": 499.99,
-        "price_eur": 459.99,
+        "price_usd": 505.55,
+        "price_eur": 465.11,
         "isHistory": false
       },
       {
@@ -1037,8 +1037,8 @@
       {
         "rank": 6,
         "name": "Famicom Disk System Console",
-        "price_usd": 72.49,
-        "price_eur": 66.69,
+        "price_usd": 69.47,
+        "price_eur": 63.91,
         "isHistory": false
       },
       {
@@ -1051,8 +1051,8 @@
       {
         "rank": 8,
         "name": "Omoikkiri Tanteidan Haado Gumi",
-        "price_usd": 57.19,
-        "price_eur": 52.61,
+        "price_usd": 57.04,
+        "price_eur": 52.48,
         "isHistory": false
       },
       {
@@ -1121,8 +1121,8 @@
       {
         "rank": 18,
         "name": "BurgerTime",
-        "price_usd": 39.95,
-        "price_eur": 36.75,
+        "price_usd": 39.92,
+        "price_eur": 36.73,
         "isHistory": false
       },
       {
@@ -1263,8 +1263,8 @@
       {
         "rank": 18,
         "name": "Over Horizon",
-        "price_usd": 210.6,
-        "price_eur": 193.75,
+        "price_usd": 210.97,
+        "price_eur": 194.09,
         "isHistory": false
       },
       {
@@ -1334,14 +1334,14 @@
       },
       {
         "rank": 8,
-        "name": "Analogue Pocket [Black Anodized]",
+        "name": "Analogue Pocket [Supreme Red]",
         "price_usd": 700,
         "price_eur": 644,
         "isHistory": false
       },
       {
         "rank": 9,
-        "name": "Analogue Pocket [Supreme Red]",
+        "name": "Analogue Pocket [Black Anodized]",
         "price_usd": 700,
         "price_eur": 644,
         "isHistory": false
@@ -1668,8 +1668,8 @@
       {
         "rank": 15,
         "name": "Pokemon Crystal",
-        "price_usd": 167.69,
-        "price_eur": 154.27,
+        "price_usd": 167.73,
+        "price_eur": 154.31,
         "isHistory": false
       },
       {
@@ -1767,14 +1767,14 @@
       },
       {
         "rank": 9,
-        "name": "Sega Game Gear [Majesco Revision]",
+        "name": "Tails' Adventure",
         "price_usd": 80,
         "price_eur": 73.6,
         "isHistory": false
       },
       {
         "rank": 10,
-        "name": "Tails' Adventure",
+        "name": "Sega Game Gear [Majesco Revision]",
         "price_usd": 80,
         "price_eur": 73.6,
         "isHistory": false
@@ -1809,16 +1809,16 @@
       },
       {
         "rank": 15,
-        "name": "Urban Strike",
+        "name": "Arena Maze of Death",
         "price_usd": 55,
         "price_eur": 50.6,
         "isHistory": false
       },
       {
         "rank": 16,
-        "name": "Arena Maze of Death",
-        "price_usd": 52,
-        "price_eur": 47.84,
+        "name": "Urban Strike",
+        "price_usd": 55,
+        "price_eur": 50.6,
         "isHistory": false
       },
       {
@@ -1837,16 +1837,16 @@
       },
       {
         "rank": 19,
-        "name": "Vampire Master of Darkness",
-        "price_usd": 46.56,
-        "price_eur": 42.84,
+        "name": "Bubble Bobble",
+        "price_usd": 45.66,
+        "price_eur": 42.01,
         "isHistory": false
       },
       {
         "rank": 20,
-        "name": "Bubble Bobble",
-        "price_usd": 45.66,
-        "price_eur": 42.01,
+        "name": "Gear Master Converter",
+        "price_usd": 45,
+        "price_eur": 41.4,
         "isHistory": false
       }
     ],
@@ -1938,8 +1938,8 @@
       {
         "rank": 13,
         "name": "Sega Nomad",
-        "price_usd": 350,
-        "price_eur": 322,
+        "price_usd": 336.18,
+        "price_eur": 309.29,
         "isHistory": false
       },
       {
@@ -2019,8 +2019,8 @@
       {
         "rank": 4,
         "name": "Sega Master System Console",
-        "price_usd": 164.44,
-        "price_eur": 151.28,
+        "price_usd": 165.88,
+        "price_eur": 152.61,
         "isHistory": false
       },
       {
@@ -2088,28 +2088,28 @@
       },
       {
         "rank": 14,
-        "name": "Psycho Fox",
-        "price_usd": 75,
-        "price_eur": 69,
-        "isHistory": false
-      },
-      {
-        "rank": 15,
         "name": "Power Strike",
         "price_usd": 70.08,
         "price_eur": 64.47,
         "isHistory": false
       },
       {
-        "rank": 16,
+        "rank": 15,
         "name": "Alex Kidd in Shinobi World",
         "price_usd": 65,
         "price_eur": 59.8,
         "isHistory": false
       },
       {
-        "rank": 17,
+        "rank": 16,
         "name": "Asterix and the Great Rescue",
+        "price_usd": 60,
+        "price_eur": 55.2,
+        "isHistory": false
+      },
+      {
+        "rank": 17,
+        "name": "Psycho Fox",
         "price_usd": 60,
         "price_eur": 55.2,
         "isHistory": false
@@ -2365,23 +2365,23 @@
       },
       {
         "rank": 13,
-        "name": "Nintendo 64 Fire Orange",
-        "price_usd": 218.92,
-        "price_eur": 201.41,
+        "name": "Zelda Ocarina Of Time [Special Edition]",
+        "price_usd": 234.47,
+        "price_eur": 215.71,
         "isHistory": false
       },
       {
         "rank": 14,
-        "name": "Nintendo 64 Grape Purple",
-        "price_usd": 197.57,
-        "price_eur": 181.76,
+        "name": "Nintendo 64 Fire Orange",
+        "price_usd": 216.49,
+        "price_eur": 199.17,
         "isHistory": false
       },
       {
         "rank": 15,
-        "name": "Zelda Ocarina Of Time [Special Edition]",
-        "price_usd": 189.75,
-        "price_eur": 174.57,
+        "name": "Nintendo 64 Grape Purple",
+        "price_usd": 197.57,
+        "price_eur": 181.76,
         "isHistory": false
       },
       {
@@ -2439,8 +2439,8 @@
       {
         "rank": 3,
         "name": "Zelda Twilight Princess [Preview Trailer]",
-        "price_usd": 2666.93,
-        "price_eur": 2453.58,
+        "price_usd": 2665.62,
+        "price_eur": 2452.37,
         "isHistory": false
       },
       {
@@ -2516,8 +2516,8 @@
       {
         "rank": 14,
         "name": "Pokemon [Not for Resale Secret Egg]",
-        "price_usd": 835.2,
-        "price_eur": 768.38,
+        "price_usd": 836.12,
+        "price_eur": 769.23,
         "isHistory": false
       },
       {
@@ -2558,8 +2558,8 @@
       {
         "rank": 20,
         "name": "Pokemon Meloetta Distribution Cartridge",
-        "price_usd": 301.97,
-        "price_eur": 277.81,
+        "price_usd": 302.11,
+        "price_eur": 277.94,
         "isHistory": false
       }
     ],
@@ -2644,8 +2644,8 @@
       {
         "rank": 12,
         "name": "Metal Slug 4",
-        "price_usd": 1749.2,
-        "price_eur": 1609.26,
+        "price_usd": 1748.91,
+        "price_eur": 1609,
         "isHistory": false
       },
       {
@@ -2692,16 +2692,16 @@
       },
       {
         "rank": 19,
-        "name": "Neo Geo System",
-        "price_usd": 988.96,
-        "price_eur": 909.84,
+        "name": "Vengeance Hunters [Special Edition]",
+        "price_usd": 996.32,
+        "price_eur": 916.61,
         "isHistory": false
       },
       {
         "rank": 20,
-        "name": "Vengeance Hunters [Special Edition]",
-        "price_usd": 965.42,
-        "price_eur": 888.19,
+        "name": "Neo Geo System",
+        "price_usd": 988.96,
+        "price_eur": 909.84,
         "isHistory": false
       }
     ],
@@ -3044,8 +3044,8 @@
       {
         "rank": 8,
         "name": "PC Engine Duo-RX",
-        "price_usd": 443.53,
-        "price_eur": 408.05,
+        "price_usd": 440.55,
+        "price_eur": 405.31,
         "isHistory": false
       },
       {
@@ -3228,8 +3228,8 @@
       {
         "rank": 14,
         "name": "Der Langrisser FX",
-        "price_usd": 100.58,
-        "price_eur": 92.53,
+        "price_usd": 100.62,
+        "price_eur": 92.57,
         "isHistory": false
       },
       {
@@ -3327,23 +3327,23 @@
       },
       {
         "rank": 8,
+        "name": "Persona Revelations Series",
+        "price_usd": 247.5,
+        "price_eur": 227.7,
+        "isHistory": false
+      },
+      {
+        "rank": 9,
         "name": "Koudelka",
         "price_usd": 237.23,
         "price_eur": 218.25,
         "isHistory": false
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "Clock Tower 2",
         "price_usd": 232.5,
         "price_eur": 213.9,
-        "isHistory": false
-      },
-      {
-        "rank": 10,
-        "name": "Persona Revelations Series",
-        "price_usd": 220,
-        "price_eur": 202.4,
         "isHistory": false
       },
       {
@@ -3356,8 +3356,8 @@
       {
         "rank": 12,
         "name": "PSOne LCD Screen",
-        "price_usd": 180.47,
-        "price_eur": 166.03,
+        "price_usd": 180.54,
+        "price_eur": 166.1,
         "isHistory": false
       },
       {
@@ -3484,8 +3484,8 @@
       {
         "rank": 10,
         "name": "Rule of Rose",
-        "price_usd": 714.13,
-        "price_eur": 657,
+        "price_usd": 807.07,
+        "price_eur": 742.5,
         "isHistory": false
       },
       {
@@ -3526,8 +3526,8 @@
       {
         "rank": 16,
         "name": "Obscure",
-        "price_usd": 345.13,
-        "price_eur": 317.52,
+        "price_usd": 345.07,
+        "price_eur": 317.46,
         "isHistory": false
       },
       {
@@ -3646,16 +3646,16 @@
       },
       {
         "rank": 13,
-        "name": "Shin Megami Tensei: Persona [Collector's Edition]",
-        "price_usd": 166.01,
-        "price_eur": 152.73,
+        "name": "Shin Megami Tensei: Persona 2: Innocent Sin [Limited Edition]",
+        "price_usd": 164.78,
+        "price_eur": 151.6,
         "isHistory": false
       },
       {
         "rank": 14,
-        "name": "Shin Megami Tensei: Persona 2: Innocent Sin [Limited Edition]",
-        "price_usd": 164.78,
-        "price_eur": 151.6,
+        "name": "Shin Megami Tensei: Persona [Collector's Edition]",
+        "price_usd": 163.77,
+        "price_eur": 150.67,
         "isHistory": false
       },
       {
@@ -3838,8 +3838,8 @@
       {
         "rank": 20,
         "name": "Toughman Contest",
-        "price_usd": 47.76,
-        "price_eur": 43.94,
+        "price_usd": 47.64,
+        "price_eur": 43.83,
         "isHistory": false
       }
     ],
@@ -4337,23 +4337,23 @@
       },
       {
         "rank": 10,
-        "name": "3D Tetris",
-        "price_usd": 179.76,
-        "price_eur": 165.38,
-        "isHistory": false
-      },
-      {
-        "rank": 11,
         "name": "Virtual Lab [Homebrew]",
         "price_usd": 179.46,
         "price_eur": 165.1,
         "isHistory": false
       },
       {
-        "rank": 12,
+        "rank": 11,
         "name": "Bound High",
         "price_usd": 176.46,
         "price_eur": 162.34,
+        "isHistory": false
+      },
+      {
+        "rank": 12,
+        "name": "3D Tetris",
+        "price_usd": 176,
+        "price_eur": 161.92,
         "isHistory": false
       },
       {
@@ -4600,23 +4600,23 @@
       },
       {
         "rank": 7,
-        "name": "Wonderswan Color Console",
-        "price_usd": 135.57,
-        "price_eur": 124.72,
-        "isHistory": false
-      },
-      {
-        "rank": 8,
         "name": "Wonderswan Console [Pearl Pink]",
         "price_usd": 134.99,
         "price_eur": 124.19,
         "isHistory": false
       },
       {
-        "rank": 9,
+        "rank": 8,
         "name": "Rockman EXE N1 Battle",
         "price_usd": 129.59,
         "price_eur": 119.22,
+        "isHistory": false
+      },
+      {
+        "rank": 9,
+        "name": "Wonderswan Color Console",
+        "price_usd": 119.62,
+        "price_eur": 110.05,
         "isHistory": false
       },
       {
@@ -4678,8 +4678,8 @@
       {
         "rank": 18,
         "name": "Mr. Driller",
-        "price_usd": 76.86,
-        "price_eur": 70.71,
+        "price_usd": 77.03,
+        "price_eur": 70.87,
         "isHistory": false
       },
       {
