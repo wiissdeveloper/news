@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "systems": {
     "3do": [
       {
@@ -233,8 +233,8 @@
       {
         "rank": 13,
         "name": "Color Bar Generator",
-        "price_usd": 491.7,
-        "price_eur": 452.36,
+        "price_usd": 492.53,
+        "price_eur": 453.13,
         "isHistory": false
       },
       {
@@ -367,14 +367,14 @@
       },
       {
         "rank": 12,
-        "name": "Moon Cresta [Homebrew]",
+        "name": "Serpentine [Homebrew]",
         "price_usd": 140,
         "price_eur": 128.8,
         "isHistory": false
       },
       {
         "rank": 13,
-        "name": "Serpentine [Homebrew]",
+        "name": "Moon Cresta [Homebrew]",
         "price_usd": 140,
         "price_eur": 128.8,
         "isHistory": false
@@ -1150,135 +1150,135 @@
       },
       {
         "rank": 2,
+        "name": "Space School",
+        "price_usd": 610,
+        "price_eur": 561.2,
+        "isHistory": false
+      },
+      {
+        "rank": 3,
         "name": "Gimmick",
         "price_usd": 548.32,
         "price_eur": 504.45,
         "isHistory": false
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "Recca",
         "price_usd": 541,
         "price_eur": 497.72,
         "isHistory": false
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "Moon Crystal",
         "price_usd": 501.69,
         "price_eur": 461.55,
         "isHistory": false
       },
       {
-        "rank": 5,
+        "rank": 6,
         "name": "Takahashi Meijin no Boukenjima IV",
         "price_usd": 363.33,
         "price_eur": 334.26,
         "isHistory": false
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "Punch-Out Gold",
         "price_usd": 352.52,
         "price_eur": 324.32,
         "isHistory": false
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "Seirei Densetsu Lickle",
         "price_usd": 299.46,
         "price_eur": 275.5,
         "isHistory": false
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "Captain Saver",
         "price_usd": 299,
         "price_eur": 275.08,
         "isHistory": false
       },
       {
-        "rank": 9,
+        "rank": 10,
         "name": "Bubble Bobble 2",
         "price_usd": 280,
         "price_eur": 257.6,
         "isHistory": false
       },
       {
-        "rank": 10,
+        "rank": 11,
         "name": "Makaimura [Box Cart]",
         "price_usd": 275,
         "price_eur": 253,
         "isHistory": false
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "Jetsons: Cogswell's Caper",
         "price_usd": 246.78,
         "price_eur": 227.04,
         "isHistory": false
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "Battle Formula",
         "price_usd": 240.52,
         "price_eur": 221.28,
         "isHistory": false
       },
       {
-        "rank": 13,
+        "rank": 14,
         "name": "Famicom Data Recorder",
         "price_usd": 239.98,
         "price_eur": 220.78,
         "isHistory": false
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "Pyokotan no Dai Meiro",
         "price_usd": 229.88,
         "price_eur": 211.49,
         "isHistory": false
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "Akumajou Dracula",
         "price_usd": 219.46,
         "price_eur": 201.9,
         "isHistory": false
       },
       {
-        "rank": 16,
+        "rank": 17,
         "name": "Metal Storm",
         "price_usd": 216.95,
         "price_eur": 199.59,
         "isHistory": false
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "Twin Famicom AN-505",
         "price_usd": 213.25,
         "price_eur": 196.19,
         "isHistory": false
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "Over Horizon",
         "price_usd": 210.97,
         "price_eur": 194.09,
         "isHistory": false
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "Metal Slader Glory",
         "price_usd": 197.08,
         "price_eur": 181.31,
-        "isHistory": false
-      },
-      {
-        "rank": 20,
-        "name": "Pizza Pop",
-        "price_usd": 194.39,
-        "price_eur": 178.84,
         "isHistory": false
       }
     ],
@@ -1349,8 +1349,8 @@
       {
         "rank": 10,
         "name": "Analogue Pocket [Indigo Anodized]",
-        "price_usd": 698.76,
-        "price_eur": 642.86,
+        "price_usd": 698.88,
+        "price_eur": 642.97,
         "isHistory": false
       },
       {
@@ -1584,8 +1584,8 @@
       {
         "rank": 3,
         "name": "Shantae",
-        "price_usd": 675,
-        "price_eur": 621,
+        "price_usd": 650,
+        "price_eur": 598,
         "isHistory": false
       },
       {
@@ -1619,8 +1619,8 @@
       {
         "rank": 8,
         "name": "Pine Creek [Collector's Edition]",
-        "price_usd": 319.4,
-        "price_eur": 293.85,
+        "price_usd": 319.45,
+        "price_eur": 293.89,
         "isHistory": false
       },
       {
@@ -1767,14 +1767,14 @@
       },
       {
         "rank": 9,
-        "name": "Tails' Adventure",
+        "name": "Sega Game Gear [Majesco Revision]",
         "price_usd": 80,
         "price_eur": 73.6,
         "isHistory": false
       },
       {
         "rank": 10,
-        "name": "Sega Game Gear [Majesco Revision]",
+        "name": "Tails' Adventure",
         "price_usd": 80,
         "price_eur": 73.6,
         "isHistory": false
@@ -1782,8 +1782,8 @@
       {
         "rank": 11,
         "name": "Cosmic Spacehead",
-        "price_usd": 75.1,
-        "price_eur": 69.09,
+        "price_usd": 75.05,
+        "price_eur": 69.05,
         "isHistory": false
       },
       {
@@ -1809,14 +1809,14 @@
       },
       {
         "rank": 15,
-        "name": "Arena Maze of Death",
+        "name": "Urban Strike",
         "price_usd": 55,
         "price_eur": 50.6,
         "isHistory": false
       },
       {
         "rank": 16,
-        "name": "Urban Strike",
+        "name": "Arena Maze of Death",
         "price_usd": 55,
         "price_eur": 50.6,
         "isHistory": false
@@ -1824,8 +1824,8 @@
       {
         "rank": 17,
         "name": "Shining Force Sword of Hajya",
-        "price_usd": 50,
-        "price_eur": 46,
+        "price_usd": 51.44,
+        "price_eur": 47.32,
         "isHistory": false
       },
       {
@@ -1902,30 +1902,30 @@
       },
       {
         "rank": 8,
+        "name": "Sega Genesis CDx Console",
+        "price_usd": 528.88,
+        "price_eur": 486.57,
+        "isHistory": false
+      },
+      {
+        "rank": 9,
         "name": "Analogue Mega Sg [White]",
         "price_usd": 526.19,
         "price_eur": 484.09,
         "isHistory": false
       },
       {
-        "rank": 9,
-        "name": "Sega Genesis CDx Console",
-        "price_usd": 509.35,
-        "price_eur": 468.6,
-        "isHistory": false
-      },
-      {
         "rank": 10,
-        "name": "Crusader of Centy",
-        "price_usd": 475,
-        "price_eur": 437,
+        "name": "Spiderman Maximum Carnage [Collector's Edition]",
+        "price_usd": 450,
+        "price_eur": 414,
         "isHistory": false
       },
       {
         "rank": 11,
-        "name": "Spiderman Maximum Carnage [Collector's Edition]",
-        "price_usd": 450,
-        "price_eur": 414,
+        "name": "Crusader of Centy",
+        "price_usd": 445,
+        "price_eur": 409.4,
         "isHistory": false
       },
       {
@@ -2303,15 +2303,15 @@
       {
         "rank": 4,
         "name": "Nintendo 64 007 Goldeneye Value Pack",
-        "price_usd": 711.5,
-        "price_eur": 654.58,
+        "price_usd": 710.24,
+        "price_eur": 653.42,
         "isHistory": false
       },
       {
         "rank": 5,
         "name": "Snowboard Kids 2",
-        "price_usd": 447.75,
-        "price_eur": 411.93,
+        "price_usd": 447.87,
+        "price_eur": 412.04,
         "isHistory": false
       },
       {
@@ -2544,8 +2544,8 @@
       {
         "rank": 18,
         "name": "Seattle Mariners Nintendo DS Lite",
-        "price_usd": 600.78,
-        "price_eur": 552.72,
+        "price_usd": 600.39,
+        "price_eur": 552.36,
         "isHistory": false
       },
       {
@@ -2715,44 +2715,44 @@
       },
       {
         "rank": 2,
+        "name": "Family Fun Fitness Stadium Events",
+        "price_usd": 19000,
+        "price_eur": 17480,
+        "isHistory": false
+      },
+      {
+        "rank": 3,
         "name": "Nintendo World Championship Gold",
         "price_usd": 18753.54,
         "price_eur": 17253.26,
         "isHistory": false
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "Nintendo Campus Challenge 1991",
         "price_usd": 17050,
         "price_eur": 15686,
         "isHistory": false
       },
       {
-        "rank": 4,
-        "name": "Family Fun Fitness Stadium Events",
-        "price_usd": 11314.43,
-        "price_eur": 10409.28,
-        "isHistory": false
-      },
-      {
         "rank": 5,
-        "name": "Mega Man [5 Screw]",
-        "price_usd": 6500,
-        "price_eur": 5980,
-        "isHistory": false
-      },
-      {
-        "rank": 6,
         "name": "Zelda Test Cartridge",
         "price_usd": 6369.69,
         "price_eur": 5860.11,
         "isHistory": false
       },
       {
-        "rank": 7,
+        "rank": 6,
         "name": "NES Test Station",
         "price_usd": 6000,
         "price_eur": 5520,
+        "isHistory": false
+      },
+      {
+        "rank": 7,
+        "name": "Mega Man [5 Screw]",
+        "price_usd": 3735.95,
+        "price_eur": 3437.07,
         "isHistory": false
       },
       {
@@ -2827,23 +2827,23 @@
       },
       {
         "rank": 18,
+        "name": "Panic Restaurant",
+        "price_usd": 1112.49,
+        "price_eur": 1023.49,
+        "isHistory": false
+      },
+      {
+        "rank": 19,
         "name": "Joystick Test Cartridge",
         "price_usd": 1108.33,
         "price_eur": 1019.66,
         "isHistory": false
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "Power Blade 2",
         "price_usd": 1087.5,
         "price_eur": 1000.5,
-        "isHistory": false
-      },
-      {
-        "rank": 20,
-        "name": "Control Deck Test Cartridge",
-        "price_usd": 1083,
-        "price_eur": 996.36,
         "isHistory": false
       }
     ],
@@ -3293,8 +3293,8 @@
       {
         "rank": 3,
         "name": "Persona 2 Eternal Punishment",
-        "price_usd": 318.44,
-        "price_eur": 292.96,
+        "price_usd": 317.94,
+        "price_eur": 292.5,
         "isHistory": false
       },
       {
@@ -3349,8 +3349,8 @@
       {
         "rank": 11,
         "name": "Valkyrie Profile",
-        "price_usd": 189.74,
-        "price_eur": 174.56,
+        "price_usd": 185.76,
+        "price_eur": 170.9,
         "isHistory": false
       },
       {
@@ -3384,8 +3384,8 @@
       {
         "rank": 16,
         "name": "Silent Hill [Greatest Hits]",
-        "price_usd": 151.16,
-        "price_eur": 139.07,
+        "price_usd": 150.58,
+        "price_eur": 138.53,
         "isHistory": false
       },
       {
@@ -3498,8 +3498,8 @@
       {
         "rank": 12,
         "name": "Resident Evil 4 Chainsaw Controller",
-        "price_usd": 543.7,
-        "price_eur": 500.2,
+        "price_usd": 573.46,
+        "price_eur": 527.58,
         "isHistory": false
       },
       {
@@ -3546,16 +3546,16 @@
       },
       {
         "rank": 19,
-        "name": ".hack Quarantine",
-        "price_usd": 299.72,
-        "price_eur": 275.74,
+        "name": "Sony Playstation 2 GT3 Racing Pack",
+        "price_usd": 296.99,
+        "price_eur": 273.23,
         "isHistory": false
       },
       {
         "rank": 20,
-        "name": "Sony Playstation 2 GT3 Racing Pack",
-        "price_usd": 296.99,
-        "price_eur": 273.23,
+        "name": "Gran Turismo 4 [Online Public Beta]",
+        "price_usd": 292.91,
+        "price_eur": 269.48,
         "isHistory": false
       }
     ],
@@ -3817,8 +3817,8 @@
       {
         "rank": 17,
         "name": "WWF Raw",
-        "price_usd": 53.91,
-        "price_eur": 49.6,
+        "price_usd": 53.9,
+        "price_eur": 49.59,
         "isHistory": false
       },
       {
@@ -3831,8 +3831,8 @@
       {
         "rank": 19,
         "name": "FIFA Soccer 96",
-        "price_usd": 48.59,
-        "price_eur": 44.7,
+        "price_usd": 48.85,
+        "price_eur": 44.94,
         "isHistory": false
       },
       {
@@ -4074,8 +4074,8 @@
       {
         "rank": 13,
         "name": "The Firemen",
-        "price_usd": 236.59,
-        "price_eur": 217.66,
+        "price_usd": 239.7,
+        "price_eur": 220.52,
         "isHistory": false
       },
       {
@@ -4550,8 +4550,8 @@
       {
         "rank": 20,
         "name": "Ganso Jajamaru-kun",
-        "price_usd": 71.51,
-        "price_eur": 65.79,
+        "price_usd": 72.51,
+        "price_eur": 66.71,
         "isHistory": false
       }
     ],
@@ -4650,8 +4650,8 @@
       {
         "rank": 14,
         "name": "WonderSwan Color Crystal Orange",
-        "price_usd": 93.31,
-        "price_eur": 85.85,
+        "price_usd": 95.16,
+        "price_eur": 87.55,
         "isHistory": false
       },
       {
@@ -4685,8 +4685,8 @@
       {
         "rank": 19,
         "name": "Gunpey Ex",
-        "price_usd": 73.2,
-        "price_eur": 67.34,
+        "price_usd": 73.19,
+        "price_eur": 67.33,
         "isHistory": false
       },
       {
@@ -4820,8 +4820,8 @@
       {
         "rank": 18,
         "name": "Deus Ex Machina",
-        "price_usd": 64.93,
-        "price_eur": 59.74,
+        "price_usd": 65.08,
+        "price_eur": 59.87,
         "isHistory": false
       },
       {
