@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "systems": {
     "3do": [
       {
@@ -275,8 +275,8 @@
       {
         "rank": 19,
         "name": "Texas Chainsaw Massacre",
-        "price_usd": 323.59,
-        "price_eur": 297.7,
+        "price_usd": 316,
+        "price_eur": 290.72,
         "isHistory": false
       },
       {
@@ -291,8 +291,8 @@
       {
         "rank": 1,
         "name": "Scramble [Homebrew]",
-        "price_usd": 443.01,
-        "price_eur": 407.57,
+        "price_usd": 441.83,
+        "price_eur": 406.48,
         "isHistory": false
       },
       {
@@ -978,23 +978,23 @@
       },
       {
         "rank": 18,
-        "name": "D2",
-        "price_usd": 100.5,
-        "price_eur": 92.46,
+        "name": "Sonic Adventure 2",
+        "price_usd": 103.85,
+        "price_eur": 95.54,
         "isHistory": false
       },
       {
         "rank": 19,
-        "name": "Sega Dreamcast Arcade Stick",
-        "price_usd": 100,
-        "price_eur": 92,
+        "name": "D2",
+        "price_usd": 100.67,
+        "price_eur": 92.62,
         "isHistory": false
       },
       {
         "rank": 20,
-        "name": "Sonic Adventure [Limited Edition]",
-        "price_usd": 99.3,
-        "price_eur": 91.36,
+        "name": "Sega Dreamcast Arcade Stick",
+        "price_usd": 100,
+        "price_eur": 92,
         "isHistory": false
       }
     ],
@@ -1526,8 +1526,8 @@
       {
         "rank": 15,
         "name": "Gameboy Advance Console & E-Reader Bundle",
-        "price_usd": 391.72,
-        "price_eur": 360.38,
+        "price_usd": 391.76,
+        "price_eur": 360.42,
         "isHistory": false
       },
       {
@@ -2102,14 +2102,14 @@
       },
       {
         "rank": 16,
-        "name": "Asterix and the Great Rescue",
+        "name": "Psycho Fox",
         "price_usd": 60,
         "price_eur": 55.2,
         "isHistory": false
       },
       {
         "rank": 17,
-        "name": "Psycho Fox",
+        "name": "Asterix and the Great Rescue",
         "price_usd": 60,
         "price_eur": 55.2,
         "isHistory": false
@@ -2238,8 +2238,8 @@
       {
         "rank": 15,
         "name": "The Pirates of Dark Water",
-        "price_usd": 131.25,
-        "price_eur": 120.75,
+        "price_usd": 131.47,
+        "price_eur": 120.95,
         "isHistory": false
       },
       {
@@ -2316,30 +2316,30 @@
       },
       {
         "rank": 6,
+        "name": "Nintendo 64 Pikachu",
+        "price_usd": 365.64,
+        "price_eur": 336.39,
+        "isHistory": false
+      },
+      {
+        "rank": 7,
         "name": "Nintendo 64 Smoke Black",
         "price_usd": 360.81,
         "price_eur": 331.95,
         "isHistory": false
       },
       {
-        "rank": 7,
+        "rank": 8,
         "name": "Starcraft 64",
         "price_usd": 358.54,
         "price_eur": 329.86,
         "isHistory": false
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "Nintendo 64 System [Pokemon Stadium Battle Set]",
         "price_usd": 315.3,
         "price_eur": 290.08,
-        "isHistory": false
-      },
-      {
-        "rank": 9,
-        "name": "Nintendo 64 Pikachu",
-        "price_usd": 285.66,
-        "price_eur": 262.81,
         "isHistory": false
       },
       {
@@ -2971,16 +2971,16 @@
       },
       {
         "rank": 18,
-        "name": "Dark Arms: Beast Buster 1999",
-        "price_usd": 53.77,
-        "price_eur": 49.47,
+        "name": "Metal Slug 1st Mission",
+        "price_usd": 55.73,
+        "price_eur": 51.27,
         "isHistory": false
       },
       {
         "rank": 19,
-        "name": "Metal Slug 1st Mission",
-        "price_usd": 53.34,
-        "price_eur": 49.07,
+        "name": "Dark Arms: Beast Buster 1999",
+        "price_usd": 53.77,
+        "price_eur": 49.47,
         "isHistory": false
       },
       {
@@ -3314,8 +3314,8 @@
       {
         "rank": 6,
         "name": "Tail Concerto",
-        "price_usd": 276,
-        "price_eur": 253.92,
+        "price_usd": 275.5,
+        "price_eur": 253.46,
         "isHistory": false
       },
       {
@@ -3363,8 +3363,8 @@
       {
         "rank": 13,
         "name": "Silent Hill",
-        "price_usd": 170,
-        "price_eur": 156.4,
+        "price_usd": 170.99,
+        "price_eur": 157.31,
         "isHistory": false
       },
       {
@@ -3391,8 +3391,8 @@
       {
         "rank": 17,
         "name": "Elemental Gearbolt",
-        "price_usd": 150.28,
-        "price_eur": 138.26,
+        "price_usd": 150.14,
+        "price_eur": 138.13,
         "isHistory": false
       },
       {
@@ -3526,8 +3526,8 @@
       {
         "rank": 16,
         "name": "Obscure",
-        "price_usd": 345.07,
-        "price_eur": 317.46,
+        "price_usd": 345.32,
+        "price_eur": 317.69,
         "isHistory": false
       },
       {
@@ -3726,8 +3726,8 @@
       {
         "rank": 4,
         "name": "Motherbase",
-        "price_usd": 213.78,
-        "price_eur": 196.68,
+        "price_usd": 202.16,
+        "price_eur": 185.99,
         "isHistory": false
       },
       {
@@ -4196,8 +4196,8 @@
       {
         "rank": 10,
         "name": "Starhawk",
-        "price_usd": 21.88,
-        "price_eur": 20.13,
+        "price_usd": 21.9,
+        "price_eur": 20.15,
         "isHistory": false
       },
       {
@@ -4245,8 +4245,8 @@
       {
         "rank": 17,
         "name": "Scramble",
-        "price_usd": 16.94,
-        "price_eur": 15.58,
+        "price_usd": 17.25,
+        "price_eur": 15.87,
         "isHistory": false
       },
       {
@@ -4573,8 +4573,8 @@
       {
         "rank": 3,
         "name": "Super Robot Taisen Compact 3",
-        "price_usd": 152.74,
-        "price_eur": 140.52,
+        "price_usd": 152.72,
+        "price_eur": 140.5,
         "isHistory": false
       },
       {
