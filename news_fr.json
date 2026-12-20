@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "notices": [
     {
       "guid": "https://www.gamekult.com/actualite/quelqu-un-a-fait-un-nouveau-super-mario-galaxy-dans-dreams-qui-a-vraiment-de-la-gueule-3050873546.html",
@@ -8,6 +8,14 @@
       "pubDate": "Sat, 19 Dec 2026 17:27:00 +0100",
       "contentSnippet": "Ce bon vieux Dreams n'a pas dit son dernier mot grâce aux efforts toujours surprenants d'une communauté survivante : un joueur, répondant au doux nom de RandomiserGames, vient de lever le voile sur Super Mario Galaxy : Hearts of the Stars, un projet ambitieux entièrement fabriqué au sein du jeu de MediaMolecule.",
       "thumbnail": "https://cdn.gamekult.com/optim/images/news/30/3050873546/quelqu-un-a-fait-un-nouveau-super-mario-galaxy-dans-dreams-qui-a-vraiment-de-la-gueule-d908d0cb__930_300__0-137-1187-520.png"
+    },
+    {
+      "guid": "https://www.jeuxvideo.com/news/2121026/un-expert-du-jeu-video-ose-dire-qu-il-n-y-aura-plus-jamais-de-consoles-xbox-et-c-est-n-importe-quoi.htm",
+      "title": "Un expert du jeu vidéo ose dire qu'il n'y aura plus jamais de consoles Xbox, et c'est n'importe quoi",
+      "link": "https://www.jeuxvideo.com/news/2121026/un-expert-du-jeu-video-ose-dire-qu-il-n-y-aura-plus-jamais-de-consoles-xbox-et-c-est-n-importe-quoi.htm",
+      "pubDate": "Sat, 19 Dec 2026 17:15:07 +0100",
+      "contentSnippet": "Un analyste prédit la fin de Xbox en tant que fabricant de consoles et une scission dès 2027. Derrière cette prédiction se cache une réalité industrielle bien plus nuancée, où Microsoft ne tue pas son matériel, mais redéfinit radicalement ce qu'est une console.",
+      "thumbnail": "https://image.jeuxvideo.com/medias-lg/179760/1797599119-3979-card.jpg"
     },
     {
       "guid": "https://www.jeuxvideo.com/news/2120822/sony-a-menti-sur-la-ps5-pro-2-ans-apres-sa-sortie-on-compare-les-declarations-avec-les-faits-60-fps-ray-tracing.htm",
@@ -88,14 +96,6 @@
       "pubDate": "Fri, 18 Dec 2026 18:38:01 +0000",
       "contentSnippet": "ActuGaming.net\nEA Sports FC 27 dévoile la première équipe Winter Wildcards\n\nEA Sports FC 27 nous propose la première équipe Winter Wildcards. Les cartes sont disponibles […]\nL'article EA Sports FC 27 dévoile la première équipe Winter Wildcards est disponible sur ActuGaming.net",
       "thumbnail": "https://static.actugaming.net/media/2026/12/ea-sports-fc-27-winter-wildcards-affiche.jpg"
-    },
-    {
-      "guid": "https://www.actugaming.net/?p=843299",
-      "title": "Dispatch : La censure des versions Switch sera bientôt de l’histoire ancienne",
-      "link": "https://www.actugaming.net/dispatch-la-censure-des-versions-switch-sera-bientot-de-lhistoire-ancienne-843299/",
-      "pubDate": "Fri, 18 Dec 2026 17:00:01 +0000",
-      "contentSnippet": "ActuGaming.net\nDispatch : La censure des versions Switch sera bientôt de l’histoire ancienne\n\nÀ cause de certaines règles liées à la classification des jeux au Japon, la version […]\nL'article Dispatch : La censure des versions Switch sera bientôt de l’histoire ancienne est disponible sur ActuGaming.net",
-      "thumbnail": "https://static.actugaming.net/media/2026/12/dispatch.jpg"
     }
   ]
 }
