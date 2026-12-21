@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "systems": {
     "3do": [
       {
@@ -170,8 +170,8 @@
       {
         "rank": 4,
         "name": "Eli's Ladder",
-        "price_usd": 1509.24,
-        "price_eur": 1388.5,
+        "price_usd": 1508.96,
+        "price_eur": 1388.24,
         "isHistory": false
       },
       {
@@ -510,8 +510,8 @@
       {
         "rank": 12,
         "name": "Crystal Castles",
-        "price_usd": 129.51,
-        "price_eur": 119.15,
+        "price_usd": 128.76,
+        "price_eur": 118.46,
         "isHistory": false
       },
       {
@@ -787,8 +787,8 @@
       {
         "rank": 11,
         "name": "AirCars",
-        "price_usd": 171.11,
-        "price_eur": 157.42,
+        "price_usd": 170.53,
+        "price_eur": 156.89,
         "isHistory": false
       },
       {
@@ -874,8 +874,8 @@
       {
         "rank": 3,
         "name": "Sega Dreamcast Sports Edition Console",
-        "price_usd": 249.97,
-        "price_eur": 229.97,
+        "price_usd": 254.46,
+        "price_eur": 234.1,
         "isHistory": false
       },
       {
@@ -887,72 +887,72 @@
       },
       {
         "rank": 5,
-        "name": "AirForce Delta [Not For Resale]",
-        "price_usd": 230,
-        "price_eur": 211.6,
-        "isHistory": false
-      },
-      {
-        "rank": 6,
         "name": "Cannon Spike",
         "price_usd": 200.57,
         "price_eur": 184.52,
         "isHistory": false
       },
       {
-        "rank": 7,
+        "rank": 6,
         "name": "VM2",
         "price_usd": 200,
         "price_eur": 184,
         "isHistory": false
       },
       {
-        "rank": 8,
+        "rank": 7,
         "name": "Illbleed",
         "price_usd": 199.99,
         "price_eur": 183.99,
         "isHistory": false
       },
       {
-        "rank": 9,
+        "rank": 8,
         "name": "SCART Cable",
         "price_usd": 187.5,
         "price_eur": 172.5,
         "isHistory": false
       },
       {
-        "rank": 10,
+        "rank": 9,
         "name": "Speed Devils [Clean Cover]",
         "price_usd": 185,
         "price_eur": 170.2,
         "isHistory": false
       },
       {
-        "rank": 11,
+        "rank": 10,
         "name": "Dead Or Alive 2 [Not For Resale]",
         "price_usd": 179.99,
         "price_eur": 165.59,
         "isHistory": false
       },
       {
-        "rank": 12,
+        "rank": 11,
         "name": "Sega Dreamcast Console",
         "price_usd": 151.25,
         "price_eur": 139.15,
         "isHistory": false
       },
       {
-        "rank": 13,
+        "rank": 12,
         "name": "Sega Dreamcast Broadband Adapter",
         "price_usd": 139.48,
         "price_eur": 128.32,
         "isHistory": false
       },
       {
-        "rank": 14,
+        "rank": 13,
         "name": "Giga Wing 2",
         "price_usd": 134.41,
         "price_eur": 123.66,
+        "isHistory": false
+      },
+      {
+        "rank": 14,
+        "name": "AirForce Delta [Not For Resale]",
+        "price_usd": 125,
+        "price_eur": 115,
         "isHistory": false
       },
       {
@@ -972,8 +972,8 @@
       {
         "rank": 17,
         "name": "Resident Evil 2",
-        "price_usd": 111.75,
-        "price_eur": 102.81,
+        "price_usd": 110.09,
+        "price_eur": 101.28,
         "isHistory": false
       },
       {
@@ -1134,9 +1134,9 @@
       },
       {
         "rank": 20,
-        "name": "Fire Rock",
-        "price_usd": 37.16,
-        "price_eur": 34.19,
+        "name": "Yokai Yashiki",
+        "price_usd": 36.96,
+        "price_eur": 34,
         "isHistory": false
       }
     ],
@@ -1667,16 +1667,16 @@
       },
       {
         "rank": 15,
-        "name": "Pokemon Crystal",
-        "price_usd": 167.73,
-        "price_eur": 154.31,
+        "name": "Modretro Chromatic [GameStop]",
+        "price_usd": 165.25,
+        "price_eur": 152.03,
         "isHistory": false
       },
       {
         "rank": 16,
-        "name": "Modretro Chromatic [GameStop]",
-        "price_usd": 165.25,
-        "price_eur": 152.03,
+        "name": "Pokemon Crystal",
+        "price_usd": 165,
+        "price_eur": 151.8,
         "isHistory": false
       },
       {
@@ -1702,9 +1702,9 @@
       },
       {
         "rank": 20,
-        "name": "Survival Kids",
-        "price_usd": 151,
-        "price_eur": 138.92,
+        "name": "Gameshark [Special Edition for Pokemon Crystal]",
+        "price_usd": 150,
+        "price_eur": 138,
         "isHistory": false
       }
     ],
@@ -1719,8 +1719,8 @@
       {
         "rank": 2,
         "name": "Mega Man",
-        "price_usd": 243.03,
-        "price_eur": 223.59,
+        "price_usd": 232.99,
+        "price_eur": 214.35,
         "isHistory": false
       },
       {
@@ -1767,14 +1767,14 @@
       },
       {
         "rank": 9,
-        "name": "Sega Game Gear [Majesco Revision]",
+        "name": "Tails' Adventure",
         "price_usd": 80,
         "price_eur": 73.6,
         "isHistory": false
       },
       {
         "rank": 10,
-        "name": "Tails' Adventure",
+        "name": "Sega Game Gear [Majesco Revision]",
         "price_usd": 80,
         "price_eur": 73.6,
         "isHistory": false
@@ -1809,14 +1809,14 @@
       },
       {
         "rank": 15,
-        "name": "Urban Strike",
+        "name": "Arena Maze of Death",
         "price_usd": 55,
         "price_eur": 50.6,
         "isHistory": false
       },
       {
         "rank": 16,
-        "name": "Arena Maze of Death",
+        "name": "Urban Strike",
         "price_usd": 55,
         "price_eur": 50.6,
         "isHistory": false
@@ -1831,8 +1831,8 @@
       {
         "rank": 18,
         "name": "Crystal Warriors",
-        "price_usd": 49.97,
-        "price_eur": 45.97,
+        "price_usd": 49.98,
+        "price_eur": 45.98,
         "isHistory": false
       },
       {
@@ -1861,8 +1861,8 @@
       {
         "rank": 2,
         "name": "Outback Joey",
-        "price_usd": 3000,
-        "price_eur": 2760,
+        "price_usd": 2724,
+        "price_eur": 2506.08,
         "isHistory": false
       },
       {
@@ -1938,8 +1938,8 @@
       {
         "rank": 13,
         "name": "Sega Nomad",
-        "price_usd": 336.18,
-        "price_eur": 309.29,
+        "price_usd": 349.57,
+        "price_eur": 321.6,
         "isHistory": false
       },
       {
@@ -1966,8 +1966,8 @@
       {
         "rank": 17,
         "name": "Sega Genesis [Altered Beast Bundle]",
-        "price_usd": 284.36,
-        "price_eur": 261.61,
+        "price_usd": 275.52,
+        "price_eur": 253.48,
         "isHistory": false
       },
       {
@@ -2019,8 +2019,8 @@
       {
         "rank": 4,
         "name": "Sega Master System Console",
-        "price_usd": 165.88,
-        "price_eur": 152.61,
+        "price_usd": 167.94,
+        "price_eur": 154.5,
         "isHistory": false
       },
       {
@@ -2102,14 +2102,14 @@
       },
       {
         "rank": 16,
-        "name": "Psycho Fox",
+        "name": "Asterix and the Great Rescue",
         "price_usd": 60,
         "price_eur": 55.2,
         "isHistory": false
       },
       {
         "rank": 17,
-        "name": "Asterix and the Great Rescue",
+        "name": "Psycho Fox",
         "price_usd": 60,
         "price_eur": 55.2,
         "isHistory": false
@@ -2131,8 +2131,8 @@
       {
         "rank": 20,
         "name": "Out Run [Blue Label]",
-        "price_usd": 53.92,
-        "price_eur": 49.61,
+        "price_usd": 54.07,
+        "price_eur": 49.74,
         "isHistory": false
       }
     ],
@@ -2282,8 +2282,8 @@
       {
         "rank": 1,
         "name": "Zelda Majora's Mask [Adventure Set]",
-        "price_usd": 1741.87,
-        "price_eur": 1602.52,
+        "price_usd": 1741.83,
+        "price_eur": 1602.48,
         "isHistory": false
       },
       {
@@ -2509,8 +2509,8 @@
       {
         "rank": 13,
         "name": "Pokemon [Not for Resale Diamond & Pearl]",
-        "price_usd": 887.62,
-        "price_eur": 816.61,
+        "price_usd": 886.91,
+        "price_eur": 815.96,
         "isHistory": false
       },
       {
@@ -2944,8 +2944,8 @@
       {
         "rank": 14,
         "name": "Crush Roller",
-        "price_usd": 67.83,
-        "price_eur": 62.4,
+        "price_usd": 67.91,
+        "price_eur": 62.48,
         "isHistory": false
       },
       {
@@ -3016,8 +3016,8 @@
       {
         "rank": 4,
         "name": "Magical Chase",
-        "price_usd": 529.81,
-        "price_eur": 487.43,
+        "price_usd": 529.9,
+        "price_eur": 487.51,
         "isHistory": false
       },
       {
@@ -3029,23 +3029,23 @@
       },
       {
         "rank": 6,
-        "name": "SuperGrafx Console",
-        "price_usd": 465,
-        "price_eur": 427.8,
-        "isHistory": false
-      },
-      {
-        "rank": 7,
         "name": "Illust Booster",
         "price_usd": 449.99,
         "price_eur": 413.99,
         "isHistory": false
       },
       {
-        "rank": 8,
+        "rank": 7,
         "name": "PC Engine Duo-RX",
         "price_usd": 440.55,
         "price_eur": 405.31,
+        "isHistory": false
+      },
+      {
+        "rank": 8,
+        "name": "SuperGrafx Console",
+        "price_usd": 440.03,
+        "price_eur": 404.83,
         "isHistory": false
       },
       {
@@ -3093,8 +3093,8 @@
       {
         "rank": 15,
         "name": "Tatsujin",
-        "price_usd": 251.04,
-        "price_eur": 230.96,
+        "price_usd": 251.96,
+        "price_eur": 231.8,
         "isHistory": false
       },
       {
@@ -3442,8 +3442,8 @@
       {
         "rank": 4,
         "name": "Playstation 2 Development Tool",
-        "price_usd": 1764.75,
-        "price_eur": 1623.57,
+        "price_usd": 1763.17,
+        "price_eur": 1622.12,
         "isHistory": false
       },
       {
@@ -3484,8 +3484,8 @@
       {
         "rank": 10,
         "name": "Rule of Rose",
-        "price_usd": 807.07,
-        "price_eur": 742.5,
+        "price_usd": 696.21,
+        "price_eur": 640.51,
         "isHistory": false
       },
       {
@@ -3563,8 +3563,8 @@
       {
         "rank": 1,
         "name": "The Hilton Family",
-        "price_usd": 1312.12,
-        "price_eur": 1207.15,
+        "price_usd": 1312.33,
+        "price_eur": 1207.34,
         "isHistory": false
       },
       {
@@ -3937,23 +3937,23 @@
       },
       {
         "rank": 14,
+        "name": "Wild Guns",
+        "price_usd": 285,
+        "price_eur": 262.2,
+        "isHistory": false
+      },
+      {
+        "rank": 15,
         "name": "Love Quest",
         "price_usd": 255,
         "price_eur": 234.6,
         "isHistory": false
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "Sutte Hakkun",
         "price_usd": 254.4,
         "price_eur": 234.05,
-        "isHistory": false
-      },
-      {
-        "rank": 16,
-        "name": "Wild Guns",
-        "price_usd": 254.2,
-        "price_eur": 233.86,
         "isHistory": false
       },
       {
@@ -4039,8 +4039,8 @@
       {
         "rank": 8,
         "name": "Captain Commando",
-        "price_usd": 264.79,
-        "price_eur": 243.61,
+        "price_usd": 264.01,
+        "price_eur": 242.89,
         "isHistory": false
       },
       {
@@ -4296,8 +4296,8 @@
       {
         "rank": 4,
         "name": "Virtual Boy System",
-        "price_usd": 400,
-        "price_eur": 368,
+        "price_usd": 403.7,
+        "price_eur": 371.4,
         "isHistory": false
       },
       {
@@ -4338,8 +4338,8 @@
       {
         "rank": 10,
         "name": "Virtual Lab [Homebrew]",
-        "price_usd": 179.46,
-        "price_eur": 165.1,
+        "price_usd": 179.51,
+        "price_eur": 165.15,
         "isHistory": false
       },
       {
