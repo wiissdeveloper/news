@@ -1,6 +1,14 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "notices": [
+    {
+      "guid": "https://www.jeuxvideo.com/news/2121213/5-ans-de-travail-contre-20-minutes-avec-chatgpt-degoute-par-un-clone-gratuit-de-son-jeu-ce-developpeur-independant-quitte-l-industrie.htm",
+      "title": "5 ans de travail contre 20 minutes avec ChatGPT : dégoûté par un clone gratuit de son jeu, ce développeur indépendant quitte l'industrie",
+      "link": "https://www.jeuxvideo.com/news/2121213/5-ans-de-travail-contre-20-minutes-avec-chatgpt-degoute-par-un-clone-gratuit-de-son-jeu-ce-developpeur-independant-quitte-l-industrie.htm",
+      "pubDate": "Mon, 21 Dec 2026 22:20:07 +0100",
+      "contentSnippet": "Pendant plus de cinq ans, Ross a façonné seul SPGP : Super Polygon Grand Prix sans jamais toucher à l'intelligence artificielle. Il aura suffi de 20 minutes, 11 dollars et d'une provocation sur les réseaux sociaux pour briser son envie de créer des jeux vidéo.",
+      "thumbnail": "https://image.jeuxvideo.com/medias-lg/179785/1797847419-9070-card.jpg"
+    },
     {
       "guid": "https://www.jeuxvideo.com/news/2121215/ps6-pourquoi-sony-refuse-de-precipiter-la-prochaine-generation-son-pdg-reagit.htm",
       "title": "PS6 : pourquoi Sony refuse de précipiter la prochaine génération. Son PDG réagit.",
@@ -88,14 +96,6 @@
       "pubDate": "Mon, 21 Dec 2026 12:00:29 +0000",
       "contentSnippet": "ActuGaming.net\nTest ROG Zephyrus Duo (2026) : deux écrans OLED, un concept brillant et un prix déraisonnable\n\nSix ans après le premier modèle, Asus pousse son PC portable double écran au bout […]\nL'article Test ROG Zephyrus Duo (2026) : deux écrans OLED, un concept brillant et un prix déraisonnable est disponible sur ActuGaming.net",
       "thumbnail": "https://static.actugaming.net/media/2026/12/asus-rog-zephyrus-duo-photo-04-scaled-e1797845035878.jpg"
-    },
-    {
-      "guid": "https://www.actugaming.net/?p=843427",
-      "title": "Epic Games adore l’IA générative, mais compte bien vous sanctionner si vous l’utilisez en vous basant sur ses propre jeux",
-      "link": "https://www.actugaming.net/epic-games-adore-lia-generative-mais-compte-bien-vous-sanctionner-si-vous-lutilisez-en-vous-basant-sur-ses-propre-jeux-843427/",
-      "pubDate": "Mon, 21 Dec 2026 10:06:09 +0000",
-      "contentSnippet": "ActuGaming.net\nEpic Games adore l’IA générative, mais compte bien vous sanctionner si vous l’utilisez en vous basant sur ses propre jeux\n\nComme dirait l’autre, Tim Sweeney n’est pas un clown, il est un cirque entier à […]\nL'article Epic Games adore l’IA générative, mais compte bien vous sanctionner si vous l’utilisez en vous basant sur ses propre jeux est disponible sur ActuGaming.net",
-      "thumbnail": "https://static.actugaming.net/media/2026/12/fortnite-infinite-battle-pass-outfit-detail.jpeg"
     }
   ]
 }
