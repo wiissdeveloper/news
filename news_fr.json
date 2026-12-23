@@ -1,6 +1,22 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "notices": [
+    {
+      "guid": "https://www.jeuxvideo.com/news/2121250/a-31-ans-post-malone-star-mondiale-de-la-musique-cree-son-propre-jeu-video-de-reve-avec-des-moyens-demesures-pour-une-simple-personne.htm",
+      "title": "À 31 ans, Post Malone, star mondiale de la musique, crée son propre jeu vidéo de rêve avec des moyens démesurés pour une simple personne.",
+      "link": "https://www.jeuxvideo.com/news/2121250/a-31-ans-post-malone-star-mondiale-de-la-musique-cree-son-propre-jeu-video-de-reve-avec-des-moyens-demesures-pour-une-simple-personne.htm",
+      "pubDate": "Tue, 22 Dec 2026 21:40:10 +0100",
+      "contentSnippet": "Quand une superstar de la musique décide de réaliser son rêve de gosse, ça donne Sundown. Dévoilé aux Game Awards 2026, ce jeu de cartes avec déplacements tactiques dans un univers mêlant western et science-fiction a été conçu par... Post Malone ! Du moins, en partie.",
+      "thumbnail": "https://image.jeuxvideo.com/medias-lg/179786/1797863466-2785-card.jpeg"
+    },
+    {
+      "guid": "https://www.jeuxvideo.com/news/2120794/nintendo-switch-2-a-partir-de-maintenant-je-n-acheterai-que-des-exclus-le-portage-de-ce-jeu-l-a-acheve.htm",
+      "title": "Nintendo Switch 2 : \"À partir de maintenant, je n'achèterai QUE des exclus\" Le portage de ce jeu l'a achevé",
+      "link": "https://www.jeuxvideo.com/news/2120794/nintendo-switch-2-a-partir-de-maintenant-je-n-acheterai-que-des-exclus-le-portage-de-ce-jeu-l-a-acheve.htm",
+      "pubDate": "Tue, 22 Dec 2026 20:10:08 +0100",
+      "contentSnippet": "Malgré l’amélioration technique de la dernière console de Nintendo, certains jeux montrent ses limites techniques. Sur Reddit, un utilisateur affirme avoir été tellement déçu de ce portage ambitieux qu'il ne veut plus acheter une partie du catalogue de Nintendo.",
+      "thumbnail": "https://image.jeuxvideo.com/medias-lg/179743/1797433331-1243-card.jpg"
+    },
     {
       "guid": "https://www.jeuxvideo.com/news/2121247/ce-mmo-de-sf-plus-vieux-que-world-of-warcraft-se-reinvente-avec-un-extraction-shooter-ce-n-est-pas-une-copie-d-arc-raiders.htm",
       "title": "Ce MMO de SF plus vieux que World of Warcraft se réinvente avec un Extraction Shooter... Ce n'est pas une copie d'Arc Raiders !",
@@ -80,22 +96,6 @@
       "pubDate": "Tue, 22 Dec 2026 10:00:09 +0000",
       "contentSnippet": "ActuGaming.net\nPragmata : Capcom vous offre un nouveau DLC complètement loufoque pour bien terminer l’année\n\nVu comme l’un des meilleurs jeux de cette année, Pragmata peut maintenant se considérer comme […]\nL'article Pragmata : Capcom vous offre un nouveau DLC complètement loufoque pour bien terminer l’année est disponible sur ActuGaming.net",
       "thumbnail": "https://static.actugaming.net/media/2026/12/Pragmata.webp"
-    },
-    {
-      "guid": "https://www.jeuxvideo.com/news/2121321/playstation-ose-un-tweet-catastrophique-pour-noel-les-joueurs-reagissent-fortement-et-a-raison.htm",
-      "title": "PlayStation ose un tweet catastrophique pour Noël : les joueurs réagissent fortement, et à raison",
-      "link": "https://www.jeuxvideo.com/news/2121321/playstation-ose-un-tweet-catastrophique-pour-noel-les-joueurs-reagissent-fortement-et-a-raison.htm",
-      "pubDate": "Tue, 22 Dec 2026 10:50:00 +0100",
-      "contentSnippet": "Simple erreur de communication ou moquerie envers les joueurs ? Un simple tweet de PlayStation Allemagne au sujet des cadeaux de Noël a provoqué un tollé sur X. Entre la fin programmée des jeux physiques dès 2028 et une suppression silencieuse du message en apparence anodin, la communauté n’a pas manqué...",
-      "thumbnail": "https://image.jeuxvideo.com/medias-lg/179787/1797869667-7971-card.jpg"
-    },
-    {
-      "guid": "https://www.actugaming.net/?p=843616",
-      "title": "Le jeu mobile Destiny Rising ferme déjà ses portes tandis que Bungie promet un retour en force de la licence en 2027",
-      "link": "https://www.actugaming.net/le-jeu-mobile-destiny-rising-ferme-deja-ses-portes-tandis-que-bungie-promet-un-retour-en-force-de-la-licence-en-2027-843616/",
-      "pubDate": "Tue, 22 Dec 2026 09:30:42 +0000",
-      "contentSnippet": "ActuGaming.net\nLe jeu mobile Destiny Rising ferme déjà ses portes tandis que Bungie promet un retour en force de la licence en 2027\n\nLe pari de Bungie d’exporter sa licence phare sur mobiles n’aura pas payé. Le studio […]\nL'article Le jeu mobile Destiny Rising ferme déjà ses portes tandis que Bungie promet un retour en force de la licence en 2027 est disponible sur ActuGaming.net",
-      "thumbnail": "https://static.actugaming.net/media/2025/07/Destiny-Rising.jpg"
     }
   ]
 }
