@@ -1,6 +1,14 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "notices": [
+    {
+      "guid": "https://www.jeuxvideo.com/news/2121483/13-millions-de-joueurs-ne-pouvaient-plus-jouer-a-gta-6-cette-panne-illustre-ce-qui-deplait-le-plus-aux-consommateurs-dans-l-industrie-du-jeu-video.htm",
+      "title": "13 millions de joueurs ne pouvaient plus jouer à GTA 6, cette panne illustre ce qui déplait le plus aux consommateurs dans l'industrie du jeu vidéo ",
+      "link": "https://www.jeuxvideo.com/news/2121483/13-millions-de-joueurs-ne-pouvaient-plus-jouer-a-gta-6-cette-panne-illustre-ce-qui-deplait-le-plus-aux-consommateurs-dans-l-industrie-du-jeu-video.htm",
+      "pubDate": "Wed, 23 Dec 2026 20:10:08 +0100",
+      "contentSnippet": "À quelques jours de Noël, une panne mondiale majeure sur les serveurs Xbox a empêché des millions de joueurs de lancer leurs jeux, dont GTA 6 et Minecraft. Si cet incident a été depuis résolu, cela rappelle lourdement les inconvénients à du tout-dématérialisé…",
+      "thumbnail": "https://image.jeuxvideo.com/medias-lg/179802/1798022984-8615-card.jpg"
+    },
     {
       "guid": "https://www.actugaming.net/?p=843752",
       "title": "EA Sports FC 27 dévoile la quinzième Team Of The Week",
@@ -88,14 +96,6 @@
       "pubDate": "Wed, 23 Dec 2026 10:01:00 +0100",
       "contentSnippet": "Après une carrière en dents de scie à cause des caprices de l'industrie, la co-créatrice de Portal est prête à rebondir : Kim Swift a ouvert un nouveau studio avec d'autres rescapés des licenciements d'Xbox.",
       "thumbnail": "https://cdn.gamekult.com/optim/images/news/30/3050873628/7a45d6a5__930_300__0-113-1920-733.jpg"
-    },
-    {
-      "guid": "https://www.actugaming.net/?p=843609",
-      "title": "On a joué à Animula Nook, un Animal Crossing lilliputien qui doit encore soigner ses premiers pas",
-      "link": "https://www.actugaming.net/on-a-joue-a-animula-nook-un-animal-crossing-lilliputien-qui-doit-encore-soigner-ses-premiers-pas-843609/",
-      "pubDate": "Wed, 23 Dec 2026 09:00:28 +0000",
-      "contentSnippet": "ActuGaming.net\nOn a joué à Animula Nook, un Animal Crossing lilliputien qui doit encore soigner ses premiers pas\n\nPrésenté au Tokyo Game Show 2025, Animula Nook n’a toujours pas de date de sortie, […]\nL'article On a joué à Animula Nook, un Animal Crossing lilliputien qui doit encore soigner ses premiers pas est disponible sur ActuGaming.net",
-      "thumbnail": "https://static.actugaming.net/media/2026/12/animula-nook-key-art-scaled.jpg"
     }
   ]
 }
