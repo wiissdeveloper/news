@@ -2,20 +2,84 @@
   "date": "2026-12-27",
   "notices": [
     {
+      "guid": "vandal/noticias/2026361011",
+      "title": "Con la RAM por las nubes, Microsoft quiere que los juegos de Steam arranquen más rápido en tu PC actual",
+      "link": "https://vandal.elespanol.com/noticia/2026361011/con-la-ram-por-las-nubes-microsoft-quiere-que-los-juegos-de-steam-arranquen-mas-rapido-en-tu-pc-actual/",
+      "pubDate": "Sun, 27 Dec 2026 17:00:00 GMT",
+      "contentSnippet": "Microsoft quiere mejorar el rendimiento de los juegos en Windows 11 sin necesidad de renovar el hardware y llevará en 2027 a Steam y Epic Games Store una tecnología que reduce los tiempos de carga.\nEl encarecimiento de la memoria RAM ha complicado considerablemente la renovación de los ordenadores de muchos jugadores, una situación de la que Microsoft es muy consciente y que está teniendo en cuenta a la hora de diseñar las próximas mejoras de Windows 11 relacionadas con los videojuegos.\nEn una reciente entrevista con PCMag, Ian LeGrow, vicepresidente corporativo de Windows y Dispositivos de Microsoft, ha explicado que, «teniendo en cuenta la situación actual de los precios de la RAM», uno de sus grandes objetivos es que los jugadores puedan beneficiarse de las mejoras con el hardware que ya tienen, disfrutando de menores tiempos de carga, mayores resoluciones y mejores gráficos.\n\n\nLos juegos de Steam y Epic Games Store podrían arrancar mucho más rápido en 2027\n\nUna de las tecnologías con las que Microsoft pretende conseguirlo es Advanced Shader Delivery (ASD), una función que debutó en las consolas portátiles ROG XBOX Ally y que posteriormente ha llegado a ordenadores con Windows 11 equipados con gráficas compatibles de AMD, Intel, NVIDIA y Qualcomm.\nEsta tecnología permite descargar junto con el juego los shaders ya compilados específicamente para nuestra tarjeta gráfica y sus controladores, evitando así las largas esperas que sufrimos al ejecutar determinados títulos por primera vez. Además, puede reducir los molestos tirones durante las partidas y actualizar automáticamente la caché de shaders cuando instalamos nuevos drivers.\nLos resultados pueden ser bastante espectaculares. Según Microsoft, en Gears of War: E-Day se ha conseguido reducir un 95 % el tiempo de compilación de los shaders, pasando de varios minutos a apenas unos segundos en el primer arranque.\nActualmente esta función está disponible en la Microsoft Store y la aplicación de XBOX para PC, en juegos como GTA 5 Enhanced, Forza Horizon 6 o Clair Obscur: Expedition 33, y Microsoft espera llevarla a Steam y Epic Games Store a lo largo de 2027, aunque todavía no hay una fecha concreta para su llegada a la tienda de Valve.\nEso sí, para aprovechar esta tecnología será necesario contar con Windows 11 24H2 o posterior, una tarjeta gráfica y unos controladores compatibles, y que los propios desarrolladores implementen esta función en sus juegos, por lo que no toda nuestra biblioteca de Steam se beneficiará de estas mejoras desde el primer día.",
+      "thumbnail": "https://media.vandal.net/m/12-2026/10/202612101004427_1.jpg"
+    },
+    {
+      "guid": "vandal/noticias/2026361010",
+      "title": "Como un Pictionary pero con basura: ya disponible en Steam un divertido 'party game' que usa objetos cotidianos",
+      "link": "https://vandal.elespanol.com/noticia/2026361010/como-un-pictionary-pero-con-basura-ya-disponible-en-steam-un-divertido-party-game-que-usa-objetos-cotidianos/",
+      "pubDate": "Sun, 27 Dec 2026 16:15:00 GMT",
+      "contentSnippet": "Crea arte, animales u objetos con basura en We, Junk Artists, un juego disponible en Steam que recuerda a Pictionary, pero sin necesidad de dibujar.\nMultijugador y aspectos creativos suelen ser una fórmula ganadora entre los lanzamientos de Steam, como sucedió con el reciente Meccha Chameleon, pero ¿y si pudieses participar en el clásico juego de dibujar y adivinar, aunque no tengas dotes artísticas?\nYa está a la venta We, Junk Artists en Steam, inspirado en los juegos de mesa que consisten en dibujar objetos, animales o cualquier cosa para que el resto de jugadores traten de adivinarlo, estilo Pictionary. La gracia de este pasatiempo es que en general los participantes no son buenos dibujando, y a veces los bocetos se pueden interpretar de muchas maneras.\n\n\nDiseña tus creaciones con basura\n\nWe, Junk Artists es básicamente la misma idea de ese juego de dibujo, pero no te hará dibujar con el ratón: consiste en crear collages con basura y objetos cotidianos, que puedes unir para ilustrar lo que quieras.\n\nEn lugar de dibujar un círculo puedes utilizar un CD, y para una forma cuadrada tienes un cubo de Rubik. Hay multitud de objetos para utilizar de las maneras más creativas, incluso con la posibilidad de animar materiales, para que los jugadores de tu equipo capten mejor el mensaje. Se pueden desbloquear y coleccionar todo tipo de juguetes anticuados, metales, ropas usadas o dispositivos rotos.\nCualquiera puede divertirse con We, Junk Artists, sólo se necesita imaginación. También está la posibilidad de ver la obra de otros artistas y premiar las mejores obras con stickers. Es, en definitiva, una idea sencilla con un pequeño giro que lo hace accesible para todo tipo de público.\n\n\nPor poco más de 10 euros\n\nWe, Junk Artists se acaba de estrenar y tiene reseñas \"muy positivas\", que destacan lo mucho que entretiene si eres aficionado a Draw my Thing o Drawful. La idea funciona tan bien como en el juego original, y anima cualquier reunión con amigos, aunque sea desde la distancia.\nEso no significa que el juego sea perfecto. Hay varias quejas y no son pequeñas, aunque muchos compradores destacan que el estudio está reaccionando rápido para solucionar los problemas. Por ejemplo, no hay multijugador local -que es cuando más suelen divertir estos juegos-, y el lobby está limitado a 6 jugadores.\n\nAdemás, la comunidad del juego todavía es pequeña y varios usuarios señalan que es difícil crear partidas. El equipo de We, Junk Artists reconoce que todavía es un poco pronto para que el juego se de a conocer, así que su futuro todavía es un poco incierto: podría ser el próximo juego viral, o morir antes de tiempo por falta de jugadores. Hay quien recomienda alternativas como The Jackbox Party Pack, con más minijuegos y para grupos más numerosos.\nWe, Junk Artists se ha estrenado con un precio de 10,25 euros, y existe un Supporter Pack de 3,15 euros para apoyar al equipo con más stickers, materiales y más.",
+      "thumbnail": "https://media.vandal.net/m/8-2026/19/202681915445514_1.jpg"
+    },
+    {
+      "guid": "https://www.hobbyconsolas.com/videojuegos/como-conseguir-coche-mas-rapido-gta-6-no-te-fies-su-aspecto-inicial-alcanza-una-velocidad-9-9_7075574_0.html",
+      "title": "\n         Cómo conseguir el coche más rápido de GTA 6: no te fíes de su aspecto inicial, alcanza una velocidad de 9,9 \n    ",
+      "link": "https://www.hobbyconsolas.com/videojuegos/como-conseguir-coche-mas-rapido-gta-6-no-te-fies-su-aspecto-inicial-alcanza-una-velocidad-9-9_7075574_0.html",
+      "pubDate": "Sun, 27 Dec 2026 13:00:00 +0100",
+      "contentSnippet": "GTA 6 esconde un vehículo que pocos conocen, pero que es el más veloz de todo el juego: descubre lo que hay que hacer para conseguirlo.",
+      "thumbnail": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/24/6b2d275c042d02-84450290.jpeg"
+    },
+    {
+      "guid": "https://www.hobbyconsolas.com/videojuegos/cyberpunk-2077-anade-iconica-chaqueta-samurai-e3-2018-concept-car-silver-lightning-mercedes-opciones-para-maximizar-todos-los-atributos-con-estos-mods_7077732_0.html",
+      "title": "\n         Cyberpunk 2077 añade la icónica chaqueta Samurái del E3 2018, el concept car Silver Lightning de Mercedes y opciones para maximizar todos los atributos con estos mods \n    ",
+      "link": "https://www.hobbyconsolas.com/videojuegos/cyberpunk-2077-anade-iconica-chaqueta-samurai-e3-2018-concept-car-silver-lightning-mercedes-opciones-para-maximizar-todos-los-atributos-con-estos-mods_7077732_0.html",
+      "pubDate": "Sun, 27 Dec 2026 11:00:00 +0100",
+      "contentSnippet": "Cyberpunk 2077 incorpora mods con la chaqueta Samurái del E3 2018, el Mercedes Benz Silver Lightning, atributos al máximo y poderes inspirados en Superman.",
+      "thumbnail": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/25/6b2e6f27db16c5-61732522.jpeg"
+    },
+    {
+      "guid": "vandal/noticias/2026361002",
+      "title": "El juego se supervivencia zombi medieval consigue nueva editora y God Save Birmingham estrena nuevo tráiler",
+      "link": "https://vandal.elespanol.com/noticia/2026361002/el-juego-se-supervivencia-zombi-medieval-consigue-nueva-editora-y-god-save-birmingham-estrena-nuevo-trailer/",
+      "pubDate": "Sun, 27 Dec 2026 09:30:00 GMT",
+      "contentSnippet": "God Save Birmingham será publicado por Devolver Digital y estrena nuevo tráiler. Pronto se estrenará en acceso anticipado de Steam.\nGod Save Birmingham, el juego de supervivencia zombi con ambientación medieval, ha anunciado un cambio en su editora: en lugar de Kakao Games ahora se encargará la conocida Devolver Digital.\nOcean Drive Studio ha aprovechado la noticia para estrenar un nuevo tráiler de este juego que se podrá probar pronto con su acceso anticipado de Steam, previsto para marzo de 2027.\n\n\nNuevo tráiler de God Save Birmingham\n\nEl equipo alaba el trabajo de Devolver y su larga lista de éxitos indies, y de ellos dicen que poseen \"una capacidad excepcional para identificar el potencial de grandes títulos desde sus primeras etapas, comprenden qué hace especial a cada juego y logran conectar esas obras con los jugadores que realmente sabrán apreciarlas\", desde Fall Guys a Inscryption.\n\"Nos convencimos de que Devolver era el socio ideal para ayudarnos a acercar a un público más amplio aquello que hace especial a God Save Birmingham, respetando al mismo tiempo nuestra visión creativa y los valores que sustentan el juego que queremos crear\", dice Ocean Drive Studio, a la vez que prometen que no habrá cambios de planes por el nuevo socio.\n\n\"Sin embargo, hay una sensación de confianza y motivación aún mayor al saber que una editora a la que respetamos también ve el potencial del juego que estamos creando\".\nGod Save Birmingham nos propone sobrevivir en un mundo repleto de zombis. Destaca por su simulación de físicas, y es que se podrá interactuar con casi todos los objetos del juego para bloquear puertas, eliminar enemigos o improvisar armas y equipamiento. Eso sí, las físicas también se convierten en una amenaza para nuestro personaje, y una caída puede romper los huesos y dejarnos a merced de los zombis.",
+      "thumbnail": "https://media.vandal.net/m/12-2026/23/202612231633893_1.jpg"
+    },
+    {
+      "guid": "https://www.hobbyconsolas.com/videojuegos/playstation-vuelve-liar-redes-diciendo-los-usuarios-que-pueden-tirar-caja-ps5-aunque-su-politica-les-contradice_7077999_0.html",
+      "title": "\n         PlayStation la vuelve a liar en redes diciendo a los usuarios que pueden tirar la caja de PS5, aunque su política les contradice \n    ",
+      "link": "https://www.hobbyconsolas.com/videojuegos/playstation-vuelve-liar-redes-diciendo-los-usuarios-que-pueden-tirar-caja-ps5-aunque-su-politica-les-contradice_7077999_0.html",
+      "pubDate": "Sun, 27 Dec 2026 10:17:45 +0100",
+      "contentSnippet": "La caja en la que venía tu PlayStation 5 al comprarla puede servirte de mucho, durante los primeros meses al menos, algo que las RR. SS. oficiales parece no haber tenido en cuenta.",
+      "thumbnail": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/27/6b30d11de5b049-16139797.jpeg"
+    },
+    {
+      "guid": "https://www.hobbyconsolas.com/videojuegos/todo-sobre-senor-los-anillos-legolas-historia-detalles-ocultos-trailer-por-que-elfo-es-mejor-personaje-posible-para-juego_7074820_0.html",
+      "title": "\n         Todo sobre El Señor de los Anillos Legolas: historia, detalles ocultos del tráiler y por qué el elfo es el mejor personaje posible para el juego \n    ",
+      "link": "https://www.hobbyconsolas.com/videojuegos/todo-sobre-senor-los-anillos-legolas-historia-detalles-ocultos-trailer-por-que-elfo-es-mejor-personaje-posible-para-juego_7074820_0.html",
+      "pubDate": "Sun, 27 Dec 2026 10:00:00 +0100",
+      "contentSnippet": "Repasamos todo sobre El Señor de los Anillos Legolas, el próximo gran juego ambientado en el universo de Tolkien desarrollado por Crystal Dynamics (Tomb Raider).",
+      "thumbnail": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/17/6b23e0d4dc9776-35856397.jpeg"
+    },
+    {
+      "guid": "https://www.hobbyconsolas.com/videojuegos/los-mejores-juegos-enero-2027-los-lanzamientos-imprescindibles-para-empezar-ano-por-todo-alto_7074177_0.html",
+      "title": "\n         Los mejores juegos de enero 2027: los lanzamientos imprescindibles para empezar el año por todo lo alto \n    ",
+      "link": "https://www.hobbyconsolas.com/videojuegos/los-mejores-juegos-enero-2027-los-lanzamientos-imprescindibles-para-empezar-ano-por-todo-alto_7074177_0.html",
+      "pubDate": "Sun, 27 Dec 2026 08:00:00 +0100",
+      "contentSnippet": "El nuevo año comienza fuerte en cuanto a grandes juegos, esos lanzamientos de consola y PC que no deberían faltar en tu colección si quieres empezar 2027 de la mejor forma.",
+      "thumbnail": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/21/6b28d83100a5d7-96316085.jpeg"
+    },
+    {
+      "guid": "https://www.hobbyconsolas.com/recomendados/yotei-sigue-siendo-un-gran-mundo-abierto-si-aun-no-has-jugado-atento-esta-oferta_7077796_0.html",
+      "title": "\n         Yotei sigue siendo un gran mundo abierto: si aún no lo has jugado, atento a esta oferta \n    ",
+      "link": "https://www.hobbyconsolas.com/recomendados/yotei-sigue-siendo-un-gran-mundo-abierto-si-aun-no-has-jugado-atento-esta-oferta_7077796_0.html",
+      "pubDate": "Sun, 27 Dec 2026 07:00:00 +0100",
+      "contentSnippet": "Ghost of Yotei es una de las aventuras más espectaculares de PS5. Si te gustan los juegos de samuráis, debes jugarlo sí o también.",
+      "thumbnail": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/09/29/6abb72f3260776-23483882.webp"
+    },
+    {
       "guid": "vandal/noticias/2026360011",
       "title": "El complemento perfecto para tu Steam Machine: Chargeplate carga tu mando en el PC consolizado de Valve",
       "link": "https://vandal.elespanol.com/noticia/2026360011/el-complemento-perfecto-para-tu-steam-machine-chargeplate-carga-tu-mando-en-el-pc-consolizado-de-valve/",
       "pubDate": "Sat, 26 Dec 2026 19:00:00 GMT",
       "contentSnippet": "El fabricante de accesorios JSAUX presenta una placa frontal para Steam Machine que facilita la carga de Steam Controller.\nValve estrenó a mediados de año Steam Machine, su PC consolizado para conectarse a monitores o televisiones y disfrutar de nuestro catálogo de Steam. JSAUX y el estudio de diseño Watt IV han anunciado una placa frontal para este dispositivo que además sirve de carga para el mando.\nEl fabricante de accesorios presenta Chargeplate, que sustituye parte de la carcasa -la zona frontal- no con un color o patrón como otras existentes, sino con una pieza que facilita la carga del Steam Controller -la base de carga en sí no está incluida-, que queda ajustado a la placa y carga su batería. No sólo queda bien y evita que el mando se pierda, también te asegura que no tendrás problemas de carga la próxima vez que lo utilices.\n\n\nTodavía no tiene precio, pero ya puedes apuntarte para recibir noticias\n\nChargeplate ya tiene página en la tienda de JSAUX, aunque todavía no se puede reservar y no se indica precio. Entre las características que se destacan está la ausencia de cables visibles, lo que ahorra espacio en la mesa y se integra bien con el diseño de Steam Machine. También presumen de un diseño elegante cuando se extrae el mando, sin defectos visibles de impresión 3D.\n\nUnos imanes aseguran que el Steam Controller no caiga o se mueva de la Chargeplate, y quienes prefieran utilizarlo como una estación de carga independiente de Steam Machine, también pueden utilizar esta placa para cargar el mando gracias a su soporte plegable.\n\nSteam Machine abrió la venta directa en noviembre de su modelo más asequible, de 512 MB con y sin mando, mientras que las versiones de 2 TB están agotadas. El hardware no es tan potente como la actual generación de consolas domésticas, pero permite disfrutar de la mayoría de juegos más conocidos con resoluciones de 1080p y ajustes gráficos adaptados a sus posibilidades.",
       "thumbnail": "https://media.vandal.net/m/12-2026/24/2026122412563434_1.jpg"
-    },
-    {
-      "guid": "https://www.hobbyconsolas.com/videojuegos/6-juegos-ps4-ps5-muy-buenos-formato-fisico-por-20-euros-menos-cada-uno_7077817_0.html",
-      "title": "\n         6 juegos de PS4 y PS5 muy buenos y en formato físico, por 20 euros o menos, cada uno \n    ",
-      "link": "https://www.hobbyconsolas.com/videojuegos/6-juegos-ps4-ps5-muy-buenos-formato-fisico-por-20-euros-menos-cada-uno_7077817_0.html",
-      "pubDate": "Sat, 26 Dec 2026 19:00:00 +0100",
-      "contentSnippet": "Haz que la magia de la Navidad sea un poco más especial en Reyes gracias a uno de estos 6 juegos para PS4 y PS5 de oferta en formato físico y por 20 euros o menos cada uno.",
-      "thumbnail": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/26/6b2f6093ebf8d2-15222356.jpeg"
     },
     {
       "guid": "vandal/noticias/2026360010",
@@ -26,76 +90,12 @@
       "thumbnail": "https://media.vandal.net/m/12-2026/24/20261224147763_1.jpg"
     },
     {
-      "guid": "https://www.hobbyconsolas.com/videojuegos/los-creadores-fable-apoyan-quien-solo-quiere-destrozarlo-todo-ya-que-es-divertido-como-quitarle-las-escaleras-piscina-tus-sims_7077851_0.html",
-      "title": "\n         Los creadores de Fable apoyan a quien \"solo quiere destrozarlo todo\", ya que es \"divertido\", como \"quitarle las escaleras de la piscina a tus Sims\" \n    ",
-      "link": "https://www.hobbyconsolas.com/videojuegos/los-creadores-fable-apoyan-quien-solo-quiere-destrozarlo-todo-ya-que-es-divertido-como-quitarle-las-escaleras-piscina-tus-sims_7077851_0.html",
-      "pubDate": "Sat, 26 Dec 2026 15:00:00 +0100",
-      "contentSnippet": "¿Sabes ya cómo vas a jugar al nuevo Fable? Desde Playground Games te animan a hacer cabriolas porque es \"divertido\" y similar a \"quitarle las escaleras de la piscina a tus Sims\".",
-      "thumbnail": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/06/07/6a25ab3366d405-23685932.jpeg"
-    },
-    {
-      "guid": "https://www.hobbyconsolas.com/videojuegos/5-ubicaciones-secretas-gta-6-para-conseguir-dinero-facil-coches-coleccionables-hasta-un-easter-egg-red-dead-redemption-2_7076650_0.html",
-      "title": "\n         5 ubicaciones secretas de GTA 6 para conseguir dinero fácil, coches, coleccionables y hasta un easter egg de Red Dead Redemption 2 \n    ",
-      "link": "https://www.hobbyconsolas.com/videojuegos/5-ubicaciones-secretas-gta-6-para-conseguir-dinero-facil-coches-coleccionables-hasta-un-easter-egg-red-dead-redemption-2_7076650_0.html",
-      "pubDate": "Sat, 26 Dec 2026 15:00:00 +0100",
-      "contentSnippet": "Estas son cinco localizaciones de GTA 6 que muy pocos jugadores conocen y que son perfectas para conseguir dinero fácil, coches, coleccionables y muchas más recompensas.",
-      "thumbnail": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/22/6b2a6f57e0a8e5-44710040.jpeg"
-    },
-    {
       "guid": "vandal/noticias/2026360008",
       "title": "El juego sobre reparación de consolas y dispositivos electrónicos se lanza en móviles tras su paso por Steam",
       "link": "https://vandal.elespanol.com/noticia/2026360008/el-juego-sobre-reparacion-de-consolas-y-dispositivos-electronicos-se-lanza-en-moviles-tras-su-paso-por-steam/",
       "pubDate": "Sat, 26 Dec 2026 13:30:00 GMT",
       "contentSnippet": "ReStory: Chill Electronics Repairs se estrena en iOS y Android tras su lanzamiento en Steam este verano, y ofrece la misma experiencia de reparación de dispositivos electrónicos.\ntinyBuild y la desarrolladora Mandragora han lanzado ReStory: Chill Electronics Repairs en iOS y Android. El juego sobre reparación de dispositivos electrónicos debutó en PC este verano.\nReStory tiene un precio de 9,99 euros en plataformas móviles. En el caso de Steam, su precio habitual es de 19,99 , aunque se puede conseguir con un 25 % de descuento hasta el 4 de enero que lo deja en 14,99 euros.\n\n\nEl sueño de todo \"manitas\" de la electrónica\n\nEl objetivo en ReStory es dirigir un taller de reparación de electrónica ambientado en los 2000, lo que permite abrir y reparar tecnología de la época, incluyendo consolas Atari con licencia oficial, cámaras de fotos, móviles, portátiles, reproductores de música y electrodomésticos.\nA la parte más jugable, sobre la reparación de tecnología, obtención de repuestos y la gestión de las financias, se suma la interacción con los clientes, lo que añade un elemento narrativo que nos llevará por diferentes finales según las decisiones tomadas. Es un juego que tiene mucho de cozy, los juegos relajantes y poco exigentes.\n\nSe llevó una excelente puntuación en nuestro análisis: \"Es honesto con lo que promete desde su propio título. Es chill, es un simulador de reparaciones, y ambas cosas están bien acompañadas por una buena estética y una trama interesante\".",
       "thumbnail": "https://media.vandal.net/m/12-2026/22/202612221651883_1.jpg"
-    },
-    {
-      "guid": "vandal/noticias/2026360007",
-      "title": "Star Wars Jedi Knight: Jedi Academy vuelve con Unreal Engine 5 y ya puedes probarlo con este mod gratuito",
-      "link": "https://vandal.elespanol.com/noticia/2026360007/star-wars-jedi-knight-jedi-academy-vuelve-con-unreal-engine-5-y-ya-puedes-probarlo-con-este-mod-gratuito/",
-      "pubDate": "Sat, 26 Dec 2026 11:15:00 GMT",
-      "contentSnippet": "Jedi Knight Luminous renueva los gráficos de Star Wars Jedi Knight: Jedi Academy sin alterar su jugabilidad y ya permite completar la misión de Bakura en PC.\nMás de 23 años después de su lanzamiento, Star Wars Jedi Knight: Jedi Academy sigue siendo uno de los videojuegos más queridos por los fans de la saga galáctica, especialmente por su espectacular sistema de combate con sables láser, que para muchos todavía no ha sido superado.\nAhora, un modder conocido como ExclamationPointGames ha publicado la primera versión de Jedi Knight Luminous, una remasterización no oficial desarrollada con Unreal Engine 5 que pretende actualizar el apartado gráfico del clásico de Raven Software de 2003 manteniendo intacta su jugabilidad.\n\n\nUna remasterización al estilo de Oblivion Remastered\n\nUna de las particularidades de este proyecto es que utiliza una solución técnica similar a la que vimos el año pasado en The Elder Scrolls IV: Oblivion Remastered. Mientras que el motor original sigue encargándose de gestionar la jugabilidad, Unreal Engine 5 sustituye al sistema de renderizado original y se ocupa de mostrar todo lo que vemos en pantalla.\n\nEntre las mejoras encontramos iluminación y sombras mediante trazado de rayos, iluminación global, materiales PBR y nuevos efectos visuales gracias al sistema Niagara. Uno de los detalles más vistosos es que los sables láser ahora iluminan tanto los escenarios como a los enemigos durante los enfrentamientos.\nTambién incluye físicas ragdoll, desmembramientos, compatibilidad con resoluciones modernas y tecnologías de reescalado como NVIDIA DLSS, AMD FSR y TSR, aunque conserva las animaciones originales, en las que resulta bastante evidente el paso de los años.\nLa versión 0.1 de Jedi Knight Luminous permite jugar de principio a fin la misión ambientada en el planeta Bakura, en la que tenemos que infiltrarnos en una central energética construida sobre un volcán inactivo para evitar una catástrofe.\nPor ahora se trata de una demostración de un proyecto en desarrollo que ya podéis descargar gratuitamente desde ModDB, aunque es necesario tener instalada una copia del juego original en PC.",
-      "thumbnail": "https://media.vandal.net/m/12-2026/22/2026122217293396_1.jpg"
-    },
-    {
-      "guid": "vandal/noticias/2026360006",
-      "title": "SteamOS da un gran paso para competir con Windows y ya permite jugar con gráficas NVIDIA sin instalar drivers",
-      "link": "https://vandal.elespanol.com/noticia/2026360006/steamos-da-un-gran-paso-para-competir-con-windows-y-ya-permite-jugar-con-graficas-nvidia-sin-instalar-drivers/",
-      "pubDate": "Sat, 26 Dec 2026 10:00:00 GMT",
-      "contentSnippet": "Un usuario ha probado la versión preliminar de SteamOS 3.10 con una GeForce RTX 4060, consiguiendo hasta 160 FPS en The Finals gracias a los controladores incluidos en el sistema operativo de Valve.\nUno de los grandes obstáculos que tiene que superar SteamOS para convertirse en una alternativa real a Windows en los PC para jugar es su compatibilidad con las tarjetas gráficas de NVIDIA. Una asignatura pendiente en la que Valve lleva meses trabajando y de la que ya estamos empezando a ver resultados bastante prometedores.\nComo recoge VideoCardz, un usuario de Reddit llamado Complex_Aide4242 ha conseguido ejecutar varios juegos en un ordenador equipado con una GeForce RTX 4060 utilizando SteamOS 3.10 Preview, la versión preliminar del sistema operativo de Steam Deck, sin necesidad de instalar controladores adicionales, gracias a los drivers de código abierto Nouveau y NVK que vienen incluidos en el propio sistema.\n\n\nUn rendimiento cada vez más cercano al de los drivers oficiales de NVIDIA\n\nUno de los resultados más interesantes lo encontramos en The Finals, el shooter multijugador gratuito de Embark Studios, en el que ha conseguido entre 140 y 160 FPS, frente a los entre 150 y 175 FPS que obtiene utilizando los controladores oficiales de NVIDIA para Linux, en ambos casos utilizando la tecnología de reescalado FSR.\n\n\nNvidia working on SteamOS with built-in drivers (no hacky workarounds)\n by\nu/Complex_Aide4242 in\nSteamOS\n\n\nSegún sus estimaciones, el rendimiento general de los juegos se sitúa entre un 70 y un 90 % del que ofrecen los drivers oficiales de NVIDIA para Linux, aunque no ha podido realizar una comparativa directa con Windows. También ha conseguido hacer funcionar el soporte experimental para DLSS en Cities: Skylines 2, con un rendimiento similar al de FSR 3, aunque no ha tenido la misma suerte en The Finals.\nTodavía quedan bastantes aspectos por pulir, como los problemas con la suspensión, la hibernación y la gestión de las frecuencias de la GPU. Además, para realizar estas pruebas ha tenido que instalar SteamOS en un portátil con gráficos Intel, actualizarlo a la versión preliminar y trasladar posteriormente el SSD al ordenador con la RTX 4060, ya que el instalador de SteamOS 3.8 todavía no admite estas gráficas.\nValve ya ha incluido en las notas de SteamOS 3.10 mejoras de rendimiento y estabilidad para las gráficas de NVIDIA, así como soporte para mesh shaders a partir de la arquitectura Turing, la de las RTX 20, aunque todavía no ha anunciado cuándo ofrecerá compatibilidad plena con las GeForce.",
-      "thumbnail": "https://media.vandal.net/m/12-2026/23/2026122313505767_1.jpg"
-    },
-    {
-      "guid": "https://www.hobbyconsolas.com/videojuegos/como-empezar-silver-palace-mejor-manera-posible-los-errores-que-debes-evitar-iniciar-tu-partida_7077604_0.html",
-      "title": "\n         Cómo empezar Silver Palace de la mejor manera posible y los errores que debes evitar al iniciar tu partida \n    ",
-      "link": "https://www.hobbyconsolas.com/videojuegos/como-empezar-silver-palace-mejor-manera-posible-los-errores-que-debes-evitar-iniciar-tu-partida_7077604_0.html",
-      "pubDate": "Sat, 26 Dec 2026 11:00:00 +0100",
-      "contentSnippet": "Así puedes empezar Silver Palace con los mejores personajes gratuitos, ahorrando cristales, mejorando tu equipo y evitando errores durante tus primeras horas de juego.",
-      "thumbnail": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/24/6b2d2262058ea1-08479172.jpeg"
-    },
-    {
-      "guid": "vandal/noticias/2026360003",
-      "title": "El último éxito indie en Steam es un FPS con rehenes y negociación que cuesta menos de 10 euros",
-      "link": "https://vandal.elespanol.com/noticia/2026360003/el-ultimo-exito-indie-en-steam-es-un-fps-con-rehenes-y-negociacion-que-cuesta-menos-de-10-euros/",
-      "pubDate": "Sat, 26 Dec 2026 09:15:00 GMT",
-      "contentSnippet": "Se acaba de estrenar en Steam y Standard Procedures ha conseguido reseñas 'muy positivas' por su enfrentamiento entre criminales y policías.\nUn nuevo FPS indie está triunfando entre los jugadores de Steam y su éxito se basa exclusivamente en las buenas reacciones que está consiguiendo: es Standard Procedures, que ya está a la venta con un precio de 9,69 euros.\nDetrás de este FPS que recuerda ligeramente a Garry's Mod -y en concreto a Trouble in Terrorist Town- y que enfrenta a dos equipos 4v4 encontramos un título que combina acción y negociación con simulación de físicas. El propio estudio Hipton admite que, pese a su nombre -\"procedimientos estándar\"- hay control y mecánicas poco convencionales.\n\n\nPolicías contra ladrones, con acción y un poco de humor\n\nEn Standard Procedures encontramos dos grupos, criminales -Zelenomash- y SMOG, una fuerza policial que lucha contra las bandas callejeras y el crimen organizado, y lo hace con violencia.\nEn su modo principal, Hostage, los criminales han secuestrado a una persona y SMOG debe negociar para su liberación con documentos que dan pistas del precio a pagar. Aunque también puedes entrar por la fuerza y tomarlo como una especie de Rainbow Six Siege, los desarrolladoras recomiendan un poco de roleo en el papel de cada facción.\n\nPero en Standard Procedures hay un buen montón de otros modos, como VIP -cada oleada de SMOG recibe mejores armas-, Team Deathmatch -lucha entre los dos equipos, Arena -todos contra todos-, Freeplay -sin objetivos- y Undercover, un modo de deducción donde 1 o 2 policías encubiertos se infiltran en Zelenomash: la misión es encontrar a estos \"traidores\".\nEntre sus características encontramos chat de voz y texto por proximidad, hay más de 20 armas de fuego -y varias para el cuerpo a cuerpo- y opción para adquirir equipamiento de todo tipo -sierras, lanzacohetes, cócteles molotov-.\n\nEste no se trata de un simulador realista, aunque sí permite mucha expresividad gracias al control individual de las manos, lo que permite por ejemplo disparar con dos armas. Eso sí, hay un sistema de daños dinámico, y puedes perder extremidades durante un tiroteo.\n\nReseñas \"muy positivas\" de la comunidad\n\nStandard Procedures no cuenta con puntuación en Metacritic, pero las reseñas de usuario en Steam son \"muy positivas\".\n\"Para ser un juego que solo cuesta 10 euros, con unos gráficos que rivalizan con los de Project Zomboid y una comunidad llena de la gente más excéntrica que he conocido, es, con diferencia, mi juego favorito de 2026\", dice uno de los jugadores. \"El título es sumamente parecido a Sub Rosa o a No Big Deal (de Roblox), tanto por sus alocadas físicas tipo ragdoll como por sus objetivos\".\n\nEntre las críticas, se cita que es muy divertido pero sólo si juegas con amigos; de lo contrario no es tan recomendable. También hay varias quejas de jugadores hispanohablantes que piden una traducción porque todo el texto del juego, en este momento, está disponible en inglés.",
-      "thumbnail": "https://media.vandal.net/m/12-2026/23/2026122317162349_1.jpg"
-    },
-    {
-      "guid": "https://www.hobbyconsolas.com/videojuegos/que-mas-nos-ha-gustado-2026-videojuegos-que-menos-que-mas-esperamos-2027_7076930_0.html",
-      "title": "\n         Lo que más nos ha gustado de 2026 en videojuegos, lo que menos y lo que más esperamos en 2027 \n    ",
-      "link": "https://www.hobbyconsolas.com/videojuegos/que-mas-nos-ha-gustado-2026-videojuegos-que-menos-que-mas-esperamos-2027_7076930_0.html",
-      "pubDate": "Sat, 26 Dec 2026 08:00:00 +0100",
-      "contentSnippet": "Repasamos los momentos y videojuegos que más nos han gustado de 2026, los que menos y damos un vistazo a lo que más esperamos de 2027 en videojuegos.",
-      "thumbnail": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/12/22/6b2ae7656839b9-71328582.jpeg"
-    },
-    {
-      "guid": "https://www.hobbyconsolas.com/recomendados/ayn-vende-una-alternativa-las-consolas-clasicas-android-doble-pantalla-precio-competitivo_7077668_0.html",
-      "title": "\n         Ayn vende una alternativa a las consolas clásicas: Android, doble pantalla y precio competitivo \n    ",
-      "link": "https://www.hobbyconsolas.com/recomendados/ayn-vende-una-alternativa-las-consolas-clasicas-android-doble-pantalla-precio-competitivo_7077668_0.html",
-      "pubDate": "Sat, 26 Dec 2026 07:00:00 +0100",
-      "contentSnippet": "Esta consola portátil de estilo retro es una de las más buscadas del mercado y razones no faltan para hacerlo, y promete ser un regalazo estas navidades.",
-      "thumbnail": "https://imagenes.hobbyconsolas.com/files/image_1920_1080/uploads/imagenes/2026/07/23/6a624cc8ee8fb2-37886973.png"
     }
   ]
 }
