@@ -1,6 +1,14 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "notices": [
+    {
+      "guid": "https://www.gamesource.it/?post_type=notizie&p=1152603",
+      "title": "Mass Effect, c’è ancora speranza?",
+      "link": "https://www.gamesource.it/notizie/mass-effect-ce-ancora-speranza/",
+      "pubDate": "Sun, 27 Dec 2026 18:05:44 +0000",
+      "contentSnippet": "Saber Interactive, lo studio dietro al remake di Star Wars: Knights of the Old Republic, sarebbe interessata all'acquisizione di Mass Effect e ciò potrebbe rappresentare una delle ultime speranze per far rivivere il franchise creato da BioWare ormai 20 anni fa. Per ora non c'è nulla di concreto e sappiamo come EA preferisca tenersi le…\nContinua a leggere su GameSource",
+      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/12/Il-logo-di-Saber-Interactive-1024x576.webp"
+    },
     {
       "guid": "https://www.gamesource.it/?post_type=recensioni&p=1152255",
       "title": "Waltz and Jam – Recensione PS5",
@@ -88,14 +96,6 @@
       "pubDate": "Thu, 24 Dec 2026 10:30:26 +0000",
       "contentSnippet": "\"Quando le visioni divergevano su dove andare e su come realizzare i giochi, prendere strade separate era inevitabile\".\nPlatinumGames ha perso grandi talenti tra cui Hideki Kamiya negli ultimi anni, ma per il CEO Atsushi Inaba non c'è alcun rimpianto.",
       "thumbnail": "https://sm.ign.com/ign_it/screenshot/default/platinumgames-logo_m58s.jpg"
-    },
-    {
-      "guid": "https://www.gamesource.it/?post_type=editoriali&p=1152296",
-      "title": "The Snackbar at the End of the World: una lettera d’amore “post-apocalittica” all’Italia",
-      "link": "https://www.gamesource.it/editoriali/the-snackbar-at-the-end-of-the-world/",
-      "pubDate": "Thu, 24 Dec 2026 10:07:14 +0000",
-      "contentSnippet": "Questa è una di quelle scoperte avvenute per puro caso mentre scorrevo tra i mille post di Instagram in un momento tranquillo, e a un certo punto m'imbatto in un trailer di The Snackbar at the End of the World. Contando che il post è stato pubblicato da una pagina dedicata al panorama videoludico italiano…\nContinua a leggere su GameSource",
-      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/12/the-snackbar-at-the-end-of-the-world-1024x576.webp"
     }
   ]
 }
