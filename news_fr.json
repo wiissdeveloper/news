@@ -1,6 +1,22 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "notices": [
+    {
+      "guid": "https://www.gamekult.com/actualite/pokopia-ocarina-of-time-splatoon-raiders-nintendo-partage-sa-liste-des-jeux-les-plus-telecharges-sur-l-eshop-au-japon-cette-annee-3050873677.html",
+      "title": "Pokopia, Ocarina of Time, Splatoon Raiders... Nintendo partage sa liste des jeux les plus téléchargés sur l'eShop au Japon cette année",
+      "link": "https://www.gamekult.com/actualite/pokopia-ocarina-of-time-splatoon-raiders-nintendo-partage-sa-liste-des-jeux-les-plus-telecharges-sur-l-eshop-au-japon-cette-annee-3050873677.html",
+      "pubDate": "Tue, 29 Dec 2026 07:32:00 +0100",
+      "contentSnippet": "Avec la fin d'année, l'habituel bilan. Et si l'on ne profitera pas (pour le moment) de véritables chiffres pour tous les jeux évoqués dans ce qui va suivre, on se consolera néanmoins de deux listes des 20 jeux les plus vendus sur l'eShop au Japon, une pour Switch et une pour Switch 2. Avec, dans le lot, quelques surprises.",
+      "thumbnail": "https://cdn.gamekult.com/optim/images/news/30/3050873677/pokopia-ocarina-of-time-splatoon-raiders-nintendo-partage-sa-liste-des-jeux-les-plus-telecharges-sur-l-eshop-au-japon-cette-annee-09366620__930_300__0-343-1920-963.jpg"
+    },
+    {
+      "guid": "https://www.jeuxvideo.com/news/2121825/ne-jetez-pas-la-boite-de-votre-ps5-contrairement-a-ce-que-vous-dit-playstation.htm",
+      "title": "Ne jetez pas la boite de votre PS5, contrairement à ce que vous dit PlayStation ",
+      "link": "https://www.jeuxvideo.com/news/2121825/ne-jetez-pas-la-boite-de-votre-ps5-contrairement-a-ce-que-vous-dit-playstation.htm",
+      "pubDate": "Tue, 29 Dec 2026 06:05:10 +0100",
+      "contentSnippet": "Au lendemain de Noël, PlayStation UK a invité les joueurs à jeter le carton de leur PS5 fraîchement déballée. Un conseil léger sur le papier, mais qui entre directement en collision avec les propres règles de Sony...",
+      "thumbnail": "https://image.jeuxvideo.com/medias-lg/179847/1798469919-8717-card.jpg"
+    },
     {
       "guid": "https://www.jeuxvideo.com/news/2121769/gta-6-ce-n-est-pas-un-jeu-38-000-urgentistes-reclament-la-censure-des-scenes-de-violence-dans-les-hopitaux-du-jeu.htm",
       "title": "GTA 6 : « Ce n’est pas un jeu », 38 000 urgentistes réclament la censure des scènes de violence dans les hôpitaux du jeu",
@@ -80,22 +96,6 @@
       "pubDate": "Mon, 28 Dec 2026 10:12:00 +0100",
       "contentSnippet": "Le prochain jeu du studio responsable de The Hundred Line : Last Defense Academy aura quelque chose à voir avec l'univers d'H.P Lovecraft, et plus précisément Cthulhu. On ne trouvera pas source plus officielle pour cette information : elle vient de la liste des projets soutenus par le programme « IP360 » du ministère japonais de l'Économie, du Commerce et de l'Industrie (METI).",
       "thumbnail": "https://cdn.gamekult.com/optim/images/news/30/3050873668/apres-the-hundred-line-too-kyo-games-mise-sur-cthulhu-pour-batir-une-nouvelle-licence-narrative-appelee-a-deborder-du-jeu-video-2118a9b7__930_300__0-181-1920-800.jpg"
-    },
-    {
-      "guid": "https://www.jeuxvideo.com/videos/chroniques/2121406/le-monde-fantasy-incroyable-qui-va-tout-casser-en-2027.htm",
-      "title": "Le monde fantasy incroyable qui va tout casser en 2027 !",
-      "link": "https://www.jeuxvideo.com/videos/chroniques/2121406/le-monde-fantasy-incroyable-qui-va-tout-casser-en-2027.htm",
-      "pubDate": "Mon, 28 Dec 2026 10:01:32 +0100",
-      "contentSnippet": "Soulframe arrive bientôt sur PC et fait déjà parler de lui. Ce jeu fantasy gratuit de Digital Extremes est très attendu pour 2027.",
-      "thumbnail": "https://image.jeuxvideo.com/medias-lg/179795/1797954604-9438-card.jpg"
-    },
-    {
-      "guid": "https://www.jeuxvideo.com/videos/2121282/sundown-game-awards-2026.htm",
-      "title": "Sundown - Game Awards 2026",
-      "link": "https://www.jeuxvideo.com/videos/2121282/sundown-game-awards-2026.htm",
-      "pubDate": "Mon, 28 Dec 2026 10:00:47 +0100",
-      "contentSnippet": "Sundown est un nouveau jeu de duel de cartes de science-fiction western développé par Post Malone et Gylee Games. Le titre invite les joueurs à combiner construction de deck et déplacements tactiques.",
-      "thumbnail": "https://image.jeuxvideo.com/medias-lg/179786/1797862455-7287-card.jpg"
     }
   ]
 }
