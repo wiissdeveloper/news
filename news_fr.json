@@ -1,6 +1,14 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "notices": [
+    {
+      "guid": "https://www.jeuxvideo.com/news/2121902/ce-developpeur-independant-vend-sa-maison-pour-payer-ses-salaries-apres-une-erreur-de-steam.htm",
+      "title": "Ce développeur indépendant vend sa maison pour payer ses salariés après une erreur de Steam",
+      "link": "https://www.jeuxvideo.com/news/2121902/ce-developpeur-independant-vend-sa-maison-pour-payer-ses-salaries-apres-une-erreur-de-steam.htm",
+      "pubDate": "Tue, 29 Dec 2026 22:20:08 +0100",
+      "contentSnippet": "Après quatre ans de travail, le lancement de l’accès anticipé de Food Devils a viré au cauchemar pour les équipes de Studio Daimon. En cause, une succession de dysfonctionnements sur Steam qui oblige aujourd’hui le créateur du jeu à vendre sa propre maison pour continuer de payer ses équipes.",
+      "thumbnail": "https://image.jeuxvideo.com/medias-lg/179854/1798535915-6842-card.jpg"
+    },
     {
       "guid": "https://www.gamekult.com/jeux/vholume-3050889883/test.html",
       "title": "Test : Vholume : face au vide, laisse toi béton",
@@ -72,14 +80,6 @@
       "pubDate": "Mon, 28 Dec 2026 21:40:09 +0100",
       "contentSnippet": "L’American College of Emergency Physicians (ACEP), qui représente 38 000 urgentistes américains, a adressé une lettre ouverte à Rockstar Games le 15 décembre 2026. L’organisation réclame la suppression des scènes de violence dans les hôpitaux de GTA 6.",
       "thumbnail": "https://image.jeuxvideo.com/medias-lg/179847/1798469846-2165-card.jpg"
-    },
-    {
-      "guid": "https://www.jeuxvideo.com/news/2121698/cette-invasion-de-virus-crees-par-ia-dans-ce-jeu-video-oblige-steam-a-suspendre-d-urgence-la-boutique-communautaire.htm",
-      "title": "Cette invasion de virus créés par IA dans ce jeu vidéo oblige Steam a suspendre d'urgence la boutique communautaire",
-      "link": "https://www.jeuxvideo.com/news/2121698/cette-invasion-de-virus-crees-par-ia-dans-ce-jeu-video-oblige-steam-a-suspendre-d-urgence-la-boutique-communautaire.htm",
-      "pubDate": "Mon, 28 Dec 2026 20:10:07 +0100",
-      "contentSnippet": "Le 23 décembre 2026, Valve a gelé en urgence les nouveaux ajouts sur le Steam Workshop de l'un des jeux vidéo indépendants les plus appréciés de la communauté. En cause : une vague massive de mods malveillants générés par intelligence artificielle, menaçant directement la sécurité des joueurs PC.",
-      "thumbnail": "https://image.jeuxvideo.com/medias-lg/179812/1798124489-3089-card.jpg"
     },
     {
       "guid": "https://www.gamekult.com/actualite/sachez-pour-votre-culture-que-nintendo-a-fait-l-acquisition-de-pux-corporation-3050873669.html",
