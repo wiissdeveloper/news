@@ -1,6 +1,22 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "notices": [
+    {
+      "guid": "https://www.gamesource.it/?post_type=notizie&p=1152782",
+      "title": "Teaser per il secondo DLC di STALKER 2",
+      "link": "https://www.gamesource.it/notizie/stalker-2-dlc/",
+      "pubDate": "Wed, 30 Dec 2026 19:17:46 +0000",
+      "contentSnippet": "STALKER 2 ha ricevuto quest'anno un'eccellente espansione, Cost of Hope, di cui vi ho parlato a suo tempo in una recensione e la quale rimane una delle migliori esperienze videoludiche di quest'anno. Immaginate il mio piacere quando vedo che GSC Game World ha postato un video chiamato New Year Teaser - Make a Wish. Si…\nContinua a leggere su GameSource",
+      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/12/stalker-2-dlc-1024x576.webp"
+    },
+    {
+      "guid": "https://www.gamesource.it/?post_type=notizie&p=1152781",
+      "title": "Annunciati i giochi gratuiti del PS Plus di Gennaio",
+      "link": "https://www.gamesource.it/notizie/ps-plus-essential-gennaio/",
+      "pubDate": "Wed, 30 Dec 2026 18:54:45 +0000",
+      "contentSnippet": "Siamo all'ultimo mercoledì dell'anno e mentre tutti già stiamo pensando alla notte di Capodanno, Sony ci ricorda che l'ultimo mercoledì dell'anno è anche l'ultimo mercoledì di dicembre. E cosa succede l'ultimo mercoledì di ogni mese? Vengono annunciati i giochi gratis del PS Plus. O meglio, del PS Plus Essential che ha preso il posto del…\nContinua a leggere su GameSource",
+      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/12/ps-plus-di-gennaio-1024x576.webp"
+    },
     {
       "guid": "https://it.ign.com/pokemon-vento-e-onda/230058/i-lavori-su-pokemon-vento-e-onda-procedono-a-gonfie-vele-assicura-game-freak",
       "title": "I lavori su Pokémon Vento e Onda procedono a gonfie vele, assicura Game Freak",
@@ -80,22 +96,6 @@
       "pubDate": "Tue, 29 Dec 2026 16:39:30 +0000",
       "contentSnippet": "Più in forma che mai.",
       "thumbnail": "https://sm.ign.com/ign_it/screenshot/default/blob_2rzu.jpg"
-    },
-    {
-      "guid": "https://it.ign.com/xenoblade-chronicles-3/230044/xenoblade-chronicles-3-immagini-della-versione-switch-2",
-      "title": "Xenoblade Chronicles 3 - Immagini della versione Switch 2",
-      "link": "https://it.ign.com/xenoblade-chronicles-3/230044/xenoblade-chronicles-3-immagini-della-versione-switch-2",
-      "pubDate": "Tue, 29 Dec 2026 16:39:30 +0000",
-      "contentSnippet": "<img src=\"https://sm.ign.com/t/ign_it/screenshot/default/xenoblade-chronicles-3-05_xnvv.640.jpg\" width=\"120\" hspace=\"5\" alt=\"\" vspace=\"5\" align=\"left\" />",
-      "thumbnail": "https://sm.ign.com/ign_it/screenshot/default/xenoblade-chronicles-3-05_xnvv.jpg"
-    },
-    {
-      "guid": "https://it.ign.com/xenoblade-chronicles-3/230038/xenoblade-chronicles-3-su-switch-2-il-coraggio-di-lasciar-scorrere-il-tempo",
-      "title": "Xenoblade Chronicles 3 su Switch 2: il coraggio di lasciar scorrere il tempo",
-      "link": "https://it.ign.com/xenoblade-chronicles-3/230038/xenoblade-chronicles-3-su-switch-2-il-coraggio-di-lasciar-scorrere-il-tempo",
-      "pubDate": "Tue, 29 Dec 2026 16:39:30 +0000",
-      "contentSnippet": "Da neofita in ritardo a viaggiatrice consapevole: come il terzo capitolo di Monolith Soft chiude il cerchio della trilogia tra lutto, maturità e una coralità ritrovata.\nCon Xenoblade Chronicles 3 su Nintendo Switch 2 si chiude la riproposizione di una trilogia storica: scoprite la conclusione del viaggio nel nostro speciale.",
-      "thumbnail": "https://sm.ign.com/ign_it/screenshot/default/xenoblade-chronicles-3-key-art_cjsb.jpg"
     }
   ]
 }
