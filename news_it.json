@@ -1,6 +1,14 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "notices": [
+    {
+      "guid": "https://www.gamesource.it/?post_type=editoriali&p=1153036",
+      "title": "Cinque miti sulle console che possono trarre in inganno i nuovi giocatori",
+      "link": "https://www.gamesource.it/editoriali/cinque-miti-sulle-console-che-possono-trarre-in-inganno-i-nuovi-giocatori/",
+      "pubDate": "Thu, 31 Dec 2026 19:18:13 +0000",
+      "contentSnippet": "Un contesto poco familiare può influire sul modo in cui l'acquisto di una console si inserisce nella tua famiglia. L'accesso ai contenuti digitali, il supporto dei dischi e le restrizioni geografiche degli account seguono regole precise. Sfatare cinque miti comuni può aiutare i nuovi giocatori a scegliere il formato di gioco o la carta regalo…\nContinua a leggere su GameSource",
+      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/12/xbox-ps5-switch-1024x576.webp"
+    },
     {
       "guid": "https://it.ign.com/bioshock-2007/230060/judas-intervista-esclusiva-con-ken-levine",
       "title": "Judas: intervista esclusiva con Ken Levine",
@@ -88,14 +96,6 @@
       "pubDate": "Thu, 31 Dec 2026 09:49:25 +0000",
       "contentSnippet": "In GTA 6 filare via in macchina e aspettare che le stelle spariscano funziona a metà. Il livello di ricercato è tornato a sei stelle, ma la vera novità sta sotto le stelle: la polizia ricorda come eri vestita, che auto guidavi e se qualche telecamera ti ha ripresa, e continua a usare queste informazioni…\nContinua a leggere su GameSource",
       "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/12/GTA-6-guida-livello-di-ricercato4-1024x576.webp"
-    },
-    {
-      "guid": "https://it.ign.com/path-of-exile-2/230051/path-of-exile-2-la-recensione",
-      "title": "Path of Exile 2 - La recensione",
-      "link": "https://it.ign.com/path-of-exile-2/230051/path-of-exile-2-la-recensione",
-      "pubDate": "Thu, 31 Dec 2026 08:00:51 +0000",
-      "contentSnippet": "Ce n’è voluto di tempo, ma finalmente la versione 1.0 di Path of Exile 2 è tra noi… e che versione!\nPath of Exile 2 approda finalmente alla versione 1.0 con sei atti completi, dieci classi giocabili e un combattimento radicalmente rinnovato. Ecco come Grinding Gear Games ha ripensato il suo action GdR gratuito, dalla campagna fino all'endgame.",
-      "thumbnail": "https://sm.ign.com/ign_it/screenshot/default/lumerius-keyvisual_jvjk.jpg"
     }
   ]
 }

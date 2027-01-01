@@ -1,6 +1,22 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "notices": [
+    {
+      "guid": "https://www.gamekult.com/actualite/the-raiden-project-l-intrus-en-2d-qui-s-est-glisse-dans-le-catalogue-de-lancement-de-la-playstation-3050873681.html",
+      "title": "Mémoire cash - The Raiden Project : l'intrus en 2D qui s'est glissé dans le catalogue de lancement de la PlayStation",
+      "link": "https://www.gamekult.com/actualite/the-raiden-project-l-intrus-en-2d-qui-s-est-glisse-dans-le-catalogue-de-lancement-de-la-playstation-3050873681.html",
+      "pubDate": "Fri, 01 Jan 2027 06:00:00 +0100",
+      "contentSnippet": "Porte d'entrée vers le jeu vidéo en 3D, la PlayStation a pu compter sur un certain nombre de titres emblématiques le jour de son lancement. La liste varie en fonction des régions, mais Ridge Racer, Battle Arena Toshinden, WipEout, Air Combat ou encore Jumping Flash sont autant d'expériences qui nous ont donné le tournis après avoir pressé le bouton « Power » pour la toute première fois. Bien plus en retrait dans ce catalogue de lancement, on pouvait tout de même trouver quelques ambassadeurs de la 2D. Rayman est sans doute le plus célèbre, mais qui se souvient que la niche des amateurs de shoot'em up était également représentée avec The Raiden Project ?",
+      "thumbnail": "https://cdn.gamekult.com/optim/images/news/30/3050873681/memoire-the-raiden-project-ab9e09dd__930_300__0-194-1280-607.jpg"
+    },
+    {
+      "guid": "https://www.jeuxvideo.com/news/2122100/fable-si-vous-faites-n-importe-quoi-avec-vos-partenaires-vous-le-payerez-tres-cher.htm",
+      "title": "Fable : si vous faites n'importe quoi avec vos partenaires, vous le payerez très cher ",
+      "link": "https://www.jeuxvideo.com/news/2122100/fable-si-vous-faites-n-importe-quoi-avec-vos-partenaires-vous-le-payerez-tres-cher.htm",
+      "pubDate": "Thu, 31 Dec 2026 20:10:08 +0100",
+      "contentSnippet": "Si vous comptiez profiter de votre retour en Albion pour multiplier les conquêtes amoureuses, vous feriez bien de prendre quelques précautions. Les développeurs de Fable ont donné quelques précisions sur la gestion des relations sentimentales dans leur prochain RPG, et certaines pourraient bien refroidir...",
+      "thumbnail": "https://image.jeuxvideo.com/medias-lg/179863/1798633012-103-card.jpg"
+    },
     {
       "guid": "https://www.actugaming.net/?p=844715",
       "title": "Premières impressions GTA 6 : soluce et code du garage de Savannah",
@@ -80,22 +96,6 @@
       "pubDate": "Thu, 31 Dec 2026 10:51:18 +0000",
       "contentSnippet": "ActuGaming.net\nLitière cachotière GTA 6 : où trouver Charles pour Tyrone ?\n\nAprès la mission rencontre avec les Heder, vous voilà à aller revoir Tyrone pour une […]\nL'article Litière cachotière GTA 6 : où trouver Charles pour Tyrone ? est disponible sur ActuGaming.net",
       "thumbnail": "https://static.actugaming.net/media/2026/12/GTA-6-litiere-cachotiere-guide-7.jpg"
-    },
-    {
-      "guid": "https://www.actugaming.net/?p=840597",
-      "title": "Rencontre avec les Heder GTA 6 : soluce et contenu des conteneurs Scoop",
-      "link": "https://www.actugaming.net/soluce-rencontre-avec-les-heder-gta-6-840597/",
-      "pubDate": "Thu, 31 Dec 2026 10:50:22 +0000",
-      "contentSnippet": "ActuGaming.net\nRencontre avec les Heder GTA 6 : soluce et contenu des conteneurs Scoop\n\nUne fois Boobie Time clôturé, vous pouvez voir Tyrone ou aller voir Brian. C’est cette […]\nL'article Rencontre avec les Heder GTA 6 : soluce et contenu des conteneurs Scoop est disponible sur ActuGaming.net",
-      "thumbnail": "https://static.actugaming.net/media/2026/12/GTA-6-Rencontre-avec-les-Heder-guide-6.jpg"
-    },
-    {
-      "guid": "https://www.actugaming.net/?p=843567",
-      "title": "Boobie Time GTA 6 : soluce et comment débloquer Yasmani ?",
-      "link": "https://www.actugaming.net/soluce-boobie-time-gta-6-843567/",
-      "pubDate": "Thu, 31 Dec 2026 10:48:27 +0000",
-      "contentSnippet": "ActuGaming.net\nBoobie Time GTA 6 : soluce et comment débloquer Yasmani ?\n\nAprès avoir terminé la mission Mami a toujours raison, vous voilà de retour dans la […]\nL'article Boobie Time GTA 6 : soluce et comment débloquer Yasmani ? est disponible sur ActuGaming.net",
-      "thumbnail": "https://static.actugaming.net/media/2026/12/GTA-6-Boobie-Time-guide-4.jpg"
     }
   ]
 }
