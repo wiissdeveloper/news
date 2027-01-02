@@ -2,6 +2,54 @@
   "date": "2027-01-02",
   "notices": [
     {
+      "guid": "https://www.gamesource.it/?post_type=editoriali&p=1151834",
+      "title": "Tomb Raider Legacy of Atlantis, L’analisi del mastodontico trailer dei The Game Awards",
+      "link": "https://www.gamesource.it/editoriali/tomb-raider-legacy-of-atlantis-tga/",
+      "pubDate": "Sat, 02 Jan 2027 17:02:46 +0000",
+      "contentSnippet": "Durante gli ultimi The Game Awards abbiamo finalmente ricevuto un deep dive nel remake del primo Tomb Raider, e ne sono rimasto incredibilmente stupito per quanto sia alto lo scope di quest'opera. Né i trailer precedenti, né quello che avevo visto ad agosto alla Gamescom, dove ci avevano mostrato a porte chiuse una delle stanze…\nContinua a leggere su GameSource",
+      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2027/01/Il-nuovo-design-di-Tihocan-e-Natla-in-Tomb-Raider-Legacy-of-Atlantis-1024x576.webp"
+    },
+    {
+      "guid": "https://it.ign.com/ign-retro/230093/ign-retro-battletech-the-crescent-hawks-inception",
+      "title": "IGN Retro: BattleTech: The Crescent Hawk's Inception",
+      "link": "https://it.ign.com/ign-retro/230093/ign-retro-battletech-the-crescent-hawks-inception",
+      "pubDate": "Sat, 02 Jan 2027 14:03:17 +0000",
+      "contentSnippet": "C'è del ruolo in questi mech!\nBattleTech: The Crescent Hawk's Inception, uno dei primi titoli basati sulla licenza MechWarrior, è anche l'unico che unisce alla strategia del wargame la profondità del gioco di ruolo.",
+      "thumbnail": "https://sm.ign.com/ign_it/screenshot/default/1-copia_9s2e.jpg"
+    },
+    {
+      "guid": "https://www.gamesource.it/?post_type=notizie&p=1153113",
+      "title": "Stando alle stime GTA 6 sarebbe nono posto nelle vendite mondiali della storia dei videogiochi",
+      "link": "https://www.gamesource.it/notizie/gta-6-nono-posto-vendite-mondiali-storia/",
+      "pubDate": "Sat, 02 Jan 2027 08:34:31 +0000",
+      "contentSnippet": "GTA 6 sarebbe già il nono videogioco più venduto di sempre. Secondo le stime attribuite ad Alinea Analytics, il nuovo capitolo della celebre saga di Rockstar Games avrebbe raggiunto quota 65 milioni di copie vendute, superando i risultati storici di titoli come The Witcher 3: Wild Hunt e The Elder Scrolls V: Skyrim. Un risultato…\nContinua a leggere su GameSource",
+      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/08/gta-6-netflix-1024x576.webp"
+    },
+    {
+      "guid": "https://www.gamesource.it/?post_type=notizie&p=1153110",
+      "title": "PS5, quando serve cancellare la cache",
+      "link": "https://www.gamesource.it/notizie/ps5-quando-serve-cancellare-la-cache/",
+      "pubDate": "Sat, 02 Jan 2027 08:23:15 +0000",
+      "contentSnippet": "La PS5 presenta rallentamenti insoliti, difficoltà nel caricamento dei menu o problemi di risposta durante la navigazione? In alcuni casi, una possibile soluzione è rappresentata dalla pulizia della cache del software di sistema. Si tratta di una procedura disponibile direttamente nella Modalità provvisoria della console, pensata per eliminare i dati temporanei che potrebbero contribuire a…\nContinua a leggere su GameSource",
+      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/09/ps5-Pro-1024x576.webp"
+    },
+    {
+      "guid": "https://www.gamesource.it/?post_type=notizie&p=1153107",
+      "title": "GTA 6 su PC, si ferma il porting non ufficiale",
+      "link": "https://www.gamesource.it/notizie/gta-6-pc-ferma-il-porting-non-ufficiale/",
+      "pubDate": "Sat, 02 Jan 2027 08:16:42 +0000",
+      "contentSnippet": "Si ferma lo sviluppo di Vodka, uno dei porting non ufficiali di GTA 6 per PC che aveva attirato maggiore attenzione tra gli appassionati. Il progetto, realizzato dallo sviluppatore indipendente skuza_dev, si conclude con la pubblicazione della versione 0.9.2. La decisione è stata comunicata dallo stesso autore attraverso il proprio profilo X, attualmente impostato come…\nContinua a leggere su GameSource",
+      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/10/jason_and_lucia_gta_6-1-1024x877.webp"
+    },
+    {
+      "guid": "https://www.gamesource.it/?post_type=notizie&p=1153100",
+      "title": "EA Sports FC 27: al via Running Riot, il primo evento del 2027",
+      "link": "https://www.gamesource.it/notizie/ea-sports-fc-27-running-riot/",
+      "pubDate": "Sat, 02 Jan 2027 06:47:46 +0000",
+      "contentSnippet": "Il 2027 di EA Sports FC 27 è già partito col botto. Il calcistico di Electronic Arts non si ferma mai e anche in occasione del primo dell'anno non è mancato l'arrivo della solita promo del venerdì. Nella giornata di ieri, venerdì 1 gennaio, infatti, ha preso il via il primo evento del nuovo anno…\nContinua a leggere su GameSource",
+      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/10/EA-Sports-FC-27-I-ecco-i-giocatori-Hall-of-FUT-su-cui-puntare-1024x576.webp"
+    },
+    {
       "guid": "https://www.gamesource.it/?post_type=recensioni&p=1152109",
       "title": "Guns of Eschaton – Recensione PS5",
       "link": "https://www.gamesource.it/recensioni/guns-of-eschaton-recensione-ps5/",
@@ -16,30 +64,6 @@
       "pubDate": "Fri, 01 Jan 2027 18:18:07 +0000",
       "contentSnippet": "Avete presente tutti quegli articoli con titoli clickbait sulla morte delle Sale Lan per colpa del Governo? Vi ricordate che ogni singolo giorno ogni testata partiva con lo spiegone, elencando i costi per l'apertura di una nuova sala previsti dall'allora articolo 25 del disegno di legge? Sarà cambiato qualcosa ora che è stata approvata la…\nContinua a leggere su GameSource",
       "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/12/sala-lan-1024x683.webp"
-    },
-    {
-      "guid": "https://www.gamesource.it/?post_type=notizie&p=1153063",
-      "title": "GTA 6, nuovo glitch promette soldi infiniti",
-      "link": "https://www.gamesource.it/notizie/gta-6-nuovo-glitch-soldi-infiniti/",
-      "pubDate": "Fri, 01 Jan 2027 08:22:29 +0000",
-      "contentSnippet": "Un nuovo glitch potrebbe permettere ai giocatori di raddoppiare ripetutamente il valore della refurtiva in GTA 6, arrivando potenzialmente a ottenere una quantità enorme di denaro in pochissimo tempo. La scoperta, piuttosto curiosa, coinvolge Jason, Lucia e un elemento decisamente insolito: due hot dog. La procedura sfrutta infatti un'anomalia legata alla gestione degli oggetti trasportati…\nContinua a leggere su GameSource",
-      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/08/GTA-6-1024x576.webp"
-    },
-    {
-      "guid": "https://www.gamesource.it/?post_type=notizie-movies&p=1153057",
-      "title": "Alicia Keys torna a condurre i Grammy nel 2027",
-      "link": "https://www.gamesource.it/notizie-movies/alicia-keys-torna-condurre-grammy/",
-      "pubDate": "Fri, 01 Jan 2027 08:13:32 +0000",
-      "contentSnippet": "Alicia Keys sarà nuovamente al timone dei Grammy Awards. La cantante americana è stata annunciata come presentatrice dell'edizione 2027 della prestigiosa manifestazione musicale, segnando così la sua terza esperienza alla conduzione dopo quelle del 2019 e del 2020. L'annuncio è arrivato durante la trasmissione televisiva Dick Clark's New Year's Rockin' Eve su ABC, attraverso un…\nContinua a leggere su GameSource",
-      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2027/01/alicia-keys-819x1024.webp"
-    },
-    {
-      "guid": "https://www.gamesource.it/?post_type=editoriali&p=1153036",
-      "title": "Cinque miti sulle console che possono trarre in inganno i nuovi giocatori",
-      "link": "https://www.gamesource.it/editoriali/cinque-miti-sulle-console-che-possono-trarre-in-inganno-i-nuovi-giocatori/",
-      "pubDate": "Thu, 31 Dec 2026 19:18:13 +0000",
-      "contentSnippet": "Un contesto poco familiare può influire sul modo in cui l'acquisto di una console si inserisce nella tua famiglia. L'accesso ai contenuti digitali, il supporto dei dischi e le restrizioni geografiche degli account seguono regole precise. Sfatare cinque miti comuni può aiutare i nuovi giocatori a scegliere il formato di gioco o la carta regalo…\nContinua a leggere su GameSource",
-      "thumbnail": "https://www.gamesource.it/wp-content/uploads/2026/12/xbox-ps5-switch-1024x576.webp"
     },
     {
       "guid": "https://it.ign.com/bioshock-2007/230060/judas-intervista-esclusiva-con-ken-levine",
@@ -72,30 +96,6 @@
       "pubDate": "Thu, 31 Dec 2026 12:30:26 +0000",
       "contentSnippet": "Il gioco arriverà anche su un'altra piattaforma.\nIl producer Jiawei Zhou traccia la roadmap del suo soulslike attualmente disponibile su PS5 e PC, anticipando un nuovo update, il secondo DLC e l'espansione su almeno un'altra piattaforma.",
       "thumbnail": "https://sm.ign.com/ign_it/screenshot/default/f3a7bbf296d308a1a2120201fec1dc549a2285758c16ff5f_n7ya.jpg"
-    },
-    {
-      "guid": "https://it.ign.com/final-fantasy-xvi/230081/final-fantasy-xvi-per-pc-offerto-a-meno-di-20-euro-con-sconti-anche-per-la-complete-edition",
-      "title": "Final Fantasy XVI per PC offerto a meno di 20 euro, con sconti anche per la Complete Edition",
-      "link": "https://it.ign.com/final-fantasy-xvi/230081/final-fantasy-xvi-per-pc-offerto-a-meno-di-20-euro-con-sconti-anche-per-la-complete-edition",
-      "pubDate": "Thu, 31 Dec 2026 11:30:25 +0000",
-      "contentSnippet": "La versione con i DLC costa appena cinque euro in più.\nFinal Fantasy XVI scende ancora di prezzo su Instant Gaming: date un'occhiata alle offerte di fine anno!",
-      "thumbnail": "https://sm.ign.com/ign_it/screenshot/default/z_5are.jpg"
-    },
-    {
-      "guid": "https://it.ign.com/path-of-exile-2/230051/path-of-exile-2-la-recensione",
-      "title": "Path of Exile 2 - La recensione",
-      "link": "https://it.ign.com/path-of-exile-2/230051/path-of-exile-2-la-recensione",
-      "pubDate": "Thu, 31 Dec 2026 08:00:51 +0000",
-      "contentSnippet": "Ce n’è voluto di tempo, ma finalmente la versione 1.0 di Path of Exile 2 è tra noi… e che versione!\nPath of Exile 2 approda finalmente alla versione 1.0 con sei atti completi, dieci classi giocabili e un combattimento radicalmente rinnovato. Ecco come Grinding Gear Games ha ripensato il suo action GdR gratuito, dalla campagna fino all'endgame.",
-      "thumbnail": "https://sm.ign.com/ign_it/screenshot/default/lumerius-keyvisual_jvjk.jpg"
-    },
-    {
-      "guid": "https://it.ign.com/pokemon-vento-e-onda/230058/i-lavori-su-pokemon-vento-e-onda-procedono-a-gonfie-vele-assicura-game-freak",
-      "title": "I lavori su Pokémon Vento e Onda procedono a gonfie vele, assicura Game Freak",
-      "link": "https://it.ign.com/pokemon-vento-e-onda/230058/i-lavori-su-pokemon-vento-e-onda-procedono-a-gonfie-vele-assicura-game-freak",
-      "pubDate": "Wed, 30 Dec 2026 16:30:26 +0000",
-      "contentSnippet": "Intanto, spuntano in rete nuovi leak.\nIl responsabile dello sviluppo di Game Freak, Shigeru Ohmori, conferma che i lavori sui nuovi giochi di Pokémon stanno procedendo molto bene. Quando ne sapremo di più?",
-      "thumbnail": "https://sm.ign.com/ign_it/screenshot/default/titolo_sr73.png"
     }
   ]
 }
